@@ -69,6 +69,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -o pipefail
+          # GitHub startet die Nacht-Crons oft 8–11 Std. zu spät (z. B. 09:18 UTC). Dann landet Quiz 2 im US-Nachtloch
+          # UND verbraucht einen der 3 Tagesplätze – der gute 01:00-Lauf (Zentrale) scheitert danach an der Upload-Bremse.
+          case "${{ github.event.schedule }}" in "0 1 * * *"|"40 2 * * *")
+            H=$((10#$(date -u +%H))); if [ "$H" -ge 6 ]; then echo "⏸ Quiz 2: Zeitplan-Lauf erst um $(date -u +%H:%M) UTC gestartet – US-Abend verpasst, übersprungen."; exit 0; fi ;; esac
           ARGS="--out output/whatif --minutes ${{ github.event.inputs.minutes || '9' }}"
           case "${{ github.event.schedule }}" in "0 15 * * *"|"40 16 * * *") ARGS="$ARGS --news-short" ;; esac
           [ "${{ github.event.inputs.mode }}" = "news-short" ] && ARGS="$ARGS --news-short"
