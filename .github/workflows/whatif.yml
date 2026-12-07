@@ -3,8 +3,8 @@ run-name: "Beyond the If: ${{ (github.event.schedule == '0 15 * * *' || github.e
 
 on:
   schedule:
-    - cron: "15 13 * * 5"       # Fr: langes Video + 2 Shorts (1x pro Woche – lange Videos laufen kaum)
-    - cron: "15 16 * * 5"       # Absicherung
+    # Langes Freitagsvideo abgeschaltet (Dez. 2026): 8 Videos mit je 3–18 Aufrufen. Freitag läuft jetzt wie jeder Tag.
+    # Manuell weiter möglich: workflow_dispatch mode=video.
     # Zeiten nach US-Publikum (65 % USA): News 16:00, Quiz 22:00, Quiz 02:00 deutscher Zeit (Winterzeit, UTC+1)
     - cron: "0 15 * * *"        # täglich: News-Short (US-Vormittag)
     - cron: "40 16 * * *"       # Absicherung

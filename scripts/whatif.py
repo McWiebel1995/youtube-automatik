@@ -580,15 +580,20 @@ def upload_all(out: Path, meta):
 # ----------------------------------------------------------------- Tages-Short zu aktuellen News (Algorithmus-Test)
 NEWS_TASK = """You run "Beyond the If" (science what-if scenarios). Here are today's top science/tech headlines:
 {news}
-Pick the ONE headline with the most viral what-if potential and turn it into a YouTube Short / Instagram Reel.
+The headlines are ONLY inspiration. Pick the ONE with the most viral what-if potential – but if none of them gives a
+big, dramatic, instantly imaginable scenario, IGNORE the news and use a timeless what-if instead (then set "headline" to "evergreen").
 What works on this channel (audience: curious adults in the US, many 55+): CONCRETE, instantly imaginable scenarios
 with one physical object, place or event you can picture in a second – e.g. "What if Hubble crashed into Earth?",
-"What if a giant planet is hiding beyond Neptune?", "What if we banished nighttime forever?" (1,000+ views each).
-What fails: abstract or hard-to-picture ideas – e.g. "What if science didn't need humans?", "What if humans traveled
-one light-day into space?", "What if oceans became heavy water?" (under 40 views). If no headline gives a concrete,
+"What if a giant planet is hiding beyond Neptune?", "What if we banished nighttime forever?", "What if cookies baked
+in space?", "What if we found real dinosaur blood?", "What if two black holes merged?" (870–1,460 views each).
+What fails: abstract, niche or mundane ideas – e.g. "What if science didn't need humans?", "What if oceans became heavy
+water?", "What if climate change created only male alligators?", "What if an oil lamp burned for 8 days?",
+"What if every train floated on air?", "What if we built bridges out of ice?" (under 60 views).
+Big stakes (Earth, the Sun, the Moon, dinosaurs, black holes, the human body, everyday food) beat small curiosities.
+NEVER repeat or closely rephrase one of these already used scenarios: {used} If no headline gives a concrete,
 visual scenario, pick the closest one and make the what-if concrete (a thing, a place, a visible consequence).
 Facts you may use (Wikipedia): {facts}
-Rules: 70–90 words, first sentence is a scroll-stopping hook that references the real news briefly,
+Rules: 70–90 words, first sentence is a scroll-stopping hook (briefly referencing the real news if you used one),
 then the what-if scenario with real science, end with a question to the viewer + "Follow for more what-ifs."
 No invented numbers, no fear-mongering, no real private people. Visuals: 4 scenes (stock or ai, like before).
 Answer ONLY JSON: {{"headline": "...", "question": "What if ...?", "title": "max 80 chars incl #shorts",
@@ -596,18 +601,29 @@ Answer ONLY JSON: {{"headline": "...", "question": "What if ...?", "title": "max
 
 
 def perf_hint():
-    """Lernschleife: welche Themen liefen bisher am besten (aus data/stats)?"""
-    import glob
-    best = []
-    for f in sorted(glob.glob(str(ROOT / "data" / "stats" / "*.json")))[-3:]:
-        try:
-            for ch in json.loads(Path(f).read_text(encoding="utf-8"))["channels"]:
-                if ch["name"] == CFG["name"]:
-                    best += [(r["views"], r["title"]) for r in ch["list"]]
-        except Exception:  # noqa: BLE001
-            pass
-    best = sorted(set(best), reverse=True)[:5]
-    return "\n".join(f"- {t} ({v} views)" for v, t in best) or "no data yet"
+    """Lernschleife: beste und schwächste What-if-Shorts aus dem Analytics-Bericht (data/analytics/report.json)."""
+    def find(o):
+        if isinstance(o, dict):
+            if o.get("key") == "whatif" and "videos" in o:
+                return o
+            o = list(o.values())
+        if isinstance(o, list):
+            for v in o:
+                x = find(v)
+                if x:
+                    return x
+    try:
+        ch = find(json.loads((ROOT / "data" / "analytics" / "report.json").read_text(encoding="utf-8")))
+        vs = [(v["views"], v["title"]) for v in (ch or {}).get("videos", [])
+              if v.get("seconds", 999) <= 60 and v["title"].lower().startswith("what if")]
+    except Exception:  # noqa: BLE001
+        vs = []
+    if not vs:
+        return "no data yet"
+    vs.sort(reverse=True)
+    top = "\n".join(f"- {t} ({v} views)" for v, t in vs[:8])
+    flop = "\n".join(f"- {t} ({v} views)" for v, t in vs[-8:])
+    return f"{top}\nWorst performing (avoid this kind of topic):\n{flop}"
 
 
 def news_short(out: Path, seed=None):
@@ -619,7 +635,7 @@ def news_short(out: Path, seed=None):
     for q in ["science", "space NASA", "physics", "climate", "AI technology", "medicine discovery"]:
         news += google_news(q + " when:2d", 5)
     news_txt = "\n".join(f"- {t}" for t, _ in news[:25])
-    sc = gemini.ask_json(NEWS_TASK.format(news=news_txt, facts="(see below)") +
+    sc = gemini.ask_json(NEWS_TASK.format(news=news_txt, facts="(see below)", used="; ".join(used()[-60:]) or "none") +
                          f"\nBest performing videos so far (prefer similar topics/hooks):\n{perf_hint()}", temperature=0.9)
     wiki = wikipedia(re.sub(r"(?i)^what if\s+", "", sc.get("question", "")).rstrip("?"))
     if wiki:                                                    # Faktencheck-Durchgang mit Wikipedia
@@ -660,8 +676,10 @@ def news_short(out: Path, seed=None):
     karaoke_ass(word_times(a, subs), work / "s.ass", 1080, 1920, 92, 0, align=5, upper=True)
     mix_and_render(work / "short.mp4", a, out / "news_short.mp4", work, work / "s.ass", music_db=-22)
     src_lines = "\n".join(f"- {t}: {u}" for t, _, u in wiki if u)
+    hl = str(sc.get('headline') or '')
+    news_line = '' if hl.lower() in ('', 'evergreen') else f"Based on today's news: {hl}\n"
     meta = {"title": sc["title"][:100], "question": sc.get("question"), "headline": sc.get("headline"),
-            "description": f"{sc['text']}\n\nBased on today's news: {sc.get('headline')}\nBackground:\n{src_lines}\n\n"
+            "description": f"{sc['text']}\n\n{news_line}Background:\n{src_lines}\n\n"
                            "Some scenes are AI-generated illustrations.\n" + " ".join("#" + h.lstrip("#") for h in sc.get("hashtags", [])[:6]),
             "tags": [h.lstrip("#") for h in sc.get("hashtags", [])][:15] + ["shorts", "whatif"]}
     (out / "news_meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -679,6 +697,9 @@ def upload_news_short(out: Path, meta):
     if os.environ.get("IG_TOKEN_WHATIF") or os.environ.get("IG_WHATIF_ALT"):
         import ig_queue
         ig_queue.add("whatif", out / "news_short.mp4", meta["description"][:2000])
+    u = used()
+    u.append(re.sub(r"(?i)\s*#shorts?", "", meta.get("title", "")).strip())
+    USED.write_text(json.dumps(u[-300:], ensure_ascii=False, indent=1), encoding="utf-8")
     upload.mark_uploaded("whatif-news")
 
 
@@ -697,8 +718,6 @@ if __name__ == "__main__":
             if not upload.quota_ok(CFG["token_secret"]):
                 sys.exit(0)
             import datetime as _dt
-            if upload.channel_day().weekday() == 4 and os.environ.get("FORCE_UPLOAD") != "1":
-                print("⏸ Freitag: kein News-Short (Freitag = langes Video + 2 Shorts)."); sys.exit(0)
             if not upload.pace_ok(CFG["token_secret"], label="News"):
                 sys.exit(0)
         m = news_short(Path(a.out))

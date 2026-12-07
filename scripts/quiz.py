@@ -41,6 +41,8 @@ ALL 3 questions must clearly belong to the theme – a viewer must instantly see
 The title must name exactly what the questions are about (if the questions are about oceans, the title says oceans;
 never promise a topic the questions don't cover). Prefer ONE narrow topic over a broad mix.
 Avoid these questions already used: {used}
+Recent quiz titles – choose a DIFFERENT narrow subtopic than all of these (no repeats like "Ancient Roman Engineering Quiz" again):
+{recent}
 Answer ONLY JSON: {{"hook": "max 8 words, e.g. 'Only 1% get all 3 right!'", "title": "max 80 chars incl #shorts, names the exact topic",
  "questions": [{{"q": "...", "options": ["...", "...", "..."], "correct": 0, "explain": "...", "wiki": "Wikipedia article title to verify"}}]}}"""
 THEMES = [
@@ -58,13 +60,14 @@ QUIZ_LOG = ROOT / "data" / "quiz_log.json"
 
 
 PROVEN = ["the human body", "oceans and sea life", "space and planets", "animals", "dinosaurs",
-          "ancient Rome and its engineering"]          # liefen mit 550–1.270 Aufrufen
+          "ancient Rome and its engineering", "the deep sea", "the Moon", "birds", "volcanoes and earthquakes",
+          "the solar system", "the brain"]   # Kern liefen mit 550–1.270 Aufrufen; breiter, damit nichts ausleiert
 
 
 def pick_theme(rnd):
     if os.environ.get("QUIZ_EXPLORE", "0") != "1":   # Erholungsphase: nur Bewährtes, nicht 2x hintereinander dasselbe
         log = json.loads(QUIZ_LOG.read_text()) if QUIZ_LOG.exists() else []
-        recent = [x["theme"] for x in log[-2:]]
+        recent = [x["theme"] for x in log[-5:]]     # mind. 5 Quizze Abstand pro Thema (Rom lief ~10x)
         return rnd.choice([t for t in PROVEN if t not in recent] or PROVEN), "bewährt"
     """Lernende Auswahl: neue Themen zuerst je 2x testen, danach meist die besten, aber immer etwas Neues."""
     stats = json.loads(THEME_STATS.read_text()) if THEME_STATS.exists() else {}
@@ -121,7 +124,9 @@ def make_quiz(rnd):
     if not theme:
         theme, why = pick_theme(rnd)
     print(f"  Thema: {theme} ({why})")
-    qz = gemini.ask_json(QUIZ_TASK.format(theme=theme, used="; ".join(used[-80:]) or "none"), temperature=0.9)
+    _log = json.loads(QUIZ_LOG.read_text()) if QUIZ_LOG.exists() else []
+    recent = "; ".join(re.sub(r"(?i)\s*#shorts", "", x.get("title", "")) for x in _log[-30:]) or "none"
+    qz = gemini.ask_json(QUIZ_TASK.format(theme=theme, used="; ".join(used[-80:]) or "none", recent=recent), temperature=0.9)
     facts = []
     for q in qz["questions"][:3]:
         for t, x, _ in wi.wikipedia(q.get("wiki") or q["q"], 1):
@@ -377,8 +382,6 @@ if __name__ == "__main__":
         if not upload.quota_ok(wi.CFG["token_secret"]):
             sys.exit(0)
         import datetime as _dt
-        if upload.channel_day().weekday() == 4 and os.environ.get("FORCE_UPLOAD") != "1":
-            print("⏸ Freitag: kein Quiz (Freitag = langes Video + 2 Shorts)."); sys.exit(0)
         if not upload.pace_ok(wi.CFG["token_secret"], label="Quiz"):
             sys.exit(0)
     m = build(Path(a.out))
