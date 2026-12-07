@@ -34,5 +34,32 @@
   "count": 1,
   "used": false,
   "first": "2026-11-26"
+ },
+ "liver": {
+  "topic": "Liver",
+  "users": [
+   "@JohnSkogen"
+  ],
+  "count": 1,
+  "used": false,
+  "first": "2026-12-07"
+ },
+ "sea otter": {
+  "topic": "Sea otter",
+  "users": [
+   "@amandavasquez2307"
+  ],
+  "count": 1,
+  "used": false,
+  "first": "2026-12-07"
+ },
+ "whale": {
+  "topic": "Whale",
+  "users": [
+   "@amandavasquez2307"
+  ],
+  "count": 1,
+  "used": false,
+  "first": "2026-12-07"
  }
 }
