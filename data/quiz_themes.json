@@ -4,36 +4,36 @@
   "score": 1.0
  },
  "the human body": {
-  "n": 4,
-  "score": 0.608
+  "n": 5,
+  "score": 0.545
  },
  "space and planets": {
-  "n": 7,
-  "score": 0.598
- },
- "animals": {
-  "n": 6,
-  "score": 0.533
+  "n": 8,
+  "score": 0.538
  },
  "oceans and sea life": {
-  "n": 7,
-  "score": 0.48
+  "n": 8,
+  "score": 0.43
  },
- "ancient Rome and its engineering": {
-  "n": 7,
-  "score": 0.475
+ "animals": {
+  "n": 8,
+  "score": 0.418
  },
  "the five senses": {
   "n": 1,
-  "score": 0.396
+  "score": 0.398
+ },
+ "ancient Rome and its engineering": {
+  "n": 10,
+  "score": 0.351
  },
  "trees and plants": {
   "n": 2,
-  "score": 0.259
+  "score": 0.26
  },
  "dinosaurs": {
-  "n": 6,
-  "score": 0.215
+  "n": 7,
+  "score": 0.218
  },
  "black holes and stars": {
   "n": 2,
@@ -41,10 +41,10 @@
  },
  "insects": {
   "n": 2,
-  "score": 0.173
+  "score": 0.176
  },
  "electricity and energy": {
   "n": 1,
-  "score": 0.013
+  "score": 0.014
  }
 }
