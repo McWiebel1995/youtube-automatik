@@ -61,8 +61,8 @@ For EVERY segment choose ONE visual:
   - "ai": a scene that cannot be filmed (Earth without Moon, giant tsunami over a city…) -> give a detailed,
     photorealistic cinematic image prompt (wide shot, lighting, 16:9, no text)
 Mix both; about half "ai". Keep every visual safe (no gore, no real people).
-Also write 2 YouTube Shorts (each 60–85 words, standalone, strong hook in the first sentence, ending with
-"Full video on the channel."), each using 3–4 of the segment visuals (by index).
+Also write 2 YouTube Shorts (each 60–85 words, standalone, strong hook in the first sentence, ending with a short
+question to the viewer and then exactly "Follow for more what-ifs!"), each using 3–4 of the segment visuals (by index).
 Answer ONLY JSON:
 {{"title": "max 70 chars, clickable, no clickbait lies", "segments": [{{"text": "...", "visual": {{"kind": "stock|ai",
   "query": "...", "prompt": "..."}}}}], "shorts": [{{"title": "max 80 chars incl #shorts", "text": "...",
@@ -363,6 +363,42 @@ def karaoke_ass(words, path, w, h, size, margin_v, align=2, upper=False, per=3):
     path.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
+FOLLOW_LINE = "Follow for more what-ifs!"
+
+
+def with_follow(text):
+    """Folge-Aufruf am Ende des Short-Texts absichern (falls das Skript ihn vergessen hat)."""
+    text = text.strip()
+    tail = text[-120:].lower()
+    return text if "follow" in tail else f"{text} {FOLLOW_LINE}"
+
+
+def follow_banner(ass_path, total, w=1080, h=1920, secs=4.0):
+    """Gelbes „FOLLOW FOR MORE WHAT-IFS“-Banner oben in den letzten Sekunden des Shorts."""
+    def ts(x):
+        hh, r = divmod(max(0, x), 3600)
+        mm, ss = divmod(r, 60)
+        return f"{int(hh)}:{int(mm):02d}:{ss:05.2f}"
+    name = "Poppins ExtraBold" if CAP_FONT.exists() else ("Montserrat" if FONT.exists() else "DejaVu Sans")
+    style = (f"Style: F,{name},64,&H00000000,&H000000FF,&H0000D7FF,&H00000000,0,0,0,0,100,100,1,0,3,18,0,8,"
+             f"60,60,{int(h * 0.14)},1\n")
+    txt = ass_path.read_text(encoding="utf-8").replace("\n[Events]", style + "\n[Events]", 1)
+    a = max(0.0, total - secs)
+    txt += (f"Dialogue: 1,{ts(a)},{ts(total)},F,,0,0,0,,"
+            "{\\fad(250,0)\\t(0,250,\\fscx108\\fscy108)\\t(250,450,\\fscx100\\fscy100)}FOLLOW FOR MORE WHAT-IFS\n")
+    ass_path.write_text(txt, encoding="utf-8")
+
+
+def sub_footer(yt):
+    """Abo-Zeile für Short-Beschreibungen, mit Ein-Klick-Abo-Link (sub_confirmation)."""
+    line = "🔔 Follow Beyond the If for new science what-ifs every week!"
+    try:
+        cid = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+        return f"{line}\nSubscribe: https://www.youtube.com/channel/{cid}?sub_confirmation=1"
+    except Exception:  # noqa: BLE001
+        return line
+
+
 def music_bed(seconds, work):
     import fetch_sounds as fsd
     key = os.environ.get("FREESOUND_API_KEY")
@@ -486,6 +522,7 @@ def build(out: Path, minutes=9.0, seed=None):
         print("▶ Shorts-Stimmen …")
         short_audio = []
         for k, sh in enumerate(sc.get("shorts", [])[:2]):
+            sh["text"] = with_follow(sh["text"])
             short_audio.append(narrate(voice, ref, sentences(sh["text"]), work, f"sh{k}"))
 
     # ---- langes Video
@@ -529,6 +566,7 @@ def build(out: Path, minutes=9.0, seed=None):
             sclips.append(dst)
         xfade_concat(sclips, [per] * len(sclips), work / f"sh{k}.mp4", fade)
         karaoke_ass(word_times(a, subs), work / f"sh{k}.ass", 1080, 1920, 92, 0, align=5, upper=True)
+        follow_banner(work / f"sh{k}.ass", total)
         mix_and_render(work / f"sh{k}.mp4", a, out / f"short{k + 1}.mp4", work, work / f"sh{k}.ass", music_db=-22)
         shorts_meta.append({"title": sh.get("title", sc["title"])[:100], "text": sh["text"]})
 
@@ -566,9 +604,10 @@ def upload_all(out: Path, meta):
     except Exception as e:  # noqa: BLE001
         print(f"  ⚠ Playlist: {e}")
     print(f"  ✓ https://youtu.be/{vid}")
+    foot = sub_footer(yt)
     for k, sm in enumerate(meta["shorts"]):
         sv = upload.upload(yt, out / f"short{k + 1}.mp4",
-                           {"title": sm["title"], "description": sm["text"] + f"\n\nFull video: https://youtu.be/{vid}\n#shorts #whatif",
+                           {"title": sm["title"], "description": sm["text"] + f"\n\nFull video: https://youtu.be/{vid}\n{foot}\n#shorts #whatif",
                             "tags": ["shorts", "whatif", "science"]}, ch)
         print(f"  ✓ Short: https://youtu.be/{sv}")
     u = used()
@@ -594,7 +633,7 @@ NEVER repeat or closely rephrase one of these already used scenarios: {used} If 
 visual scenario, pick the closest one and make the what-if concrete (a thing, a place, a visible consequence).
 Facts you may use (Wikipedia): {facts}
 Rules: 70–90 words, first sentence is a scroll-stopping hook (briefly referencing the real news if you used one),
-then the what-if scenario with real science, end with a question to the viewer + "Follow for more what-ifs."
+then the what-if scenario with real science, end with a question to the viewer + "Follow for more what-ifs!"
 No invented numbers, no fear-mongering, no real private people. Visuals: 4 scenes (stock or ai, like before).
 Answer ONLY JSON: {{"headline": "...", "question": "What if ...?", "title": "max 80 chars incl #shorts",
  "text": "...", "visuals": [{{"kind": "stock|ai", "query": "...", "prompt": "..."}}], "hashtags": ["..."]}}"""
@@ -651,6 +690,7 @@ def news_short(out: Path, seed=None):
     with modal.enable_output(), app.run():
         download_flux.remote()
         voice, img = Voice(), ImageFlux()
+        sc["text"] = with_follow(sc["text"])
         a, subs = narrate(voice, ref, sentences(sc["text"]), work, "n")
         srcs, used_ids = [], set()
         for i, v in enumerate((sc.get("visuals") or [])[:5]):
@@ -674,6 +714,7 @@ def news_short(out: Path, seed=None):
         clips.append(dst)
     xfade_concat(clips, [per] * len(clips), work / "short.mp4", fade)
     karaoke_ass(word_times(a, subs), work / "s.ass", 1080, 1920, 92, 0, align=5, upper=True)
+    follow_banner(work / "s.ass", len(a) / SR)
     mix_and_render(work / "short.mp4", a, out / "news_short.mp4", work, work / "s.ass", music_db=-22)
     src_lines = "\n".join(f"- {t}: {u}" for t, _, u in wiki if u)
     hl = str(sc.get('headline') or '')
@@ -692,6 +733,10 @@ def upload_news_short(out: Path, meta):
     yt = upload.service(os.environ[CFG["token_secret"]])
     upload.check_channel(yt, CFG)
     ch = {"category_id": CFG.get("category_id", "28"), "made_for_kids": False, "privacy": "public", "name": CFG["name"]}
+    meta = dict(meta)
+    foot = sub_footer(yt)
+    d = meta.get("description", "")
+    meta["description"] = d.replace("\n\nBackground:", f"\n\n{foot}\n\nBackground:", 1) if "\n\nBackground:" in d else f"{d}\n\n{foot}"
     vid = upload.upload(yt, out / "news_short.mp4", meta, ch)
     print(f"  ✓ Short: https://youtu.be/{vid}")
     if os.environ.get("IG_TOKEN_WHATIF") or os.environ.get("IG_WHATIF_ALT"):
