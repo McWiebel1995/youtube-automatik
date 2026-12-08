@@ -185,8 +185,20 @@ def score_dots(d, done):
         d.ellipse((x - 20, 150, x + 20, 190), fill=col)
 
 
+def follow_pill(d, y, text, t=1.0):
+    """Gelbes Folge-Banner, poppt in den ersten 0,3 s leicht auf."""
+    sc = 1.0 + 0.08 * max(0.0, 1 - abs(t - 0.15) / 0.15) if t < 0.3 else 1.0
+    size = 56
+    while size > 36 and d.textlength(text, font=font(size)) + 90 > W - 200:
+        size -= 2
+    f = font(int(size * sc))
+    w = d.textlength(text, font=f) + 90
+    card(d, (W / 2 - w / 2, y - 55 * sc, W / 2 + w / 2, y + 55 * sc), (255, 210, 0, 255), radius=55)
+    d.text((W / 2, y), text, font=f, fill=(20, 20, 30), anchor="mm")
+
+
 def frame(bg, q, idx, state, t_count, hook=None, episode=None):
-    """state: 'hook' | 'ask' | 'count' | 'reveal' | 'outro'"""
+    """state: 'hook' | 'ask' | 'count' | 'reveal' | 'bridge' | 'outro'"""
     im = bg.copy()
     d = ImageDraw.Draw(im, "RGBA")
     header(d, episode)
@@ -200,13 +212,23 @@ def frame(bg, q, idx, state, t_count, hook=None, episode=None):
         d.text((W / 2, y + 80), "Question 3 is the hardest...", font=font(56, bold=False), fill=(255, 210, 90), anchor="mm")
         score_dots(d, 0)
         return im
+    if state == "bridge":                                 # Folge-Aufruf vor der schwersten Frage
+        d.text((W / 2, H // 2 - 330), "2/2?", font=font(200), fill="white", anchor="mm")
+        d.text((W / 2, H // 2 - 170), "STILL PERFECT?", font=font(80), fill="white", anchor="mm")
+        follow_pill(d, H // 2 + 10, "FOLLOW FOR DAILY QUIZZES", t_count)
+        d.text((W / 2, H // 2 + 200), "Question 3 is the hardest...", font=font(58, bold=False),
+               fill=(255, 210, 90), anchor="mm")
+        score_dots(d, 2)
+        return im
     if state == "outro":
         f = font(88)
-        y = H // 2 - 260
-        for ln in wrap(d, "Got 3/3?", f, W - 160) + wrap(d, "Comment 3/3!", f, W - 160):
+        y = H // 2 - 300
+        for ln in wrap(d, "How many did you get?", f, W - 160) + wrap(d, "Comment your score!", f, W - 160):
             d.text((W / 2, y), ln, font=f, fill="white", anchor="mm")
             y += 115
-        y += 90
+        y += 60
+        follow_pill(d, y, "FOLLOW FOR THE NEXT QUIZ", t_count)
+        y += 170
         for ln in wrap(d, "Next quiz topic? Comment it below and I'll make it!", font(58, bold=False), W - 200):
             d.text((W / 2, y), ln, font=font(58, bold=False), fill=(255, 210, 90), anchor="mm")
             y += 78
@@ -283,7 +305,9 @@ def build(out: Path, seed=None):
                for i, q in enumerate(qs)]
         a_r = [say(f"It's {'ABC'[q['correct']]}! {q['options'][q['correct']]}. {q.get('explain', '')}", f"r{i}")
                for i, q in enumerate(qs)]
-        a_out = say("Got all three? Comment three out of three! And tell me the topic for my next quiz, I read every comment.", "out")
+        a_br = say("Two out of two? Hit follow, and let's see if you can beat the hardest one!", "bridge")
+        a_out = say("How many did you get? Comment your score, and follow for the next quiz! "
+                    "Want a topic? Tell me below, I read every comment.", "out")
     # Zeitplan
     timeline, t = [], 0.0
     timeline.append(("hook", None, 0, t, t + len(a_hook) / SR + 0.4, a_hook))
@@ -297,6 +321,10 @@ def build(out: Path, seed=None):
         d_rev = max(REVEAL, len(a_r[i]) / SR + 0.5)
         timeline.append(("reveal", q, i, t, t + d_rev, a_r[i]))
         t += d_rev
+        if i == 1 and len(qs) > 2:                     # Brücke nach Frage 2: "2/2? Follow …"
+            d_br = len(a_br) / SR + 0.3
+            timeline.append(("bridge", None, 1, t, t + d_br, a_br))
+            t += d_br
     timeline.append(("outro", None, 0, t, t + len(a_out) / SR + 0.6, a_out))
     total = t + len(a_out) / SR + 0.6
     # Audio
@@ -321,7 +349,8 @@ def build(out: Path, seed=None):
         tt = n / FPS
         seg = next((x for x in timeline if x[3] <= tt < x[4]), timeline[-1])
         state, q, i, t0 = seg[0], seg[1], seg[2], seg[3]
-        key = (state, i) if state != "count" else (state, i, int((tt - t0) * 10))
+        key = ((state, i) if state not in ("count", "bridge", "outro") else
+               (state, i, int((tt - t0) * 10)) if state == "count" else (state, i, min(int((tt - t0) * FPS), 10)))
         if key not in cache:
             cache.clear() if len(cache) > 50 else None
             cache[key] = np.asarray(frame(bg, q, i, state, tt - t0, qz["hook"], qz.get("episode")).convert("RGB")).tobytes()
@@ -347,7 +376,11 @@ def upload_quiz(out: Path, meta):
     yt = upload.service(os.environ[wi.CFG["token_secret"]])
     upload.check_channel(yt, wi.CFG)
     ch = {"category_id": "28", "made_for_kids": False, "privacy": "public", "name": wi.CFG["name"]}
-    vid = upload.upload(yt, out / "quiz_short.mp4", meta, ch)
+    up = dict(meta)
+    d = up.get("description", "")
+    foot = wi.sub_footer(yt).replace("new science what-ifs every week", "daily science quizzes")
+    up["description"] = d.replace("\n#shorts", f"\n{foot}\n#shorts", 1) if "\n#shorts" in d else f"{d}\n\n{foot}"
+    vid = upload.upload(yt, out / "quiz_short.mp4", up, ch)
     print(f"  ✓ Quiz: https://youtu.be/{vid}")
     log = json.loads(QUIZ_LOG.read_text()) if QUIZ_LOG.exists() else []
     import datetime as _dt
