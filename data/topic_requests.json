@@ -5,9 +5,18 @@
    "@amandavasquez2307"
   ],
   "count": 1,
-  "used": false,
+  "used": true,
   "first": "2026-11-21",
-  "refs": []
+  "refs": [
+   {
+    "user": "@amandavasquez2307",
+    "src": "yt",
+    "id": "UgxLr__2UiAjvs1gtB54AaABAg",
+    "thanked": true
+   }
+  ],
+  "used_on": "2026-12-08",
+  "video": "zHRbLOi_Vws"
  },
  "cream ice overrun": {
   "topic": "Ice Cream Overrun",
@@ -17,7 +26,13 @@
   "count": 1,
   "used": false,
   "first": "2026-11-24",
-  "refs": []
+  "refs": [
+   {
+    "user": "@mikezaibel6748",
+    "src": "yt",
+    "id": "UgwLcUweezBoSV0MSQN4AaABAg"
+   }
+  ]
  },
  "ocean pacific": {
   "topic": "Pacific Ocean",
@@ -27,7 +42,13 @@
   "count": 1,
   "used": false,
   "first": "2026-11-26",
-  "refs": []
+  "refs": [
+   {
+    "user": "@jamessilver347",
+    "src": "yt",
+    "id": "UgzfOtZTQ4zliCGpaOh4AaABAg"
+   }
+  ]
  },
  "liver": {
   "topic": "Liver",
@@ -37,7 +58,13 @@
   "count": 1,
   "used": false,
   "first": "2026-12-07",
-  "refs": []
+  "refs": [
+   {
+    "user": "@JohnSkogen",
+    "src": "yt",
+    "id": "UgzfwF-wxr5BL8bYwmJ4AaABAg"
+   }
+  ]
  },
  "otter sea": {
   "topic": "Sea otter",
@@ -47,6 +74,12 @@
   "count": 1,
   "used": false,
   "first": "2026-12-07",
-  "refs": []
+  "refs": [
+   {
+    "user": "@amandavasquez2307",
+    "src": "yt",
+    "id": "UgxLr__2UiAjvs1gtB54AaABAg"
+   }
+  ]
  }
 }
