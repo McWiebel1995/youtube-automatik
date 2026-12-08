@@ -113,12 +113,13 @@ def wrap(d, text, f, maxw):
 # ----------------------------------------------------------------- Inhalt
 def make_quiz(rnd):
     used = json.loads(USED.read_text(encoding="utf-8")) if USED.exists() else []
-    theme, why, asked = None, "", []
+    theme, why, asked, qz_req = None, "", [], None
     try:                                              # Zuschauerwünsche aus den Kommentaren (topic_requests.py)
         import topic_requests
         top = topic_requests.top_open(topic_requests.collect())
-        if top and rnd.random() < float(os.environ.get("QUIZ_REQUEST_SHARE", "0")):   # pausiert, bis Kanal erholt
+        if top and rnd.random() < float(os.environ.get("QUIZ_REQUEST_SHARE", "0.34")):   # ~jedes 3. Quiz ein Wunsch
             theme, why, asked = top["topic"], f"Zuschauerwunsch ({top['count']}x)", top["users"][:2]
+            qz_req = top
     except Exception as e:  # noqa: BLE001
         print(f"  ⚠ Themenwünsche: {str(e)[:120]}")
     if not theme:
@@ -139,6 +140,7 @@ def make_quiz(rnd):
                              "\n\nQuiz JSON:\n" + json.dumps(qz, ensure_ascii=False), temperature=0.2)
     qz["theme"] = theme
     qz["asked_by"] = asked
+    qz["request"] = qz_req
     log = json.loads(QUIZ_LOG.read_text()) if QUIZ_LOG.exists() else []
     qz["episode"] = len(log) + 1
     if asked:                                         # "You asked for it!" – Wunsch sichtbar machen
@@ -197,7 +199,7 @@ def follow_pill(d, y, text, t=1.0):
     d.text((W / 2, y), text, font=f, fill=(20, 20, 30), anchor="mm")
 
 
-def frame(bg, q, idx, state, t_count, hook=None, episode=None):
+def frame(bg, q, idx, state, t_count, hook=None, episode=None, by=None):
     """state: 'hook' | 'ask' | 'count' | 'reveal' | 'bridge' | 'outro'"""
     im = bg.copy()
     d = ImageDraw.Draw(im, "RGBA")
@@ -210,6 +212,15 @@ def frame(bg, q, idx, state, t_count, hook=None, episode=None):
             d.text((W / 2, y), ln, font=f, fill="white", anchor="mm")
             y += 120
         d.text((W / 2, y + 80), "Question 3 is the hardest...", font=font(56, bold=False), fill=(255, 210, 90), anchor="mm")
+        if by:                                         # Zuschauerwunsch: Namen nur einblenden (nicht vorlesen)
+            names = " & ".join("@" + u.lstrip("@") for u in by[:2])
+            size = 60
+            while size > 34 and d.textlength(names, font=font(size)) > W - 160:
+                size -= 2
+            card(d, (80, y + 150, W - 80, y + 330), (255, 255, 255, 38), radius=40)
+            d.text((W / 2, y + 205), names, font=font(size), fill="white", anchor="mm")
+            d.text((W / 2, y + 275), "you commented - here's your quiz!", font=font(46, bold=False),
+                   fill=(255, 210, 90), anchor="mm")
         score_dots(d, 0)
         return im
     if state == "bridge":                                 # Folge-Aufruf vor der schwersten Frage
@@ -310,8 +321,9 @@ def build(out: Path, seed=None):
                     "Want a topic? Tell me below, I read every comment.", "out")
     # Zeitplan
     timeline, t = [], 0.0
-    timeline.append(("hook", None, 0, t, t + len(a_hook) / SR + 0.4, a_hook))
-    t += len(a_hook) / SR + 0.4
+    d_hook = len(a_hook) / SR + (1.4 if qz.get("asked_by") else 0.4)   # Wunsch: Namen länger lesbar
+    timeline.append(("hook", None, 0, t, t + d_hook, a_hook))
+    t += d_hook
     for i, q in enumerate(qs):
         d_ask = len(a_q[i]) / SR + 0.3
         timeline.append(("ask", q, i, t, t + d_ask, a_q[i]))
@@ -353,7 +365,7 @@ def build(out: Path, seed=None):
                (state, i, int((tt - t0) * 10)) if state == "count" else (state, i, min(int((tt - t0) * FPS), 10)))
         if key not in cache:
             cache.clear() if len(cache) > 50 else None
-            cache[key] = np.asarray(frame(bg, q, i, state, tt - t0, qz["hook"], qz.get("episode")).convert("RGB")).tobytes()
+            cache[key] = np.asarray(frame(bg, q, i, state, tt - t0, qz["hook"], qz.get("episode"), qz.get("asked_by")).convert("RGB")).tobytes()
         p.stdin.write(cache[key])
     p.stdin.close()
     p.wait()
@@ -361,7 +373,8 @@ def build(out: Path, seed=None):
     wi.mix_and_render(work / "v.mp4", vo[: int(total * SR)], out / "quiz_short.mp4", work, work / "none.ass", music_db=-24)
     meta = {"title": qz["title"][:100], "theme": qz["theme"], "questions": qs,
             "episode": qz.get("episode"), "asked_by": qz.get("asked_by", []),
-            "description": (f"Topic requested by {' & '.join(qz['asked_by'])} – thanks! 🙌\n\n" if qz.get("asked_by") else "") +
+            "request": qz.get("request"),
+            "description": (f"Topic requested by {_mention(qz, 'yt')} – thanks! 🙌\n\n" if qz.get("asked_by") else "") +
                            "Test yourself! " + " | ".join(q["q"] for q in qs) +
 
                            "\n\nAnswers explained in the video.\n#shorts #quiz #science #trivia #beyondtheif",
@@ -369,6 +382,16 @@ def build(out: Path, seed=None):
     (out / "quiz_meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     subprocess.run(["rm", "-rf", str(work)])
     return meta
+
+
+def _mention(qz, platform):
+    try:
+        import topic_requests
+        if qz.get("request"):
+            return topic_requests.mention(qz["request"], platform)
+    except Exception:  # noqa: BLE001
+        pass
+    return " & ".join(qz.get("asked_by", []))
 
 
 def upload_quiz(out: Path, meta):
@@ -389,9 +412,15 @@ def upload_quiz(out: Path, meta):
     if meta.get("asked_by"):
         try:
             import topic_requests
-            topic_requests.mark_used(meta["theme"])
-        except Exception:  # noqa: BLE001
-            pass
+            topic_requests.mark_used(meta["theme"], vid)
+            reqs = topic_requests.merge(topic_requests._load(topic_requests.FILE, {}))
+            e = reqs.get(topic_requests.key(meta["theme"]))
+            if e:
+                thanked = topic_requests.thank_requesters(e, vid, yt)
+                topic_requests.FILE.write_text(json.dumps(reqs, ensure_ascii=False, indent=1), encoding="utf-8")
+                print(f"  ✓ Wünschende benachrichtigt: {', '.join(thanked) or '–'}")
+        except Exception as ex:  # noqa: BLE001
+            print(f"  ⚠ Themenwunsch: {str(ex)[:120]}")
     QUIZ_LOG.write_text(json.dumps(log[-400:], ensure_ascii=False, indent=1), encoding="utf-8")
     used = json.loads(USED.read_text(encoding="utf-8")) if USED.exists() else []
     USED.write_text(json.dumps((used + [q["q"] for q in meta["questions"]])[-500:], ensure_ascii=False, indent=1),
@@ -399,7 +428,10 @@ def upload_quiz(out: Path, meta):
     if os.environ.get("IG_TOKEN_WHATIF") or os.environ.get("IG_WHATIF_ALT"):
         import ig_queue
         cta = "💬 Comment QUIZ and I'll DM you 3 bonus questions!\n\n"   # -> ig_dm.py beantwortet automatisch
-        ig_queue.add("whatif", out / "quiz_short.mp4", cta + meta["description"])
+        desc = meta["description"]
+        if meta.get("request"):                        # auf Instagram die IG-Nutzer per @ verlinken
+            desc = desc.replace(_mention(meta, "yt"), _mention(meta, "ig"), 1)
+        ig_queue.add("whatif", out / "quiz_short.mp4", cta + desc)
     upload.mark_uploaded(os.environ.get("QUIZ_LOCK", "whatif-quiz"))
 
 
