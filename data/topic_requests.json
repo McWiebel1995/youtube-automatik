@@ -43,15 +43,18 @@
    "@jamessilver347"
   ],
   "count": 1,
-  "used": false,
+  "used": true,
   "first": "2026-11-26",
   "refs": [
    {
     "user": "@jamessilver347",
     "src": "yt",
-    "id": "UgzfOtZTQ4zliCGpaOh4AaABAg"
+    "id": "UgzfOtZTQ4zliCGpaOh4AaABAg",
+    "thanked": true
    }
-  ]
+  ],
+  "used_on": "2026-12-09",
+  "video": "cA-2JBEhE2E"
  },
  "liver": {
   "topic": "Liver",
