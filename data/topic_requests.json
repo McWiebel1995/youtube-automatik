@@ -62,15 +62,18 @@
    "@JohnSkogen"
   ],
   "count": 1,
-  "used": false,
+  "used": true,
   "first": "2026-12-07",
   "refs": [
    {
     "user": "@JohnSkogen",
     "src": "yt",
-    "id": "UgzfwF-wxr5BL8bYwmJ4AaABAg"
+    "id": "UgzfwF-wxr5BL8bYwmJ4AaABAg",
+    "thanked": true
    }
-  ]
+  ],
+  "used_on": "2026-12-10",
+  "video": "_95BdtG9tQ0"
  },
  "otter sea": {
   "topic": "Sea otter",
