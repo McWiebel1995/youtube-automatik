@@ -81,14 +81,17 @@
    "@amandavasquez2307"
   ],
   "count": 1,
-  "used": false,
+  "used": true,
   "first": "2026-12-07",
   "refs": [
    {
     "user": "@amandavasquez2307",
     "src": "yt",
-    "id": "UgxLr__2UiAjvs1gtB54AaABAg"
+    "id": "UgxLr__2UiAjvs1gtB54AaABAg",
+    "thanked": true
    }
-  ]
+  ],
+  "used_on": "2026-12-12",
+  "video": "b9Louqi1R2o"
  }
 }
