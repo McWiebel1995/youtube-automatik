@@ -1450,5 +1450,38 @@
   "ig": "18147541309620861",
   "link": "https://www.instagram.com/reel/Dg4HV9dBEUF/",
   "at": "2026-12-13T05:21:32"
+ },
+ "Gyn9BCPpYZo": {
+  "status": "matched",
+  "ig": "18088580372747950"
+ },
+ "s20Zka6ewGI": {
+  "status": "matched",
+  "ig": "18380946961208387"
+ },
+ "_bZew2JUdhM": {
+  "status": "matched",
+  "ig": "17886991284533809"
+ },
+ "bdOmfxLsw7g": {
+  "status": "matched",
+  "ig": "18147541309620861"
+ },
+ "2tU0lotIAHQ": {
+  "status": "matched",
+  "ig": "18103971749086938"
+ },
+ "lcGISXM--q4": {
+  "status": "matched",
+  "ig": "17974126844963219"
+ },
+ "TxUV_YT8BCY": {
+  "status": "matched",
+  "ig": "18120638926824788"
+ },
+ "9A2Fvv-Vj5c": {
+  "status": "retry",
+  "tries": 1,
+  "error": "An unexpected error has occurred. Please retry your request later. (Code 2/None)"
  }
 }
