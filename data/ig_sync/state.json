@@ -1508,5 +1508,34 @@
   "ig": "18082058504446635",
   "link": "https://www.instagram.com/reel/Dg93Mm_RPp_/",
   "at": "2026-12-15T10:55:52"
+ },
+ "L_IkNZgoVlo": {
+  "status": "matched",
+  "ig": "18082058504446635"
+ },
+ "kumAsNHAZvk": {
+  "status": "matched",
+  "ig": "17894151399620340"
+ },
+ "hGwDRJSN_hw": {
+  "status": "matched",
+  "ig": "18450174310178106"
+ },
+ "bdQxaIqRoZI": {
+  "status": "matched",
+  "ig": "18163022029507894"
+ },
+ "Xw2lNjdxpvU": {
+  "status": "matched",
+  "ig": "17922719409531409"
+ },
+ "Ogf3KwOex8U": {
+  "status": "matched",
+  "ig": "18154739194578909"
+ },
+ "DyatiB6HmW4": {
+  "status": "retry",
+  "tries": 1,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261216-064131.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
  }
 }
