@@ -29,12 +29,17 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q requests pyyaml numpy faster-whisper
           mkdir -p fonts && curl -fsSL -o fonts/BowlbyOne.ttf "https://github.com/google/fonts/raw/main/ofl/bowlbyone/BowlbyOne-Regular.ttf"
+      - uses: actions/cache@v4
+        with:
+          path: filme
+          key: filmklassiker-${{ hashFiles('config/filmklassiker.yaml') }}
+          restore-keys: filmklassiker-
       - name: Ausführen
         env:
           MODE: ${{ inputs.mode }}
           FILM: ${{ inputs.film }}
           CLIP: ${{ inputs.clip }}
-        run: python scripts/filmklassiker.py "$MODE" --film "$FILM" --clip "$CLIP"
+        run: python scripts/filmklassiker.py "$MODE" --film "$FILM" --clip "$CLIP" --films filme
       - name: Vorschau ablegen
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

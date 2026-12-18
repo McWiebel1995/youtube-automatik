@@ -66,16 +66,19 @@ def fetch(key, film, work):
 
 def words_of(src, a=0.0, dur=None, model="small.en"):
     from faster_whisper import WhisperModel
-    wav = Path(str(src) + ".16k.wav")
+    wav = Path("work") / (Path(src).stem + "_16k.wav")
+    wav.parent.mkdir(exist_ok=True)
     run("ffmpeg", "-y", "-loglevel", "error", "-ss", a, *(["-t", dur] if dur else []), "-i", src,
         "-vn", "-ac", 1, "-ar", 16000, wav)
+    with wave.open(str(wav)) as w:                   # selbst einlesen: neue av-Versionen brechen faster-whisper
+        audio = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768
     segs, _ = WhisperModel(model, device="cpu", compute_type="int8").transcribe(
-        str(wav), language="en", word_timestamps=True, condition_on_previous_text=False)
+        audio, language="en", word_timestamps=True, condition_on_previous_text=False)
     return [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in segs for w in s.words or [] if w.word.strip()]
 
 
-def analyse(key, film, work, out):
-    src = fetch(key, film, work)
+def analyse(key, film, films, out):
+    src = fetch(key, film, films)
     out.mkdir(parents=True, exist_ok=True)
     info = run("ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height,r_frame_rate:format=duration",
                "-of", "json", src)
@@ -202,10 +205,10 @@ def group(words, size=3):
     return out + ([cur] if cur else [])
 
 
-def render(clip, cfg, work, out, font, fonts):
+def render(clip, cfg, work, out, font, fonts, films):
     film = cfg["films"][clip["film"]]
     rights_ok(clip["film"], film)
-    src = fetch(clip["film"], film, work)
+    src = fetch(clip["film"], film, films)
     out.mkdir(parents=True, exist_ok=True)
     cid = clip["id"]
     parts, total = [], 0.0
@@ -264,6 +267,7 @@ def main():
     ap.add_argument("--clip", default="alle")
     ap.add_argument("--out", default="out")
     ap.add_argument("--work", default="work")
+    ap.add_argument("--films", default="filme")
     ap.add_argument("--font", default="Bowlby One")
     ap.add_argument("--fonts", default="fonts")
     a = ap.parse_args()
@@ -274,13 +278,13 @@ def main():
         for k, f in cfg["films"].items():
             if a.film in ("alle", k):
                 rights_ok(k, f)
-                analyse(k, f, work, out)
+                analyse(k, f, Path(a.films), out)
         return
     todo = [c for c in cfg["clips"] if a.clip in ("alle", c["id"])]
     if not todo:
         raise SystemExit("❌ Kein passender Clip in config/filmklassiker.yaml")
     for c in todo:
-        render(c, cfg, work, out, a.font, a.fonts)
+        render(c, cfg, work, out, a.font, a.fonts, Path(a.films))
 
 
 if __name__ == "__main__":
