@@ -226,7 +226,7 @@ def render(clip, cfg, work, out, font, fonts, films):
         a, b, x, z = list(sh) + [0.5, 1.0][len(sh) - 2:]
         n = round((b - a) * FPS)
         p = work / f"{cid}_{i}.mp4"
-        vf = (f"scale=w='trunc(iw*sar/2)*2':h=ih,setsar=1,fps={FPS},crop=w='min(iw,ih*9/16)/{z}':h='ih/{z}':"
+        vf = (f"{film.get('filter', 'null')},scale=w='trunc(iw*sar/2)*2':h=ih,setsar=1,fps={FPS},crop=w='min(iw,ih*9/16)/{z}':h='ih/{z}':"
               f"x='clip(iw*{x}-ow/2,0,iw-ow)':y='(ih-oh)*0.2',scale={W}:{H}:flags=lanczos,setsar=1")
         run("ffmpeg", "-y", "-loglevel", "error", "-ss", a, "-t", b - a + .2, "-i", src, "-an", "-vf", vf,
             "-frames:v", n, "-c:v", "libx264", "-preset", "veryfast", "-crf", 14, "-pix_fmt", "yuv420p", p)
@@ -255,11 +255,11 @@ def render(clip, cfg, work, out, font, fonts, films):
     sub = work / f"{cid}.ass"
     captions(lines, sub, total, clip.get("color", cfg["channel"]["color"]), font, cfg["channel"]["name"])
     look = ("hue=s=0,eq=contrast=1.16:brightness=-0.015,curves=r='0/0.02 0.5/0.55 1/1':g='0/0.015 0.5/0.5 1/0.95':"
-            "b='0/0.05 0.5/0.43 1/0.82',unsharp=5:5:0.7,vignette=PI/4.6")
+            "b='0/0.05 0.5/0.43 1/0.82',unsharp=5:5:0.7,vignette=PI/6")
     mp4 = out / f"{cid}.mp4"
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", 0, "-i", lst, "-i", snd, "-vf",
         f"{look},ass={sub}:fontsdir={fonts}", "-af", f"afade=t=out:st={max(0, total - .25):.2f}:d=0.25",
-        "-c:v", "libx264", "-preset", "medium", "-crf", 19, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+        "-c:v", "libx264", "-preset", "medium", "-crf", 21, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
         "-t", f"{total:.3f}", "-movflags", "+faststart", mp4)
     (out / f"{cid}.txt").write_text(
         f"{clip['title']} #shorts\n\n{clip.get('text', '')}\n\nFilm: {film['title']} ({film['year']}), public domain\n"
