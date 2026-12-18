@@ -3,7 +3,7 @@
 # seit über 70 Jahren tot. US-Filme sind in Deutschland sonst weiter geschützt (Abkommen von 1892).
 # scripts/filmklassiker.py bricht ab, wenn die Todesjahre das nicht hergeben.
 channel:
-  name: "Nitrate Nonsense"
+  name: "Dusty Reel Club"
   color: "#FFE14A"
 
 films:
@@ -18,6 +18,7 @@ films:
     title: "The Garage"
     year: 1920
     archive: silent-the-garage
+    # Zwischentitel dieser Kopie sind neu gesetzt -> nie mit in den Clip nehmen
     us: "vor 1931 erschienen"
     authors: {Roscoe Arbuckle (Regie): 1933, Jean Havez (Buch): 1925}
     sound: false        # Musik auf alten Kopien ist oft neu und geschützt -> Ton wird immer ersetzt
@@ -36,4 +37,85 @@ films:
     authors: {Roscoe Arbuckle (Regie und Buch): 1933}
     sound: false
 
-clips: []
+# shots: [von, bis, Bildmitte 0..1, Zoom] · lines: [von, bis, Text] – alles in Filmsekunden
+clips:
+  - id: mustard
+    film: fatalglass
+    title: "He asked why the dog can't go"
+    text: "W. C. Fields had the darkest punchlines of 1933."
+    shots: [[501.85, 503.9, 0.54], [503.9, 509.5, 0.68], [509.5, 511.9, 0.69, 1.35], [511.9, 513.9, 0.6], [513.9, 517.0, 0.69, 1.35]]
+    lines:
+      - [501.92, 504.1, "He wants more money, and if he don't get it,"]
+      - [504.3, 505.4, "he'll take our malamute."]
+      - [505.5, 508.1, "He won't take old Balto, my lead dog."]
+      - [508.5, 509.4, "Why not, Pa?"]
+      - [509.75, 510.6, "'Cause I et him."]
+      - [512.14, 513.4, "You et him?"]
+      - [514.02, 515.8, "He was mighty good with mustard."]
+  - id: goodnight
+    film: fatalglass
+    title: "The longest goodnight in movie history"
+    text: "Nobody in this family knows how to leave a room. (1933)"
+    shots: [[733.7, 736.9, 0.36], [736.9, 747.5, 0.7], [747.5, 755.8, 0.69, 1.15], [755.8, 763.2, 0.7]]
+    lines:
+      - [733.94, 735.1, "Well, good night, Pa."]
+      - [735.9, 736.8, "Good night, Chester."]
+      - [737.18, 737.85, "Good night, Ma."]
+      - [738.16, 739.0, "Good night, Chester."]
+      - [740.18, 741.3, "Sleep well, Chester."]
+      - [741.72, 742.3, "Thank you, Pa."]
+      - [742.48, 742.95, "You too."]
+      - [743.64, 744.2, "Thank you, Chester."]
+      - [745.52, 746.5, "Thank you, Ma."]
+      - [746.6, 747.42, "You sleep well."]
+      - [747.68, 749.5, "Don't forget to open the window a bit, Chester."]
+      - [749.8, 751.5, "Don't forget to open yours a bit, Pa."]
+      - [752.16, 754.15, "Yes, don't forget to open your window a bit, Chester."]
+      - [754.34, 755.75, "Put yours up a bit too, Ma."]
+      - [755.92, 756.6, "Good night, Chester."]
+      - [756.7, 757.5, "Good night, Pa."]
+      - [757.9, 758.3, "Good night."]
+      - [758.4, 759.1, "Good night, Pa."]
+      - [759.36, 759.85, "Good night."]
+      - [759.96, 760.5, "Good night."]
+      - [760.82, 762.6, "Good night... Chester."]
+  - id: bonds
+    film: fatalglass
+    title: "Wait for dad's reaction"
+    text: "He came home from prison. Dad had one question. (1933)"
+    shots: [[1038.6, 1045.2, 0.32], [1045.2, 1050.1, 0.66], [1050.1, 1057.6, 0.32], [1057.6, 1063.4, 0.66], [1063.4, 1066.3, 0.34], [1066.3, 1069.7, 0.68], [1069.7, 1076.3, 0.45]]
+    lines:
+      - [1038.84, 1042.4, "I'm going to stay here now with you and Ma for all time."]
+      - [1045.64, 1047.6, "Have you any of them bonds on you?"]
+      - [1048.36, 1049.6, "Or any of that money?"]
+      - [1050.3, 1053.5, "No, Dad, I ain't got any of them bonds on me."]
+      - [1053.72, 1056.6, "And I took that tainted money and threw it away."]
+      - [1058.2, 1062.06, "And then you came back to me and Mother"]
+      - [1063.76, 1065.0, "Yes, Pa."]
+      - [1067.0, 1069.4, "to sponge on us the rest of your life?"]
+      - [1074.68, 1075.9, "Get out!"]
+  - id: snowing
+    film: fatalglass
+    title: "Is it still snowing?"
+    text: "Most honest weather report of 1933."
+    shots: [[49.6, 55.9, 0.5], [55.9, 58.9, 0.68, 1.25]]
+    lines:
+      - [51.24, 52.0, "Hello, officer."]
+      - [52.88, 54.25, "Good evening, Mr. Snavely."]
+      - [54.76, 55.8, "Is it still snowing?"]
+      - [56.0, 56.45, "I don't know."]
+      - [56.6, 57.9, "To tell you the truth, I never looked."]
+  - id: rental
+    film: garage
+    title: "Rental cars in 1920 were something else"
+    text: "Five stars, would explode again."
+    shots: [[304.0, 309.6, 0.53], [322.2, 327.4, 0.5], [328.0, 333.0, 0.45], [336.0, 337.6, 0.5], [338.0, 343.6, 0.42], [344.2, 345.6, 0.5], [346.2, 350.6, 0.4]]
+    lines:
+      - [304.3, 306.4, "One car, please. Something calm."]
+      - [307.0, 309.3, "This one? Zero complaints."]
+      - [323.0, 325.0, "Smooth ride so far."]
+      - [328.2, 330.2, "Is it meant to do that?"]
+      - [336.1, 337.5, "It's a feature."]
+      - [339.0, 341.4, "Okay. Still drivable."]
+      - [344.25, 345.55, "I'm fine."]
+      - [347.0, 349.8, "So... about my deposit."]

@@ -205,6 +205,16 @@ def group(words, size=3):
     return out + ([cur] if cur else [])
 
 
+def to_clip(t, parts):
+    """Filmsekunde -> Clipsekunde"""
+    pos = 0.0
+    for _, a, d in parts:
+        if a - 0.01 <= t <= a + d + 0.05:
+            return pos + min(max(t - a, 0), d)
+        pos += d
+    raise SystemExit(f"❌ Untertitel bei {t} s liegt in keiner Einstellung")
+
+
 def render(clip, cfg, work, out, font, fonts, films):
     film = cfg["films"][clip["film"]]
     rights_ok(clip["film"], film)
@@ -212,13 +222,12 @@ def render(clip, cfg, work, out, font, fonts, films):
     out.mkdir(parents=True, exist_ok=True)
     cid = clip["id"]
     parts, total = [], 0.0
-    for i, sh in enumerate(clip["shots"]):           # [von, bis, Bildmitte 0..1, Zoom]
+    for i, sh in enumerate(clip["shots"]):           # [von, bis, Bildmitte 0..1, Zoom] in Filmsekunden
         a, b, x, z = list(sh) + [0.5, 1.0][len(sh) - 2:]
         n = round((b - a) * FPS)
         p = work / f"{cid}_{i}.mp4"
-        pre = film.get("crop", "null")
-        vf = (f"{pre},fps={FPS},crop=w='min(iw,ih*9/16)/{z}':h='ih/{z}':x='(iw-ow)*{x}':y='(ih-oh)*0.35',"
-              f"scale={W}:{H}:flags=lanczos,setsar=1")
+        vf = (f"scale=w='trunc(iw*sar/2)*2':h=ih,setsar=1,fps={FPS},crop=w='min(iw,ih*9/16)/{z}':h='ih/{z}':"
+              f"x='clip(iw*{x}-ow/2,0,iw-ow)':y='(ih-oh)*0.2',scale={W}:{H}:flags=lanczos,setsar=1")
         run("ffmpeg", "-y", "-loglevel", "error", "-ss", a, "-t", b - a + .2, "-i", src, "-an", "-vf", vf,
             "-frames:v", n, "-c:v", "libx264", "-preset", "veryfast", "-crf", 14, "-pix_fmt", "yuv420p", p)
         parts.append((p, a, n / FPS))
@@ -239,13 +248,13 @@ def render(clip, cfg, work, out, font, fonts, films):
             "-af", "highpass=f=90,lowpass=f=7500,afftdn=nf=-28,loudnorm=I=-15:TP=-1.5", "-ar", 48000, snd)
     else:
         music(snd, total, seed=sum(map(ord, cid)))
-    if clip.get("lines"):                            # handgeschrieben/korrigiert: [von, bis, Text] in Clip-Sekunden
-        lines = [g for a, b, t in clip["lines"] for g in group(spread(t, a, b), 4)]
+    if clip.get("lines"):                            # handgeschrieben/korrigiert: [von, bis, Text] in Filmsekunden
+        lines = [g for a, b, t in clip["lines"] for g in group(spread(t, to_clip(a, parts), to_clip(b, parts)), 4)]
     else:
         lines = group(words_of(snd))
     sub = work / f"{cid}.ass"
     captions(lines, sub, total, clip.get("color", cfg["channel"]["color"]), font, cfg["channel"]["name"])
-    look = ("eq=contrast=1.16:brightness=-0.015,curves=r='0/0.02 0.5/0.55 1/1':g='0/0.015 0.5/0.5 1/0.95':"
+    look = ("hue=s=0,eq=contrast=1.16:brightness=-0.015,curves=r='0/0.02 0.5/0.55 1/1':g='0/0.015 0.5/0.5 1/0.95':"
             "b='0/0.05 0.5/0.43 1/0.82',unsharp=5:5:0.7,vignette=PI/4.6")
     mp4 = out / f"{cid}.mp4"
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", 0, "-i", lst, "-i", snd, "-vf",
