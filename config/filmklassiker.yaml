@@ -1,0 +1,39 @@
+# Filmklassiker-Kanal: Szenen aus GEMEINFREIEN Filmen im Stil moderner Film-Edits (Englisch).
+# Regel: In den USA gemeinfrei UND alle Urheber nach § 65 Abs. 2 UrhG (Regie, Drehbuch, Dialoge, Filmmusik)
+# seit über 70 Jahren tot. US-Filme sind in Deutschland sonst weiter geschützt (Abkommen von 1892).
+# scripts/filmklassiker.py bricht ab, wenn die Todesjahre das nicht hergeben.
+channel:
+  name: "Nitrate Nonsense"
+  color: "#FFE14A"
+
+films:
+  fatalglass:
+    title: "The Fatal Glass of Beer"
+    year: 1933
+    archive: fatal_glass_of_beer
+    us: "Schutz in den 1960ern nicht verlängert (Wikipedia)"
+    authors: {Clyde Bruckman (Regie): 1955, W. C. Fields (Buch): 1946}
+    sound: true
+  garage:
+    title: "The Garage"
+    year: 1920
+    archive: silent-the-garage
+    us: "vor 1931 erschienen"
+    authors: {Roscoe Arbuckle (Regie): 1933, Jean Havez (Buch): 1925}
+    sound: false        # Musik auf alten Kopien ist oft neu und geschützt -> Ton wird immer ersetzt
+  nurse:
+    title: "Good Night, Nurse!"
+    year: 1918
+    archive: GoodNightNurse1918
+    us: "vor 1931 erschienen"
+    authors: {Roscoe Arbuckle (Regie und Buch): 1933}
+    sound: false
+  coney:
+    title: "Coney Island"
+    year: 1917
+    archive: ConeyIsland1917
+    us: "vor 1931 erschienen"
+    authors: {Roscoe Arbuckle (Regie und Buch): 1933}
+    sound: false
+
+clips: []
