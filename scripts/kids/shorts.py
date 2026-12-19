@@ -84,7 +84,19 @@ def text_layer(title, sub, footer):
     return img
 
 
-def schlaf_short(work: Path, rnd, seconds=45.0):
+def gezeichnet(scene, seconds, out):
+    """Gezeichnete Szene (540p) weich auf 1080x1920 – nur noch Ersatz, wenn es keine gemalten Bilder gibt."""
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
+                          f"{visuals.W}x{visuals.H}", "-r", str(FPS), "-i", "-", "-vf", f"scale={W}:{H}:flags=lanczos,format=yuv420p",
+                          "-c:v", "libx264", "-preset", "fast", "-crf", "15", str(out)], stdin=subprocess.PIPE)
+    for i in range(int(seconds * FPS)):
+        p.stdin.write(np.clip(scene(i / FPS), 0, 255).astype(np.uint8).tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise RuntimeError("ffmpeg-Fehler beim Zeichnen der Szene")
+
+
+def schlaf_short(work: Path, rnd, seconds=45.0, bilder=None):
     work.mkdir(parents=True, exist_ok=True)
     seed = rnd.randrange(2**31)
     rng = np.random.default_rng(seed)
@@ -105,24 +117,25 @@ def schlaf_short(work: Path, rnd, seconds=45.0):
     title, sub = rnd.choice(GREETINGS)
     overlay = work / "text.png"
     text_layer(title, sub, "Mehr Einschlafmusik auf dem Kanal").save(overlay)
-    scene = visuals.nachthimmel(rng, seconds, house=rnd.random() < 0.5)
     out = work / "video.mp4"
-    cmd = ["ffmpeg", "-y", "-loglevel", "error",
-           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{visuals.W}x{visuals.H}", "-r", str(FPS), "-i", "-",
+    szene = work / "szene.mp4"
+    if bilder:
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+        import cine
+        wahl = rnd.sample(list(bilder), min(3, len(bilder)))
+        cine.render([cine.Bild(b, seconds / len(wahl), m) for b, m in zip(wahl, ["push", "right", "pull"])], szene, W, H, FPS,
+                    fade=1.5, funken=cine.Funken(W, H, 22, n=24))
+    else:
+        gezeichnet(visuals.nachthimmel(rng, seconds, house=rnd.random() < 0.5), seconds, szene)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(szene),
            "-loop", "1", "-i", str(overlay), "-i", str(wav),
            "-filter_complex",
-           f"[0:v]scale={W}:{H}:flags=lanczos[bg];"
-           f"[1:v]format=rgba,fade=t=in:st=1.5:d=2:alpha=1,fade=t=out:st={seconds - 3.5}:d=2.5:alpha=1[tx];"
-           f"[bg][tx]overlay=0:0:shortest=1,fade=t=out:st={seconds - 1.5}:d=1.5,format=yuv420p[v]",
+           f"[1:v]format=rgba,fade=t=in:st=0.3:d=1.2:alpha=1,fade=t=out:st={seconds - 3.5}:d=2.5:alpha=1[tx];"
+           f"[0:v][tx]overlay=0:0:shortest=1,fade=t=out:st={seconds - 1.5}:d=1.5,format=yuv420p[v]",
            "-map", "[v]", "-map", "2:a", "-t", f"{seconds}",
-           "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "19",
-           "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-18:TP=-2", "-movflags", "+faststart", str(out)]
-    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for i in range(int(seconds * FPS)):
-        p.stdin.write(np.clip(scene(i / FPS), 0, 255).astype(np.uint8).tobytes())
-    p.stdin.close()
-    if p.wait():
-        raise RuntimeError("ffmpeg-Fehler beim Schlaf-Short")
+           "-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "18",
+           "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-18:TP=-2", "-movflags", "+faststart", str(out)], check=True)
+    szene.unlink(missing_ok=True)
     return {"video_file": str(out), "title_word": title, "subtitle": sub, "seconds": seconds, "music_seed": seed}
 
 
@@ -134,7 +147,7 @@ if __name__ == "__main__":
 
 
 # ----------------------------------------------------------------- Mini-Geschichte (Gute-Nacht-Kiste)
-def story_short(title, text, work: Path, rnd, voice, rate, max_seconds=58.0, gvoice=None):
+def story_short(title, text, work: Path, rnd, voice, rate, max_seconds=58.0, gvoice=None, bilder=None):
     """Hochkant-Short: Bilderbuch-Nachtszene, Sprecherstimme, große Untertitel, Titel oben."""
     import re as _re
 
@@ -211,24 +224,28 @@ def story_short(title, text, work: Path, rnd, voice, rate, max_seconds=58.0, gvo
             "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ev = [f"Dialogue: 0,{ts(0)},{ts(seconds)},Kicker,,0,0,0,,{{\\fad(600,600)}}Mini-Gute-Nacht-Geschichte",
           f"Dialogue: 0,{ts(0)},{ts(seconds)},Title,,0,0,0,,{{\\fad(600,600)}}{esc(title)}"]
-    ev += [f"Dialogue: 0,{ts(a)},{ts(b)},Sub,,0,0,0,,{{\\fad(200,200)\\pos(540,1180)}}{esc(x)}" for a, b, x in subs]
+    ev += [f"Dialogue: 0,{ts(a)},{ts(b)},Sub,,0,0,0,,{{\\fad(200,200)\\pos(540,1420)}}{esc(x)}" for a, b, x in subs]
     (work / "mini.ass").write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
-    rng = np.random.default_rng(rnd.randrange(2**31))
-    scene = visuals.bilderbuch(rng, seconds)
     out = work / "video.mp4"
-    cmd = ["ffmpeg", "-y", "-loglevel", "error",
-           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{visuals.W}x{visuals.H}", "-r", str(FPS), "-i", "-",
+    szene = work / "szene.mp4"
+    if bilder:                                             # Bilderbuch-Bilder der Geschichte, alle ~6 s ein neues Bild
+        sys.path.insert(0, str(root / "scripts"))
+        import cine
+        n = max(3, round(seconds / 6))
+        mv = ["push", "close", "right", "pull", "closeout", "left"]
+        wahl = [bilder[min(len(bilder) - 1, k * min(len(bilder), n) // n)] for k in range(n)]
+        cine.render([cine.Bild(b, seconds / n, mv[k % 6]) for k, b in enumerate(wahl)], szene, W, H, FPS, fade=0.7,
+                    funken=cine.Funken(W, H, 20, n=18))
+    else:
+        gezeichnet(visuals.bilderbuch(np.random.default_rng(rnd.randrange(2**31)), seconds), seconds, szene)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(szene),
            "-i", str(wav), "-filter_complex",
-           f"[0:v]scale={W}:{H}:flags=lanczos,subtitles=mini.ass:fontsdir='{fdir.as_posix()}',"
-           f"fade=t=in:d=0.6,fade=t=out:st={seconds - 1.2}:d=1.2,format=yuv420p[v]",
+           f"[0:v]subtitles=mini.ass:fontsdir='{fdir.as_posix()}',"
+           f"fade=t=in:d=0.3,fade=t=out:st={seconds - 1.2}:d=1.2,format=yuv420p[v]",
            "-map", "[v]", "-map", "1:a", "-t", f"{seconds:.2f}",
-           "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "19",
+           "-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "18",
            "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5", "-movflags", "+faststart", "video.mp4"]
-    p = subprocess.Popen(cmd, stdin=subprocess.PIPE, cwd=work)
-    for i in range(int(seconds * FPS)):
-        p.stdin.write(np.clip(scene(i / FPS), 0, 255).astype(np.uint8).tobytes())
-    p.stdin.close()
-    if p.wait():
-        raise RuntimeError("ffmpeg-Fehler beim Geschichten-Short")
+    subprocess.run(cmd, cwd=work, check=True)
+    szene.unlink(missing_ok=True)
     return {"video_file": str(out), "seconds": round(seconds, 1), "title": title}

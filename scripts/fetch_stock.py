@@ -72,21 +72,37 @@ def best_loop_point(src):
     return (lo + i) / 10.0, best
 
 
-def make_loop(src, dst):
-    """Schneidet an der besten Stelle und überblendet ganz kurz -> nahtlose Wiederholung."""
+def height(path):
+    import subprocess
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height", "-of",
+                        "csv=p=0", str(path)], capture_output=True, text=True)
+    return int((r.stdout.strip().split("\n")[0] or "0").strip(",") or 0)
+
+
+def make_loop(src, dst, hoch=None):
+    """Schneidet an der besten Stelle und überblendet ganz kurz -> nahtlose Wiederholung.
+    hoch: zusätzlich eine scharfe Hochkant-Fassung für Shorts, direkt aus dem 4K-Original."""
     t_best, diff = best_loop_point(src)
     c = XFADE
     d = min(t_best + c, duration(src) - 0.05)
-    flt = (
-        "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,"
-        "format=yuv420p,split[s1][s2];"
-        f"[s1]trim={c}:{d},setpts=PTS-STARTPTS[a];"
-        f"[s2]trim=0:{c},setpts=PTS-STARTPTS[b];"
-        f"[a][b]xfade=transition=fade:duration={c}:offset={d - 2 * c},format=yuv420p[v]"
-    )
-    ffmpeg("-i", src, "-filter_complex", flt, "-map", "[v]", "-an", "-c:v", "libx264", "-profile:v", "high",
-           "-level", "4.1", "-pix_fmt", "yuv420p", "-preset", "slow", "-crf", "23", "-maxrate", "4500k", "-bufsize", "9000k",
+
+    def schnitt(bild):
+        return (f"[0:v]{bild},fps=30,format=yuv420p,split[s1][s2];"
+                f"[s1]trim={c}:{d},setpts=PTS-STARTPTS[a];"
+                f"[s2]trim=0:{c},setpts=PTS-STARTPTS[b];"
+                f"[a][b]xfade=transition=fade:duration={c}:offset={d - 2 * c},format=yuv420p[v]")
+
+    ffmpeg("-i", src, "-filter_complex",
+           schnitt("scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080"),
+           "-map", "[v]", "-an", "-c:v", "libx264", "-profile:v", "high",
+           "-level", "4.1", "-pix_fmt", "yuv420p", "-preset", "slow", "-crf", "20", "-maxrate", "4500k", "-bufsize", "9000k",
            "-g", "60", "-movflags", "+faststart", dst)
+    if hoch and height(src) >= 1900:
+        hoch.parent.mkdir(parents=True, exist_ok=True)
+        part = hoch.with_suffix(".part.mp4")
+        ffmpeg("-i", src, "-filter_complex", schnitt("crop=ih*9/16:ih,scale=1080:1920:flags=lanczos"), "-map", "[v]", "-an",
+               "-c:v", "libx264", "-preset", "medium", "-crf", "18", part)
+        part.replace(hoch)
     return d - c, diff
 
 
@@ -129,7 +145,9 @@ def search_pexels(key, q):
         files = [f for f in vid.get("video_files", []) if (f.get("width") or 0) >= 1920
                  and f.get("file_type") == "video/mp4"]
         if files:
-            best = min(files, key=lambda f: f["width"])  # 1080p statt 4K -> schneller
+            files.sort(key=lambda f: f["width"])
+            uhd = [f for f in files if 3840 <= f["width"] <= 4096]     # 4K als Quelle: schärferes 1080p + scharfe Shorts
+            best = uhd[0] if uhd and vid.get("duration", 0) <= 90 else files[0]
             DESC[f"pexels_{vid['id']}"] = vid.get("url", "").rstrip("/").split("/")[-1].replace("-", " ")
             yield f"pexels_{vid['id']}", best["link"], (vid.get("user") or {}).get("name", "")
 
@@ -177,7 +195,7 @@ def main():
                                     tmp.write(chunk)
                             tmp.flush()
                             part = dst.with_name(dst.name + ".part.mp4")
-                            length, diff = make_loop(tmp.name, part)
+                            length, diff = make_loop(tmp.name, part, hoch=out_dir / "hoch" / f"{clip_id}.mp4")
                             part.replace(dst)
                         except Exception as e:  # noqa: BLE001
                             print(f"  übersprungen {clip_id}: {e}")

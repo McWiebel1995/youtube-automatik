@@ -69,10 +69,10 @@ def ig_caption(channel, meta, info):
     return f"{body}\n\n{IG_TAGS[channel]}"
 
 
-def make_thumb(video, out, big, small, at=0.35, channel=None, scene=None):
+def make_thumb(video, out, big, small, at=0.35, channel=None, scene=None, bild=None):
     from common import duration
-    bg = None
-    if channel:                                       # eigenes, passendes Bild statt immer gleichem Video-Frame
+    bg = bild                                         # eigenes Bild der Geschichte, sonst passendes Foto suchen
+    if channel and not bg:                                       # eigenes, passendes Bild statt immer gleichem Video-Frame
         try:
             import covers
             bg = covers.background(channel, scene or big, "landscape", out.parent)
@@ -148,7 +148,8 @@ def main():
         meta = schlaf.metadata(ch, info, minutes, rnd)
         thumb = make_thumb(info["loop"], work / "thumbnail.jpg", meta["thumb_label"], meta["thumb_sub"], at=0.2,
                            channel="schlaf", scene=info.get("title_word", "") + " " + str(info.get("subtitle", "")))
-        sinfo = shorts.schlaf_short(work / "short", rnd, float(ch.get("short_seconds", 45)))
+        sinfo = shorts.schlaf_short(work / "short", rnd, float(ch.get("short_seconds", 45)),
+                                    bilder=schlaf.gemalt())
         extra.append((sinfo, schlaf.short_metadata(ch, sinfo, rnd)))
     elif args.channel == "lernen" and os.environ.get("LERNEN_AKTIV") != "1":
         print("  ⏸ Lernbärchen ist eingestellt – nichts zu tun.")
@@ -177,11 +178,12 @@ def main():
         info = stories.produce(ch, work, rnd, ch["voice"], ch["speech_rate"])
         meta = stories.metadata(ch, info, rnd)
         thumb = make_thumb(info["loop"], work / "thumbnail.jpg", info["story"]["title"], "GUTE NACHT", at=0.3,
-                           channel="geschichten", scene=info["story"]["title"])
+                           channel="geschichten", scene=info["story"]["title"],
+                           bild=(info.get("bilder") or [None])[0])
         import shorts
         st = info["story"]
         sinfo = shorts.story_short(st["title"], stories.mini_of(st), work / "short", rnd, ch["voice"], ch["speech_rate"],
-                                   gvoice=ch.get("gemini_voice"))
+                                   gvoice=ch.get("gemini_voice"), bilder=info.get("bilder"))
         stitle = rnd.choice(ch["short_titles"]).format(title=st["title"])[:100]
         sdesc = (f"🌙 {st['title']} – eine Mini-Gute-Nacht-Geschichte.\n\nDie ganze Geschichte (ca. "
                  f"{max(1, round(info['seconds'] / 60))} Minuten) hörst du auf unserem Kanal.\n\n"

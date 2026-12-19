@@ -352,3 +352,62 @@ class ImageFlux:
         buf = io.BytesIO()
         img.save(buf, format="PNG")
         return buf.getvalue()
+
+
+# ================================================================ Schnelle Bilder für alle Kanäle
+@app.function(image=image_v2, volumes={"/models": models}, timeout=7200, cpu=4, memory=8192)
+def download_bilder():
+    """Qwen-Image + Lightning-LoRA (beide Apache 2.0) ins Volume laden – auf CPU, kostet kaum Guthaben."""
+    from huggingface_hub import hf_hub_download, snapshot_download
+    snapshot_download("Qwen/Qwen-Image", cache_dir="/models/hf/hub")
+    try:
+        hf_hub_download(LIGHTNING[0], LIGHTNING[1], cache_dir="/models/hf/hub")
+    except Exception as e:  # noqa: BLE001
+        print("Lightning-Download:", repr(e)[:200])
+    models.commit()
+    return "ok"
+
+
+LIGHTNING = ("lightx2v/Qwen-Image-Lightning", "Qwen-Image-Lightning-8steps-V2.0.safetensors")
+
+
+@app.cls(gpu=["A100-80GB", "H100"], image=image_v2, volumes={"/models": models}, timeout=3600, scaledown_window=30,
+         memory=98304)
+class BilderSchnell:
+    """Qwen-Image mit Lightning-LoRA: 8 statt 22×2 Rechenschritte, Modell bleibt komplett auf der GPU."""
+    @modal.enter()
+    def load(self):
+        import math
+
+        import torch
+        from diffusers import DiffusionPipeline, FlowMatchEulerDiscreteScheduler
+        self.torch, self.fast, self.err = torch, False, None
+        self.pipe = DiffusionPipeline.from_pretrained("Qwen/Qwen-Image", torch_dtype=torch.bfloat16)
+        standard = self.pipe.scheduler
+        try:
+            self.pipe.scheduler = FlowMatchEulerDiscreteScheduler.from_config({
+                "base_image_seq_len": 256, "base_shift": math.log(3), "invert_sigmas": False,
+                "max_image_seq_len": 8192, "max_shift": math.log(3), "num_train_timesteps": 1000, "shift": 1.0,
+                "shift_terminal": None, "stochastic_sampling": False, "time_shift_type": "exponential",
+                "use_beta_sigmas": False, "use_dynamic_shifting": True, "use_exponential_sigmas": False,
+                "use_karras_sigmas": False})
+            self.pipe.load_lora_weights(LIGHTNING[0], weight_name=LIGHTNING[1])
+            self.fast = True
+        except Exception as e:  # noqa: BLE001
+            self.err = repr(e)[:300]
+            self.pipe.scheduler = standard
+        print("Lightning:", self.fast, self.err or "")
+        self.pipe.to("cuda")
+
+    @modal.method()
+    def generate(self, prompt: str, seed: int = 0, width: int = 1328, height: int = 1328, negative: str = "") -> dict:
+        import time
+        t = time.time()
+        gen = self.torch.Generator("cuda").manual_seed(seed)
+        neg = "text, letters, watermark, logo, blurry, lowres, deformed, extra limbs" + (", " + negative if negative else "")
+        img = self.pipe(prompt=prompt, negative_prompt=neg, width=width, height=height, generator=gen,
+                        num_inference_steps=8 if self.fast else 22,
+                        true_cfg_scale=1.0 if self.fast else 4.0).images[0]
+        buf = io.BytesIO()
+        img.save(buf, format="PNG")
+        return {"png": buf.getvalue(), "seconds": round(time.time() - t, 1), "fast": self.fast, "note": self.err}

@@ -38,7 +38,53 @@ def render_loop(scene_fn, seed, seconds, out, size=(1920, 1080)):
     Path(str(out) + ".part").replace(out)
 
 
+STIL = ("dreamy painted children's night scene, soft gouache, deep indigo and violet with warm golden light, huge calm sky, "
+        "gentle glow, layered depth with foreground, hills and distant horizon, very dark and soothing, no characters, no people")
+MOTIVE = [                                                    # einmal malen lassen, danach liegen die Loops im Cache
+    "a glowing crescent moon over soft rolling hills with a tiny cottage with lit windows, stars, thin drifting clouds",
+    "a sleeping village between snowy hills under a sky full of stars, warm windows, smoke from one chimney",
+    "a calm lake at night mirroring a full moon and stars, reeds in the foreground, dark pine forest behind",
+    "a little wooden boat with a lantern floating on clouds beneath a large golden moon",
+    "a flower meadow at night with glowing fireflies in the foreground, a big old tree, crescent moon behind",
+    "a lighthouse on a quiet coast under the milky way, gentle waves, soft golden light beam",
+]
+
+
+def bilder_ordner():
+    return ASSETS / "schlaf" / "video" / "bilder"
+
+
+def gemalt():
+    """Sechs gemalte Nachtszenen (einmalig per KI); leere Liste, wenn nicht verfügbar."""
+    d = bilder_ordner()
+    pics = sorted(d.glob("nacht_*.png"))
+    if len(pics) < len(MOTIVE):
+        try:
+            import bilder
+            bilder.erzeuge([f"{m}. {STIL}" for m in MOTIVE], d, seed=500, negative="photo, 3d render, people, animals, frame",
+                           name="nacht")
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning title=Mondmelodie::gemalte Szenen nicht verfügbar: {repr(e)[:200]}")
+        pics = sorted(d.glob("nacht_*.png"))
+    return pics
+
+
 def ensure_loops(variants=4, seconds=20):
+    pics = gemalt()
+    if pics:
+        import cine
+        fertig = []
+        for k, pic in enumerate(pics):
+            out = ASSETS / "schlaf" / "video" / f"gemalt_{k:02d}.mp4"
+            if not out.exists():
+                part = out.with_suffix(".part.mp4")
+                cine.render([cine.Bild(pic, 40, "loop")], part, 1920, 1080, FPS, crf=19, preset="slow",
+                            funken=cine.Funken(1920, 1080, 40, n=30, seed=k), extra=["-profile:v", "high", "-level", "4.1",
+                            "-g", str(FPS * 2), "-maxrate", "4500k", "-bufsize", "9000k", "-movflags", "+faststart"])
+                part.replace(out)
+                print(f"  ✓ {out.relative_to(ASSETS.parent)}")
+            fertig.append(out)
+        return fertig
     out_dir = ASSETS / "schlaf" / "video"
     out_dir.mkdir(parents=True, exist_ok=True)
     for v in range(1, variants + 1):

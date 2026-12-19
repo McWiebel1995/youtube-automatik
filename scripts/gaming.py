@@ -23,6 +23,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path[:0] = [str(HERE), str(ROOT / "anime")]
 import gemini  # noqa: E402
+import cine  # noqa: E402
 import whatif as wi  # noqa: E402
 
 SR = wi.SR
@@ -140,24 +141,20 @@ def news_short(out: Path, seed=None):
             src = work / f"ai_{i}.png"
             src.write_bytes(png)
             srcs.append(src)
-    fade, total = 0.5, len(a) / SR
-    per = total / max(1, len(srcs)) + fade
-    clips = []
-    for j, src in enumerate(srcs):
-        dst = work / f"c{j}.mp4"
-        wi.segment_video(src, dst, per, True, w=1080, h=1920, seed=j)
-        clips.append(dst)
-    credit = None
+    total = len(a) / SR
+    per = total / max(1, len(srcs))
+    quellen = [(src, True) for src in srcs]
     pv, credit = press_footage(sc.get("game"), work)  # freigegebenes Pressevideo: max. ~40 %, ohne Originalton
     if pv:
-        segs = press_segments(pv, work, n=2, seconds=per, rnd=rnd)
+        segs = press_segments(pv, work, n=2, seconds=per + 0.5, rnd=rnd)
         for k, sg in enumerate(segs):                 # ersetzt jedes 2. KI-Bild
             idx = 1 + 2 * k
-            if idx < len(clips):
-                clips[idx] = sg
+            if idx < len(quellen):
+                quellen[idx] = (sg, False)
         print(f"  🎞 Pressematerial: {len(segs)} Ausschnitte ({credit})")
-    wi.xfade_concat(clips, [per] * len(clips), work / "short.mp4", fade)
-    wi.karaoke_ass(wi.word_times(a, subs), work / "s.ass", 1080, 1920, 92, 0, align=5, upper=True)
+    wt = wi.word_times(a, subs)
+    cine.render(cine.edit(quellen, cine.cuts(subs, total, wt), total), work / "short.mp4", 1080, 1920, wi.FPS, vf=wi.GRADE)
+    wi.karaoke_ass(wt, work / "s.ass", 1080, 1920, 96, 560, align=2, upper=True)
     wi.mix_and_render(work / "short.mp4", a, out / "gaming_short.mp4", work, work / "s.ass", music_db=-20)
     tags = [h.lstrip("#") for h in sc.get("hashtags", [])][:3]
     meta = {"title": f"{sc['title'][:90]} #shorts", "headline": sc.get("headline"),

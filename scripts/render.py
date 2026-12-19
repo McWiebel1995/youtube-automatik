@@ -34,16 +34,14 @@ def pick_layers(channel, rnd):
     return layers
 
 
-def pick_video(channel, rnd, real_share=0.9):
-    """Echte Clips (Pixabay/Pexels) werden bevorzugt, gezeichnete Szenen nur selten."""
+def pick_video(channel, rnd):
+    """Immer echte Aufnahmen (Pixabay/Pexels); gezeichnete Szenen nur, wenn gar keine da sind."""
     files = sorted((ASSETS / channel["key"] / "video").glob("*.mp4"))
     if not files:
         raise SystemExit(f"Keine Video-Loops für {channel['key']} – zuerst gen_video.py ausführen.")
     real = [f for f in files if f.name.startswith(("pixabay_", "pexels_"))]
     drawn = [f for f in files if f not in real]
-    if real and (not drawn or rnd.random() < real_share):
-        return rnd.choice(real)
-    return rnd.choice(drawn)
+    return rnd.choice(real or drawn)
 
 
 def render(channel, seconds, workdir: Path, rnd: random.Random):

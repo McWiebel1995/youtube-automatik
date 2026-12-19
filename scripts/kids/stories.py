@@ -251,6 +251,83 @@ def ensure_loops(variants=4, seconds=20):
     return sorted(out_dir.glob("*.mp4"))
 
 
+# ----------------------------------------------------------------- Bilderbuch: eigene Bilder zu jeder Geschichte
+BILDER = 10
+STIL = ("children's picture book illustration, soft gouache and watercolor on textured paper, warm bedtime mood, gentle moonlight "
+        "and golden lamplight, rounded friendly shapes, rich cozy details, layered foreground and background, "
+        "calm deep blue and warm amber palette, main character fully visible near the center")
+NICHT = "photo, 3d render, scary, dark face, sharp teeth, weapon, human child, frame, border, collage"
+
+
+def bilderplan(story, n=BILDER):
+    """Gemini beschreibt Figuren (immer gleich) und n Szenen der Geschichte auf Englisch."""
+    sys.path.insert(0, str(ROOT / "anime"))
+    import gemini
+    js = gemini.ask_json(
+        "You are the illustrator of a picture book for children aged 2 to 6. Read this German bedtime story and plan "
+        f"exactly {n} illustrations in story order. The story is split into {n} parts; illustration k shows the key moment "
+        "of part k.\n"
+        "characters: ONE precise visual description per character (species, size, fur/feather colors, clothing, one unmistakable "
+        "feature). It is reused word for word, so the character looks the same in every picture.\n"
+        "scenes: for each part one English sentence: who does what, where, light, and what is in the foreground and far background. "
+        "Use the character names. Gentle, safe, no humans, no text. The pictures get calmer and darker towards the end; "
+        "the last one shows the main character asleep.\n"
+        'Answer ONLY JSON: {"characters": {"Name": "..."}, "scenes": [{"who": ["Name"], "scene": "..."}]}\n\n'
+        + "\n".join(f"[Part {k + 1}] {' '.join(g)}" for k, g in enumerate(gruppen(story, n))), temperature=0.5)
+    figs, out = js.get("characters") or {}, []
+    for sc in js["scenes"][:n]:
+        wer = "; ".join(f"{w}: {figs[w]}" for w in sc.get("who", []) if w in figs)
+        out.append(f"{sc['scene']} Characters: {wer}. {STIL}" if wer else f"{sc['scene']} {STIL}")
+    if len(out) < n // 2:
+        raise ValueError(f"nur {len(out)} Szenen geplant")
+    return out
+
+
+def gruppen(story, n):
+    """Absätze in n zusammenhängende, etwa gleich lange Teile (leere Teile vermeiden)."""
+    ps = story["paragraphs"]
+    n = min(n, len(ps))
+    laenge = np.cumsum([0] + [len(p) for p in ps])
+    g = [[] for _ in range(n)]
+    for i, p in enumerate(ps):
+        g[min(n - 1, int((laenge[i] + len(p) / 2) / laenge[-1] * n))].append(p)
+    return [x for x in g if x]
+
+
+def illustriere(story, work):
+    """Bilder zur Geschichte; leere Liste, wenn die KI-Bilder nicht verfügbar sind (dann gezeichnete Nachtszene)."""
+    try:
+        import bilder
+        n = len(gruppen(story, BILDER))
+        pics = [p for p in bilder.erzeuge(bilderplan(story, n), work / "bilder", negative=NICHT) if p]
+        if len(pics) >= max(3, n // 2):
+            return pics
+        print(f"::warning title=Bilderbuch::nur {len(pics)} Bilder – nutze gezeichnete Szene")
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning title=Bilderbuch::KI-Bilder nicht verfügbar, gezeichnete Szene genutzt: {repr(e)[:250]}")
+    return []
+
+
+def bilderfilm(pics, story, subs, total, out):
+    """Ruhiger Bilderbuch-Film: Bildwechsel, wenn der passende Teil der Geschichte beginnt; zwei Einstellungen pro Bild."""
+    import cine
+    teile = gruppen(story, len(pics))
+    starts, k = [0.0], 1                                       # subs[0] ist die Ansage
+    for g in teile[:-1]:
+        k += sum(len(sentences(p)) for p in g)
+        starts.append(subs[min(k, len(subs) - 1)][0] - 0.8)
+    ends = starts[1:] + [total]
+    shots, wide = [], ["push", "right", "pull", "left"]
+    for i, (a, b) in enumerate(zip(starts, ends)):
+        n = max(1, round((b - a) / 28))
+        for j in range(n):
+            mv = wide[(i + j) % 4] if j % 2 == 0 else ("close" if j % 4 == 1 else "closeout")
+            shots.append(cine.Bild(pics[min(i, len(pics) - 1)], (b - a) / n, mv))
+    print(f"  🎨 Bilderbuch: {len(pics)} Bilder, {len(shots)} Einstellungen")
+    return cine.render(shots, out, 1920, 1080, 24, fade=1.6, crf=16, preset="veryfast",
+                       funken=cine.Funken(1920, 1080, 40, n=22))
+
+
 # ----------------------------------------------------------------- Hauptfunktion
 def produce(ch, work: Path, rnd, voice, rate):
     work.mkdir(parents=True, exist_ok=True)
@@ -258,6 +335,9 @@ def produce(ch, work: Path, rnd, voice, rate):
     print(f"  Geschichte: {story['title']} ({source})")
     loop = rnd.choice(ensure_loops())
     vpath, subs, total = build(story, work, voice, rate, rnd, ch.get("gemini_voice"))
+    pics = illustriere(story, work)
+    if pics:
+        loop = bilderfilm(pics, story, subs, total, work / "bilderfilm.mp4")
     m = music.lullaby(rnd.randrange(2**31), repeats=2, bpm=(48, 58))
     mpath = work / "music.wav"
     wavfile.write(mpath, SR, (np.clip(m, -1, 1) * 32767).astype(np.int16))
@@ -276,14 +356,14 @@ def produce(ch, work: Path, rnd, voice, rate):
            f"[2:a]volume=-24dB,afade=t=out:st={total - 8}:d=8[m];[1:a][m]amix=inputs=2:normalize=0:duration=first,"
            "loudnorm=I=-18:TP=-1.5:LRA=11,aresample=44100[a]",
            "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out.name]
     res = subprocess.run(cmd, cwd=work, capture_output=True, text=True)
     if res.returncode:
         raise RuntimeError(res.stderr)
     for f in (vpath, mpath):
         f.unlink(missing_ok=True)
-    return {"video_file": str(out), "loop": str(loop), "story": story, "source": source,
+    return {"video_file": str(out), "loop": str(loop), "story": story, "source": source, "bilder": [str(p) for p in pics],
             "seconds": round(total, 1)}
 
 

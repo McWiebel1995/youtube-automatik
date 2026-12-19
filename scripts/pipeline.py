@@ -109,6 +109,9 @@ def main():
 
     if args.dry_run:
         print("  (Testlauf – kein Upload)")
+        import ig_clip
+        (work / "short").mkdir(exist_ok=True)
+        ig_clip.make(info["video_file"], work / "short" / "video.mp4", hours, meta["scene"], args.channel, rnd, loop=info["loop"])
     else:
         import upload
         vid = upload.upload(yt, info["video_file"], meta, ch, publish_at)
@@ -127,7 +130,8 @@ def main():
         print(f"  ✓ Hochgeladen: https://youtu.be/{vid} (öffentlich ab {publish_at})")
         try:                                          # täglicher 40-s-Clip: YouTube-Short + (im Wechsel) Instagram
             import ig_clip
-            clip = ig_clip.make(info["video_file"], work / "ig_clip.mp4", hours, meta["scene"], args.channel, rnd)
+            clip = ig_clip.make(info["video_file"], work / "ig_clip.mp4", hours, meta["scene"], args.channel, rnd,
+                                loop=info["loop"])
             smeta = upload.unique_title(lambda: ig_clip.short_meta(args.channel, hours, meta["scene"], rnd, meta["title"]),
                                         recent, rnd, ["🌙", "✨", "💤", "🎧"])
             svid = upload.upload(yt, clip, smeta, ch, publish_at)

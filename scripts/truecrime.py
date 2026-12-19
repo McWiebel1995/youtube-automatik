@@ -26,6 +26,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path[:0] = [str(HERE), str(HERE / "kids"), str(ROOT / "anime")]
 import gemini  # noqa: E402
+import cine  # noqa: E402
 import whatif as wi  # noqa: E402
 
 SR = wi.SR
@@ -151,17 +152,12 @@ def build(out: Path, minutes=10.0, seed=None, log=print):
             log(f"  Bild {i + 1}/{len(segs)} ({_t.time() - t0:.0f} s)")
         sh_audio, sh_subs = narrate_de(voice, ref, wi.sentences(sc["short"]), work, "short")
     # langes Video
-    fade = 0.6
-    clips, durs, all_subs, t = [], [], [], 0.0
+    shots, all_subs, t = [], [], 0.0
     for i, (img, a, subs) in enumerate(zip(imgs, seg_audio, seg_subs)):
-        d = len(a) / SR + (fade if i < len(segs) - 1 else 0)
-        dst = work / f"seg_{i:02d}.mp4"
-        wi.segment_video(img, dst, d, True, seed=i)
-        clips.append(dst)
-        durs.append(d)
+        shots += wi.segment_shots(img, len(a) / SR, True, seed=i)
         all_subs += [(t + x, t + y, txt) for x, y, txt in subs]
         t += len(a) / SR
-    wi.xfade_concat(clips, durs, work / "joined.mp4", fade)
+    cine.render(shots, work / "joined.mp4", 1920, 1080, wi.FPS, vf=wi.GRADE)
     voice_all = np.concatenate(seg_audio)
     wi.karaoke_ass(wi.word_times(voice_all, all_subs, lang="en"), work / "subs.ass", 1920, 1080, 64, 80)
     wi.mix_and_render(work / "joined.mp4", voice_all, out / "video.mp4", work, work / "subs.ass", music_db=-27)
@@ -170,14 +166,12 @@ def build(out: Path, minutes=10.0, seed=None, log=print):
                    check=True)
     thumbnail(work / "th.png", sc["title"], out / "thumbnail.jpg")
     # Short (9:16)
-    per = len(sh_audio) / SR / 3 + fade
-    sclips = []
-    for j, img in enumerate(rnd.sample(imgs, min(3, len(imgs)))):
-        dst = work / f"sh_{j}.mp4"
-        wi.segment_video(img, dst, per, True, w=1080, h=1920, seed=50 + j)
-        sclips.append(dst)
-    wi.xfade_concat(sclips, [per] * len(sclips), work / "sh.mp4", fade)
-    wi.karaoke_ass(wi.word_times(sh_audio, sh_subs, lang="en"), work / "sh.ass", 1080, 1920, 84, 0, align=5, upper=True)
+    sh_total = len(sh_audio) / SR
+    sh_words = wi.word_times(sh_audio, sh_subs, lang="en")
+    sh_src = [(img, True) for img in rnd.sample(imgs, min(5, len(imgs)))]
+    cine.render(cine.edit(sh_src, cine.cuts(sh_subs, sh_total, sh_words), sh_total), work / "sh.mp4", 1080, 1920, wi.FPS,
+                vf=wi.GRADE)
+    wi.karaoke_ass(sh_words, work / "sh.ass", 1080, 1920, 88, 560, align=2, upper=True)
     wi.mix_and_render(work / "sh.mp4", sh_audio, out / "short.mp4", work, work / "sh.ass", music_db=-25)
     # Begleittext für die Freigabe
     total = len(voice_all) / SR

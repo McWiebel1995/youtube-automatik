@@ -33,6 +33,8 @@ from scipy.signal import resample_poly
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path[:0] = [str(HERE), str(ROOT / "anime")]
+import bilder  # noqa: E402
+import cine  # noqa: E402
 import gemini  # noqa: E402
 
 SR = 48000
@@ -41,6 +43,17 @@ USED = ROOT / "data" / "whatif_used.json"
 CFG = yaml.safe_load((ROOT / "config" / "whatif.yaml").read_text(encoding="utf-8"))["channel"]
 FONT = ROOT / "assets" / "fonts" / "Montserrat.ttf"
 GRADE = "eq=contrast=1.05:saturation=1.05,colorbalance=rs=0.02:bs=0.03:rh=0.03:bh=-0.02"   # einheitlicher Look
+
+LOOK = ("photorealistic film still from a big-budget science documentary, shot on ARRI Alexa 65 with anamorphic lens, one clear "
+        "subject with strong foreground and deep background, volumetric light, natural physically correct lighting, realistic "
+        "materials and scale, fine detail, restrained teal and amber color grade")
+SHOT_RULES = """Rules for every "ai" image prompt (you are the director of photography):
+  - show the CONSEQUENCE or the drama of that sentence, not a generic symbol; someone watching without sound must get it
+  - name one concrete subject, where it is, what happens to it, the camera distance and angle, the light and the time of day
+  - foreground, subject and background at clearly different distances (the camera will fly through the scene)
+  - vary the scale from scene to scene: vast wide shot, human-scale view, extreme close detail, view from above
+  - physically plausible: exactly one Moon, one Sun, one Earth unless the scenario says otherwise; no diagrams, no text
+Use "stock" only for ordinary things that really exist and look spectacular on film; never as filler."""
 
 TOPIC_TASK = """You run the YouTube channel "Beyond the If" (curious, science-based what-if scenarios, English).
 Suggest ONE fresh, highly clickable what-if question that can be answered with real science
@@ -60,7 +73,8 @@ For EVERY segment choose ONE visual:
   - "stock": real footage that exists (space, nature, cities, labs…) -> give a short English search query (2–4 words)
   - "ai": a scene that cannot be filmed (Earth without Moon, giant tsunami over a city…) -> give a detailed,
     photorealistic cinematic image prompt (wide shot, lighting, 16:9, no text)
-Mix both; about half "ai". Keep every visual safe (no gore, no real people).
+{rules}
+Mix both; more "ai" than stock. Keep every visual safe (no gore, no real people).
 Also write 2 YouTube Shorts (each 60–85 words, standalone, strong hook in the first sentence, ending with a short
 question to the viewer and then exactly "Follow for more what-ifs!"), each using 3–4 of the segment visuals (by index).
 Answer ONLY JSON:
@@ -151,7 +165,7 @@ def plan(rnd, minutes):
     sources = sources + [(f"Wikipedia: {t}", url) for t, _, url in wiki if url] + [(t, url) for t, url in nws[:3]]
     words = int(minutes * 140)
     script = gemini.ask_json(SCRIPT_TASK.format(question=q, notes=notes[:12000], words=words,
-                                                segs=max(10, words // 60)), temperature=0.8)
+                                                segs=max(10, words // 60), rules=SHOT_RULES), temperature=0.8)
     for _ in range(2):
         have = sum(len(sg.get("text", "").split()) for sg in script.get("segments", []))
         if have >= words * 0.9:
@@ -231,37 +245,14 @@ def stock_clip(query, work, used_ids):
     return None
 
 
-def segment_video(src, dst, seconds, is_image, w=1920, h=1080, seed=0):
-    """Einheitlicher Look: gleiche Farbkorrektur, sanfte Bewegung, gleiche Bildrate."""
-    if is_image:
-        frames = int(seconds * FPS) + 2
-        zin = random.Random(seed).random() < 0.5
-        z = "min(zoom+0.0007,1.15)" if zin else "if(eq(on,1),1.15,max(zoom-0.0007,1.0))"
-        vf = (f"scale={w * 2}:{h * 2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:"
-              f"s={w}x{h}:fps={FPS},{GRADE},format=yuv420p")
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-t", f"{seconds:.2f}", "-vf", vf]
-    else:
-        vf = (f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setpts=1.15*PTS,fps={FPS},"
-              f"{GRADE},format=yuv420p")
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(src), "-t", f"{seconds:.2f}",
-               "-an", "-vf", vf]
-    subprocess.run(cmd + ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(dst)], check=True)
-
-
-def xfade_concat(clips, durs, out, fade=0.5):
-    if len(clips) == 1:
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(clips[0]), "-c", "copy", str(out)], check=True)
-        return
-    inputs, fc, off, prev = [], [], 0.0, "[0:v]"
-    for c in clips:
-        inputs += ["-i", str(c)]
-    for i in range(1, len(clips)):
-        off += durs[i - 1] - fade
-        lab = f"[v{i}]"
-        fc.append(f"{prev}[{i}:v]xfade=transition=fade:duration={fade}:offset={off:.3f}{lab}")
-        prev = lab
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(fc), "-map", prev,
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", str(out)], check=True)
+def segment_shots(src, seconds, is_image, seed=0):
+    """Ein Abschnitt = mehrere Einstellungen (alle ~5 s eine neue) auf dieselbe Quelle."""
+    n = max(1, round(seconds / 5.0))
+    pts = [seconds * k / n for k in range(n)]
+    shots = cine.edit([(src, is_image)], pts, seconds)
+    if is_image and shots:                                # Anfangsbewegung je Abschnitt wechseln
+        shots[0].move = cine.WIDE[seed % len(cine.WIDE)]
+    return shots
 
 
 def ass(subs, path, w, h, size, margin_v, align=2, upper=False):
@@ -430,8 +421,8 @@ def mix_and_render(video, voice_audio, out, work, subs_ass, music_db=-24):
     wavfile.write(work / "mix.wav", SR, (mix * 32767).astype(np.int16))
     fdir = (ROOT / "assets" / "fonts").as_posix()
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", "mix.wav",
-                    "-vf", f"subtitles={subs_ass.name}:fontsdir='{fdir}',fade=t=out:st={total - 1.5}:d=1.5",
-                    "-map", "0:v", "-map", "1:a", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                    "-vf", f"noise=c0s=4:c0f=t+u,subtitles={subs_ass.name}:fontsdir='{fdir}',fade=t=out:st={total - 0.5}:d=0.5",
+                    "-map", "0:v", "-map", "1:a", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "slow", "-crf", "18",
                     "-pix_fmt", "yuv420p", "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:makeup=2,"
                     "loudnorm=I=-14:TP=-1.5:LRA=9", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
                     "-movflags", "+faststart", str(out)], cwd=work, check=True)
@@ -478,16 +469,16 @@ def build(out: Path, minutes=9.0, seed=None):
     print(f"  {sc['question']} → „{sc['title']}“, {len(segs)} Abschnitte, {len(sc['sources'])} Quellen")
 
     import modal
-    from modal_app import ImageFlux, Voice, app, download_flux
+    from modal_app import BilderSchnell, Voice, app, download_bilder
     ref_path = ROOT / "data" / "voices" / "anime" / "narrator.wav"
     ref = ref_path.read_bytes() if ref_path.exists() else b""
     import time as _t
     t0 = _t.time()
     with modal.enable_output(), app.run():
         print("▶ Modelle bereitstellen …", flush=True)
-        download_flux.remote()
+        download_bilder.remote()
         print(f"  ({_t.time() - t0:.0f} s)", flush=True)
-        voice, flux = Voice(), ImageFlux()
+        voice, flux = Voice(), BilderSchnell()
         print("▶ Stimme …")
         seg_audio, seg_subs = [], []
         for i, s in enumerate(segs):
@@ -504,8 +495,7 @@ def build(out: Path, minutes=9.0, seed=None):
                 src = stock_clip(v["query"], work, used_ids)
             if src is None:
                 prompt = v.get("prompt") or v.get("query") or s["text"][:200]
-                png = flux.generate.remote(f"cinematic photorealistic, dramatic lighting, highly detailed, 16:9. "
-                                           f"{prompt}. no text, no watermark", seed=100 + i)
+                png = flux.generate.remote(f"{prompt}. {LOOK}", seed=100 + i, width=1664, height=928)["png"]
                 src = work / f"ai_{i}.png"
                 src.write_bytes(png)
                 is_img = True
@@ -516,7 +506,7 @@ def build(out: Path, minutes=9.0, seed=None):
             tp = sc.get("thumb_prompt") or (sc["question"] + ", dramatic hero shot")
             (out / "thumb_hero.png").write_bytes(flux.generate.remote(
                 f"cinematic photorealistic, dramatic lighting, vivid colors, high contrast, 16:9. {tp}. "
-                "subject on the right, dark negative space on the left, no text, no watermark", seed=777))
+                "subject on the right, dark negative space on the left", seed=777, width=1664, height=928)["png"])
         except Exception as e:  # noqa: BLE001
             print(f"  ⚠ Thumbnail-Bild: {e}")
         print("▶ Shorts-Stimmen …")
@@ -527,17 +517,12 @@ def build(out: Path, minutes=9.0, seed=None):
 
     # ---- langes Video
     print("▶ Schnitt …")
-    fade = 0.5
-    clips, durs, all_subs, t = [], [], [], 0.0
+    shots, all_subs, t = [], [], 0.0
     for i, ((src, is_img), a, subs) in enumerate(zip(sources, seg_audio, seg_subs)):
-        d = len(a) / SR + (fade if i < len(segs) - 1 else 0)
-        dst = work / f"seg_{i:02d}.mp4"
-        segment_video(src, dst, d, is_img, seed=i)
-        clips.append(dst)
-        durs.append(d)
+        shots += segment_shots(src, len(a) / SR, is_img, seed=i)
         all_subs += [(t + x, t + y, txt) for x, y, txt in subs]
         t += len(a) / SR
-    xfade_concat(clips, durs, work / "joined.mp4", fade)
+    cine.render(shots, work / "joined.mp4", 1920, 1080, FPS, vf=GRADE)
     voice_all = np.concatenate(seg_audio)
     karaoke_ass(word_times(voice_all, all_subs), work / "subs.ass", 1920, 1080, 76, 90)
     mix_and_render(work / "joined.mp4", voice_all, work / "main.mp4", work, work / "subs.ass")
@@ -558,14 +543,10 @@ def build(out: Path, minutes=9.0, seed=None):
     for k, (sh, (a, subs)) in enumerate(zip(sc.get("shorts", [])[:2], short_audio)):
         idx = [i for i in sh.get("visuals", []) if isinstance(i, int) and 0 <= i < len(sources)] or [0, 1, 2]
         total = len(a) / SR
-        per = total / len(idx) + fade
-        sclips = []
-        for j, i in enumerate(idx):
-            dst = work / f"sh{k}_{j}.mp4"
-            segment_video(sources[i][0], dst, per, sources[i][1], w=1080, h=1920, seed=50 + j)
-            sclips.append(dst)
-        xfade_concat(sclips, [per] * len(sclips), work / f"sh{k}.mp4", fade)
-        karaoke_ass(word_times(a, subs), work / f"sh{k}.ass", 1080, 1920, 92, 0, align=5, upper=True)
+        wt = word_times(a, subs)
+        cine.render(cine.edit([sources[i] for i in idx], cine.cuts(subs, total, wt), total), work / f"sh{k}.mp4",
+                    1080, 1920, FPS, vf=GRADE)
+        karaoke_ass(wt, work / f"sh{k}.ass", 1080, 1920, 96, 560, align=2, upper=True)
         follow_banner(work / f"sh{k}.ass", total)
         mix_and_render(work / f"sh{k}.mp4", a, out / f"short{k + 1}.mp4", work, work / f"sh{k}.ass", music_db=-22)
         shorts_meta.append({"title": sh.get("title", sc["title"])[:100], "text": sh["text"]})
@@ -634,7 +615,12 @@ visual scenario, pick the closest one and make the what-if concrete (a thing, a 
 Facts you may use (Wikipedia): {facts}
 Rules: 70–90 words, first sentence is a scroll-stopping hook (briefly referencing the real news if you used one),
 then the what-if scenario with real science, end with a question to the viewer + "Follow for more what-ifs!"
-No invented numbers, no fear-mongering, no real private people. Visuals: 4 scenes (stock or ai, like before).
+No invented numbers, no fear-mongering, no real private people.
+The first sentence has at most 12 words and opens in the middle of the action. Short spoken sentences, one thought each,
+every sentence raises the stakes or answers the previous one; no filler like "Scientists say" or "Imagine this".
+Visuals: exactly 6 scenes in the order of the narration, evenly spread over it. The FIRST one is the most spectacular
+image of the whole video. "stock" = real footage (query: 2-4 English words), at most 1 of 6; all others "ai".
+{rules}
 Answer ONLY JSON: {{"headline": "...", "question": "What if ...?", "title": "max 80 chars incl #shorts",
  "text": "...", "visuals": [{{"kind": "stock|ai", "query": "...", "prompt": "..."}}], "hashtags": ["..."]}}"""
 
@@ -674,7 +660,7 @@ def news_short(out: Path, seed=None):
     for q in ["science", "space NASA", "physics", "climate", "AI technology", "medicine discovery"]:
         news += google_news(q + " when:2d", 5)
     news_txt = "\n".join(f"- {t}" for t, _ in news[:25])
-    sc = gemini.ask_json(NEWS_TASK.format(news=news_txt, facts="(see below)", used="; ".join(used()[-60:]) or "none") +
+    sc = gemini.ask_json(NEWS_TASK.format(news=news_txt, rules=SHOT_RULES, facts="(see below)", used="; ".join(used()[-60:]) or "none") +
                          f"\nBest performing videos so far (prefer similar topics/hooks):\n{perf_hint()}", temperature=0.9)
     wiki = wikipedia(re.sub(r"(?i)^what if\s+", "", sc.get("question", "")).rstrip("?"))
     if wiki:                                                    # Faktencheck-Durchgang mit Wikipedia
@@ -684,36 +670,32 @@ def news_short(out: Path, seed=None):
                              json.dumps(sc, ensure_ascii=False), temperature=0.3) | {"_checked": True}
     print(f"  News: {sc.get('headline')}\n  → {sc.get('question')}")
     import modal
-    from modal_app import ImageFlux, Voice, app, download_flux
+    from modal_app import BilderSchnell, Voice, app, download_bilder
     ref_path = ROOT / "data" / "voices" / "anime" / "narrator.wav"
     ref = ref_path.read_bytes() if ref_path.exists() else b""
     with modal.enable_output(), app.run():
-        download_flux.remote()
-        voice, img = Voice(), ImageFlux()
+        download_bilder.remote()
+        voice = Voice()
         sc["text"] = with_follow(sc["text"])
         a, subs = narrate(voice, ref, sentences(sc["text"]), work, "n")
-        srcs, used_ids = [], set()
-        for i, v in enumerate((sc.get("visuals") or [])[:5]):
-            src, is_img = None, False
-            if v.get("kind") == "stock" and v.get("query"):
-                src = stock_clip(v["query"], work, used_ids)
+        srcs, used_ids, todo = [], set(), []
+        for v in (sc.get("visuals") or [])[:6]:
+            src = stock_clip(v["query"], work, used_ids) if v.get("kind") == "stock" and v.get("query") else None
+            srcs.append((src, False))
             if src is None:
-                png = img.generate.remote(f"cinematic photorealistic, dramatic lighting, highly detailed, vertical "
-                                          f"composition. {v.get('prompt') or v.get('query')}. no text", seed=200 + i,
-                                          width=928, height=1664)
-                src = work / f"ai_{i}.png"
-                src.write_bytes(png)
-                is_img = True
-            srcs.append((src, is_img))
-    fade, total = 0.5, len(a) / SR
-    per = total / max(1, len(srcs)) + fade
-    clips = []
-    for j, (src, is_img) in enumerate(srcs):
-        dst = work / f"c{j}.mp4"
-        segment_video(src, dst, per, is_img, w=1080, h=1920, seed=j)
-        clips.append(dst)
-    xfade_concat(clips, [per] * len(clips), work / "short.mp4", fade)
-    karaoke_ass(word_times(a, subs), work / "s.ass", 1080, 1920, 92, 0, align=5, upper=True)
+                todo.append((len(srcs) - 1, f"{v.get('prompt') or v.get('query')}. Vertical composition. {LOOK}"))
+        pics = bilder.mit_app(BilderSchnell(), [p for _, p in todo], out / "bilder", 928, 1664, seed=200)
+        for (i, _), pic in zip(todo, pics):
+            srcs[i] = (pic, True)
+    srcs = [x for x in srcs if x[0]]
+    if len(srcs) < 3:
+        raise SystemExit("Zu wenige Bilder – heute kein Short (lieber keins als ein schlechtes).")
+    total = len(a) / SR
+    wt = word_times(a, subs)
+    shots = cine.edit(srcs, cine.cuts(subs, total, wt), total)
+    print(f"  Schnitt: {len(shots)} Einstellungen aus {len(srcs)} Quellen, Ø {total / len(shots):.1f} s")
+    cine.render(shots, work / "short.mp4", 1080, 1920, FPS, vf=GRADE)
+    karaoke_ass(wt, work / "s.ass", 1080, 1920, 96, 560, align=2, upper=True)
     follow_banner(work / "s.ass", len(a) / SR)
     mix_and_render(work / "short.mp4", a, out / "news_short.mp4", work, work / "s.ass", music_db=-22)
     src_lines = "\n".join(f"- {t}: {u}" for t, _, u in wiki if u)
