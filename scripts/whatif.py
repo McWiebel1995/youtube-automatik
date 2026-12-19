@@ -44,16 +44,17 @@ CFG = yaml.safe_load((ROOT / "config" / "whatif.yaml").read_text(encoding="utf-8
 FONT = ROOT / "assets" / "fonts" / "Montserrat.ttf"
 GRADE = "eq=contrast=1.05:saturation=1.05,colorbalance=rs=0.02:bs=0.03:rh=0.03:bh=-0.02"   # einheitlicher Look
 
-LOOK = ("photorealistic film still from a big-budget science documentary, shot on ARRI Alexa 65 with anamorphic lens, one clear "
-        "subject with strong foreground and deep background, volumetric light, natural physically correct lighting, realistic "
-        "materials and scale, fine detail, restrained teal and amber color grade")
+# Keine Kameramarken nennen – das Bildmodell malt sonst eine Filmkamera ins Bild
+LOOK = ("Photorealistic scene from a big-budget science documentary, one clear subject, strong foreground and deep background, "
+        "volumetric light, natural physically correct lighting, realistic materials and scale, fine detail, "
+        "natural rich colors that fit the scene")
 SHOT_RULES = """Rules for every "ai" image prompt (you are the director of photography):
   - show the CONSEQUENCE or the drama of that sentence, not a generic symbol; someone watching without sound must get it
-  - name one concrete subject, where it is, what happens to it, the camera distance and angle, the light and the time of day
+  - name one concrete subject, where it is, what happens to it, the viewing distance and angle, the light and the time of day
   - no random space junk, satellites or debris as decoration unless the sentence is about them
-  - foreground, subject and background at clearly different distances (the camera will fly through the scene)
+  - foreground, subject and background at clearly different distances (we will move through the scene)
   - vary the scale from scene to scene: vast wide shot, human-scale view, extreme close detail, view from above
-  - physically plausible: exactly one Moon, one Sun, one Earth unless the scenario says otherwise; no diagrams, no text
+  - physically plausible: exactly one Moon, one Sun, one Earth unless the scenario says otherwise; no diagrams, no text, no filming equipment
 Use "stock" only for ordinary things that really exist and look spectacular on film; never as filler."""
 
 TOPIC_TASK = """You run the YouTube channel "Beyond the If" (curious, science-based what-if scenarios, English).
@@ -622,7 +623,7 @@ No invented numbers, no fear-mongering, no real private people.
 The first sentence has at most 12 words and opens in the middle of the action. Short spoken sentences, one thought each,
 every sentence raises the stakes or answers the previous one; no filler like "Scientists say" or "Imagine this".
 Visuals: exactly 6 scenes in the order of the narration, evenly spread over it. The FIRST one is the most spectacular
-image of the whole video. "stock" = real footage (query: 2-4 English words), at most 1 of 6; all others "ai".
+image of the whole video. Use kind "ai" for all 6.
 {rules}
 Answer ONLY JSON: {{"headline": "...", "question": "What if ...?", "title": "max 80 chars incl #shorts",
  "text": "...", "visuals": [{{"kind": "stock|ai", "query": "...", "prompt": "..."}}], "hashtags": ["..."]}}"""
