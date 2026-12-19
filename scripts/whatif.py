@@ -50,6 +50,7 @@ LOOK = ("photorealistic film still from a big-budget science documentary, shot o
 SHOT_RULES = """Rules for every "ai" image prompt (you are the director of photography):
   - show the CONSEQUENCE or the drama of that sentence, not a generic symbol; someone watching without sound must get it
   - name one concrete subject, where it is, what happens to it, the camera distance and angle, the light and the time of day
+  - no random space junk, satellites or debris as decoration unless the sentence is about them
   - foreground, subject and background at clearly different distances (the camera will fly through the scene)
   - vary the scale from scene to scene: vast wide shot, human-scale view, extreme close detail, view from above
   - physically plausible: exactly one Moon, one Sun, one Earth unless the scenario says otherwise; no diagrams, no text
@@ -333,8 +334,10 @@ def karaoke_ass(words, path, w, h, size, margin_v, align=2, upper=False, per=3):
             f"{max(3, size // 14)},{max(2, size // 22)},{align},60,60,{margin_v},1\n\n"
             "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     groups, cur = [], []
+    maxz = int((w - 150) / (size * (0.385 if upper else 0.34)))     # so viele Zeichen passen sicher in eine Zeile
     for wd in words:                                       # Gruppen: max. `per` Wörter, Bruch nach Satzzeichen/Pausen
-        if cur and (len(cur) >= per or cur[-1][0][-1:] in ".,!?;:" or wd[1] - cur[-1][2] > 0.6):
+        breit = sum(len(x[0]) + 1 for x in cur) + len(wd[0]) > maxz
+        if cur and (len(cur) >= per or breit or cur[-1][0][-1:] in ".,!?;:" or wd[1] - cur[-1][2] > 0.6):
             groups.append(cur)
             cur = []
         cur.append(wd)

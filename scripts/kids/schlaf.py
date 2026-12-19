@@ -13,6 +13,7 @@ import music  # noqa: E402
 import visuals  # noqa: E402
 
 FPS = 24
+DUNKEL = "eq=brightness=-0.05:contrast=0.92:saturation=0.9"     # Schlafkanal: Bildschirm bleibt dunkel und ruhig
 
 
 def write_wav(path, data, sr=44100):
@@ -38,15 +39,16 @@ def render_loop(scene_fn, seed, seconds, out, size=(1920, 1080)):
     Path(str(out) + ".part").replace(out)
 
 
-STIL = ("dreamy painted children's night scene, soft gouache, deep indigo and violet with warm golden light, huge calm sky, "
-        "gentle glow, layered depth with foreground, hills and distant horizon, very dark and soothing, no characters, no people")
+STIL = ("Empty uninhabited landscape painting, dreamy soft gouache, deep night, very dark indigo and navy, low contrast, only small "
+        "warm golden lights, huge calm sky, layered depth with foreground, hills and distant horizon, soothing. "
+        "Nobody is there: pure scenery")
 MOTIVE = [                                                    # einmal malen lassen, danach liegen die Loops im Cache
-    "a glowing crescent moon over soft rolling hills with a tiny cottage with lit windows, stars, thin drifting clouds",
-    "a sleeping village between snowy hills under a sky full of stars, warm windows, smoke from one chimney",
-    "a calm lake at night mirroring a full moon and stars, reeds in the foreground, dark pine forest behind",
-    "a little wooden boat with a lantern floating on clouds beneath a large golden moon",
-    "a flower meadow at night with glowing fireflies in the foreground, a big old tree, crescent moon behind",
-    "a lighthouse on a quiet coast under the milky way, gentle waves, soft golden light beam",
+    "A small glowing crescent moon high over soft rolling hills, a tiny distant cottage with lit windows, stars, thin clouds",
+    "A sleeping village far away between snowy hills under a sky full of stars, tiny warm windows",
+    "A calm lake at night mirroring a small full moon and stars, reeds in the foreground, dark pine forest behind",
+    "An empty little wooden boat with a lantern resting on soft clouds beneath a small golden moon",
+    "A dark flower meadow at night with tiny soft points of golden light floating in the air, a big old tree, crescent moon",
+    "A distant lighthouse on a quiet coast under the milky way, gentle waves, soft golden light beam",
 ]
 
 
@@ -54,18 +56,18 @@ def bilder_ordner():
     return ASSETS / "schlaf" / "video" / "bilder"
 
 
-def gemalt():
-    """Sechs gemalte Nachtszenen (einmalig per KI); leere Liste, wenn nicht verfügbar."""
-    d = bilder_ordner()
-    pics = sorted(d.glob("nacht_*.png"))
+def gemalt(hoch=False):
+    """Gemalte Nachtszenen (einmalig per KI, quer und hochkant); leere Liste, wenn nicht verfügbar."""
+    d, name = bilder_ordner(), "hoch" if hoch else "quer"
+    pics = sorted(d.glob(f"{name}_*.png"))
     if len(pics) < len(MOTIVE):
         try:
             import bilder
-            bilder.erzeuge([f"{m}. {STIL}" for m in MOTIVE], d, seed=500, negative="photo, 3d render, people, animals, frame",
-                           name="nacht")
+            bilder.erzeuge([f"{m}. {STIL}" for m in MOTIVE], d, *((928, 1664) if hoch else (1664, 928)),
+                           seed=560 if hoch else 500, name=name)
         except Exception as e:  # noqa: BLE001
             print(f"::warning title=Mondmelodie::gemalte Szenen nicht verfügbar: {repr(e)[:200]}")
-        pics = sorted(d.glob("nacht_*.png"))
+        pics = sorted(d.glob(f"{name}_*.png"))
     return pics
 
 
@@ -75,10 +77,10 @@ def ensure_loops(variants=4, seconds=20):
         import cine
         fertig = []
         for k, pic in enumerate(pics):
-            out = ASSETS / "schlaf" / "video" / f"gemalt_{k:02d}.mp4"
+            out = ASSETS / "schlaf" / "video" / f"nacht_{k:02d}.mp4"
             if not out.exists():
                 part = out.with_suffix(".part.mp4")
-                cine.render([cine.Bild(pic, 40, "loop")], part, 1920, 1080, FPS, crf=19, preset="slow",
+                cine.render([cine.Bild(pic, 40, "loop")], part, 1920, 1080, FPS, vf=DUNKEL, crf=19, preset="slow",
                             funken=cine.Funken(1920, 1080, 40, n=30, seed=k), extra=["-profile:v", "high", "-level", "4.1",
                             "-g", str(FPS * 2), "-maxrate", "4500k", "-bufsize", "9000k", "-movflags", "+faststart"])
                 part.replace(out)

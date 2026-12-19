@@ -253,7 +253,7 @@ def ensure_loops(variants=4, seconds=20):
 
 # ----------------------------------------------------------------- Bilderbuch: eigene Bilder zu jeder Geschichte
 BILDER = 10
-STIL = ("children's picture book illustration, soft gouache and watercolor on textured paper, warm bedtime mood, gentle moonlight "
+STIL = ("storybook animal illustration, soft gouache and watercolor on textured paper, warm bedtime mood, gentle moonlight "
         "and golden lamplight, rounded friendly shapes, rich cozy details, layered foreground and background, "
         "calm deep blue and warm amber palette, main character fully visible near the center")
 NICHT = "photo, 3d render, scary, dark face, sharp teeth, weapon, human child, frame, border, collage"
@@ -308,7 +308,7 @@ def illustriere(story, work):
     return []
 
 
-def bilderfilm(pics, story, subs, total, out):
+def bilderfilm(pics, story, subs, total, out, vf="null"):
     """Ruhiger Bilderbuch-Film: Bildwechsel, wenn der passende Teil der Geschichte beginnt; zwei Einstellungen pro Bild."""
     import cine
     teile = gruppen(story, len(pics))
@@ -324,7 +324,7 @@ def bilderfilm(pics, story, subs, total, out):
             mv = wide[(i + j) % 4] if j % 2 == 0 else ("close" if j % 4 == 1 else "closeout")
             shots.append(cine.Bild(pics[min(i, len(pics) - 1)], (b - a) / n, mv))
     print(f"  🎨 Bilderbuch: {len(pics)} Bilder, {len(shots)} Einstellungen")
-    return cine.render(shots, out, 1920, 1080, 24, fade=1.6, crf=16, preset="veryfast",
+    return cine.render(shots, out, 1920, 1080, 24, fade=1.6, vf=vf, crf=19, preset="medium",
                        funken=cine.Funken(1920, 1080, 40, n=22))
 
 
@@ -336,8 +336,6 @@ def produce(ch, work: Path, rnd, voice, rate):
     loop = rnd.choice(ensure_loops())
     vpath, subs, total = build(story, work, voice, rate, rnd, ch.get("gemini_voice"))
     pics = illustriere(story, work)
-    if pics:
-        loop = bilderfilm(pics, story, subs, total, work / "bilderfilm.mp4")
     m = music.lullaby(rnd.randrange(2**31), repeats=2, bpm=(48, 58))
     mpath = work / "music.wav"
     wavfile.write(mpath, SR, (np.clip(m, -1, 1) * 32767).astype(np.int16))
@@ -349,14 +347,18 @@ def produce(ch, work: Path, rnd, voice, rate):
     fonts_dir = (ROOT / "assets" / "fonts").as_posix()
 
     out = work / "video.mp4"
+    if pics:                                              # Bilder, Untertitel und Ausblende in einem Durchgang
+        ass = (work / "story.ass").as_posix()
+        loop = bilderfilm(pics, story, subs, total, work / "bilderfilm.mp4",
+                          vf=f"subtitles='{ass}':fontsdir='{fonts_dir}',fade=t=out:st={total - 4}:d=4")
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-           "-stream_loop", "-1", "-i", str(loop), "-i", vpath.name, "-stream_loop", "-1", "-i", mpath.name,
+           *([] if pics else ["-stream_loop", "-1"]), "-i", str(Path(loop).resolve()), "-i", vpath.name, "-stream_loop", "-1", "-i", mpath.name,
            "-filter_complex",
-           f"[0:v]subtitles=story.ass:fontsdir='{fonts_dir}',fade=t=out:st={total - 4}:d=4[v];"
+           ("" if pics else f"[0:v]subtitles=story.ass:fontsdir='{fonts_dir}',fade=t=out:st={total - 4}:d=4[v];") +
            f"[2:a]volume=-24dB,afade=t=out:st={total - 8}:d=8[m];[1:a][m]amix=inputs=2:normalize=0:duration=first,"
            "loudnorm=I=-18:TP=-1.5:LRA=11,aresample=44100[a]",
-           "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+           "-map", "0:v" if pics else "[v]", "-map", "[a]", "-t", f"{total:.2f}",
+           *(["-c:v", "copy"] if pics else ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p"]),
            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out.name]
     res = subprocess.run(cmd, cwd=work, capture_output=True, text=True)
     if res.returncode:

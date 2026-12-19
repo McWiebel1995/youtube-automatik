@@ -124,7 +124,7 @@ def schlaf_short(work: Path, rnd, seconds=45.0, bilder=None):
         import cine
         wahl = rnd.sample(list(bilder), min(3, len(bilder)))
         cine.render([cine.Bild(b, seconds / len(wahl), m) for b, m in zip(wahl, ["push", "right", "pull"])], szene, W, H, FPS,
-                    fade=1.5, funken=cine.Funken(W, H, 22, n=24))
+                    fade=1.5, vf="eq=brightness=-0.04:contrast=0.94:saturation=0.92", funken=cine.Funken(W, H, 22, n=24))
     else:
         gezeichnet(visuals.nachthimmel(rng, seconds, house=rnd.random() < 0.5), seconds, szene)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(szene),

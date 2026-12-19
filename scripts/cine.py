@@ -132,7 +132,9 @@ class Bild:
     def open(self, w, h, fps, frames):
         self.w, self.h, self.n = w, h, max(2, frames)
         self.img, self.d, self.f = _load(self.path, w, h)
-        xx, yy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+        # Koordinaten in halber Auflösung rechnen (Verlauf ist glatt) und hochskalieren -> doppelt so schnell
+        xx, yy = np.meshgrid(np.arange(w // 2, dtype=np.float32) * 2 + 0.5, np.arange(h // 2, dtype=np.float32) * 2 + 0.5)
+        self.dh = cv2.resize(self.d, (w // 2, h // 2), interpolation=cv2.INTER_AREA) if self.d is not None else None
         self.xx, self.yy = xx, yy
 
     def frame(self, i):
@@ -161,12 +163,13 @@ class Bild:
             mapx = cx + (self.xx - w / 2) * inv
             mapy = cy + (self.yy - h / 2) * inv
         else:
-            rel = self.d - 0.5                                 # nah bewegt sich stärker als fern
+            rel = self.dh - 0.5                                # nah bewegt sich stärker als fern
             inv = 1.0 / (zoom * (1 + dep * t * rel * 2))
             mapx = cx + (self.xx - w / 2) * inv - rel * dep * 0.35 * w * sx * 0.5
             mapy = cy + (self.yy - h / 2) * inv
         kx, ky = self.img.shape[1] / w, self.img.shape[0] / h
-        return cv2.remap(self.img, (mapx * kx).astype(np.float32), (mapy * ky).astype(np.float32),
+        mx_, my_ = (cv2.resize(m_.astype(np.float32), (w, h), interpolation=cv2.INTER_LINEAR) for m_ in (mapx * kx, mapy * ky))
+        return cv2.remap(self.img, mx_, my_,
                          cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
 
     def close(self):

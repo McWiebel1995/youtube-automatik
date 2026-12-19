@@ -139,6 +139,18 @@ jobs:
           git commit -m "Upload-Stand + Instagram-Warteschlange" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((RANDOM % 10 + 3)); done
 
+      - name: Testlauf als Vorschau-Release ablegen
+        if: steps.sel.outputs.run == 'true' && github.event.inputs.dry_run == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="preview-${{ matrix.channel }}"
+          gh release delete "$TAG" -y --cleanup-tag || true
+          mkdir -p _pv
+          cp output/${{ matrix.channel }}_*/video.mp4 _pv/lang.mp4
+          cp output/${{ matrix.channel }}_*/short/video.mp4 _pv/short.mp4
+          gh release create "$TAG" _pv/* --title "Vorschau ${{ matrix.channel }}" --notes "Testlauf" --prerelease
+
       # Thumbnail + Metadaten (und beim Testlauf das kurze Video) zum Ansehen ablegen
       - name: Ergebnis speichern
         if: steps.sel.outputs.run == 'true' && always()
