@@ -228,7 +228,7 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,{font_name},54,&H00F5F5FF,&H000000FF,&H00301818,&H64000000,0,0,0,0,100,100,0,0,1,3,1,2,160,160,70,1
+Style: Sub,{font_name},64,&H00F5F5FF,&H000000FF,&H00301818,&H64000000,0,0,0,0,100,100,0,0,1,3,1,2,160,160,70,1
 Style: Title,{title_font or font_name},140,&H00C8F0FF,&H000000FF,&H00301818,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,100,100,150,1
 
 [Events]
@@ -267,20 +267,28 @@ def bilderplan(story, n=BILDER):
         "You are the illustrator of a picture book for children aged 2 to 6. Read this German bedtime story and plan "
         f"exactly {n} illustrations in story order. The story is split into {n} parts; illustration k shows the key moment "
         "of part k.\n"
-        "characters: ONE precise visual description per character (species, size, fur/feather colors, clothing, one unmistakable "
-        "feature). It is reused word for word, so the character looks the same in every picture.\n"
+        "characters: for every character its name and two fields. label = what it is, with article, no name ('the little red "
+        "ladybug', 'the brown ant'). look = ONE precise visual description (species, size, fur/feather/shell colors, one "
+        "unmistakable feature), reused word for word so the character looks the same in every picture.\n"
         "scenes: for each part one English sentence: who does what, where, light, and what is in the foreground and far background. "
-        "Use the character names. Gentle, safe, no humans, no text. The pictures get calmer and darker towards the end; "
-        "the last one shows the main character asleep.\n"
-        'Answer ONLY JSON: {"characters": {"Name": "..."}, "scenes": [{"who": ["Name"], "scene": "..."}]}\n\n'
+        "Write characters as {Name} in curly braces. At most 3 characters per picture. Gentle, safe, only animals and nature, "
+        "never humans, no text. The pictures get calmer and darker towards the end; the last one shows the main character asleep.\n"
+        'Answer ONLY JSON: {"characters": {"Name": {"label": "...", "look": "..."}}, "scenes": [{"who": ["Name"], '
+        '"scene": "{Name} ..."}]}\n\n'
         + "\n".join(f"[Part {k + 1}] {' '.join(g)}" for k, g in enumerate(gruppen(story, n))), temperature=0.5)
-    figs, out = js.get("characters") or {}, []
-    for sc in js["scenes"][:n]:
-        wer = "; ".join(f"{w}: {figs[w]}" for w in sc.get("who", []) if w in figs)
-        out.append(f"{sc['scene']} Characters: {wer}. {STIL}" if wer else f"{sc['scene']} {STIL}")
-    if len(out) < n // 2:
-        raise ValueError(f"nur {len(out)} Szenen geplant")
-    return out
+    return [bildtext(sc, js.get("characters") or {}) for sc in js["scenes"][:n]]
+
+
+def bildtext(sc, figs):
+    """Szene -> Bildauftrag. Eigennamen werden ersetzt: „Alma“ oder „Sam“ malt das Modell sonst als Menschenkind."""
+    txt, wer = sc["scene"], []
+    for name, f in figs.items():
+        neu = re.sub(r"\{?\b" + re.escape(name) + r"\b\}?", f["label"], txt)
+        if neu != txt or name in sc.get("who", []):
+            wer.append(f"{f['label']}: {f['look']}")
+        txt = neu
+    txt = txt.replace("{", "").replace("}", "").strip()
+    return f"{txt[:1].upper()}{txt[1:]} Exactly these animals and nobody else: {'; '.join(wer)}. {STIL}" if wer else f"{txt} {STIL}"
 
 
 def gruppen(story, n):
@@ -341,7 +349,7 @@ def produce(ch, work: Path, rnd, voice, rate):
     wavfile.write(mpath, SR, (np.clip(m, -1, 1) * 32767).astype(np.int16))
 
     fdir = ROOT / "assets" / "fonts"
-    font_name = "Nunito" if (fdir / "Nunito.ttf").exists() else "Fredoka" if (fdir / "Kids.ttf").exists() else "DejaVu Sans"
+    font_name = "Baloo 2" if (fdir / "Baloo2.ttf").exists() else "Fredoka" if (fdir / "Kids.ttf").exists() else "DejaVu Sans"
     title_font = "Baloo 2" if (fdir / "Baloo2.ttf").exists() else font_name
     write_ass(work / "story.ass", story["title"], subs, font_name, title_font)
     fonts_dir = (ROOT / "assets" / "fonts").as_posix()

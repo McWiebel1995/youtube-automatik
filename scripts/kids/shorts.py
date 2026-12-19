@@ -204,7 +204,7 @@ def story_short(title, text, work: Path, rnd, voice, rate, max_seconds=58.0, gvo
     wavfile.write(str(wav), SR, (np.clip(mix, -1, 1) * 32767).astype(np.int16))
 
     fdir = root / "assets" / "fonts"
-    sub_font = "Nunito" if (fdir / "Nunito.ttf").exists() else "DejaVu Sans"
+    sub_font = "Baloo 2" if (fdir / "Baloo2.ttf").exists() else "DejaVu Sans"   # Nunito findet ffmpeg nicht (variable Schrift)
     title_font = "Baloo 2" if (fdir / "Baloo2.ttf").exists() else sub_font
 
     def ts(x):
@@ -220,10 +220,10 @@ def story_short(title, text, work: Path, rnd, voice, rate, max_seconds=58.0, gvo
             "MarginL, MarginR, MarginV, Encoding\n"
             f"Style: Sub,{sub_font},64,&H00F5F5FF,&H000000FF,&H00402020,&H78000000,1,0,0,0,100,100,0,0,1,4,2,5,90,90,0,1\n"
             f"Style: Kicker,{title_font},68,&H00A0E6FF,&H000000FF,&H00402020,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,80,80,170,1\n"
-            f"Style: Title,{title_font},150,&H00D8F4FF,&H000000FF,&H00402020,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,80,80,250,1\n\n"
+            f"Style: Title,{title_font},118,&H00D8F4FF,&H000000FF,&H00402020,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,80,80,250,1\n\n"
             "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-    ev = [f"Dialogue: 0,{ts(0)},{ts(seconds)},Kicker,,0,0,0,,{{\\fad(600,600)}}Mini-Gute-Nacht-Geschichte",
-          f"Dialogue: 0,{ts(0)},{ts(seconds)},Title,,0,0,0,,{{\\fad(600,600)}}{esc(title)}"]
+    ev = [f"Dialogue: 0,{ts(0)},{ts(4.2)},Kicker,,0,0,0,,{{\\fad(0,500)}}Mini-Gute-Nacht-Geschichte",
+          f"Dialogue: 0,{ts(0)},{ts(4.2)},Title,,0,0,0,,{{\\fad(0,500)}}{esc(title)}"]
     ev += [f"Dialogue: 0,{ts(a)},{ts(b)},Sub,,0,0,0,,{{\\fad(200,200)\\pos(540,1420)}}{esc(x)}" for a, b, x in subs]
     (work / "mini.ass").write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
