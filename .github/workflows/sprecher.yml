@@ -1,0 +1,49 @@
+name: "🎙 Sprechertext vertonen"
+
+# Vertont kurze Sprechertexte mit Gemini-TTS (ein WAV pro Zeile) und legt sie als Artefakt ab.
+on:
+  workflow_dispatch:
+    inputs:
+      lines:
+        description: "Sprechertexte als JSON-Liste, z. B. [\"Satz 1\", \"Satz 2\"]"
+        required: true
+      voice:
+        description: "Gemini-Stimme (z. B. Charon, Puck, Sulafat)"
+        default: "Charon"
+      style:
+        description: "Sprechanweisung"
+        default: "Sprich als begeisterter, klarer Wissenschafts-Erzähler für ein kurzes Erklärvideo: lebendig, freundlich, zügig, mit natürlicher Betonung. Lies den folgenden Text vor:\n\n"
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests numpy scipy
+      - name: Vertonen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LINES: ${{ inputs.lines }}
+          VOICE: ${{ inputs.voice }}
+          STYLE: ${{ inputs.style }}
+        run: |
+          python - <<'PY'
+          import json, os, sys, time
+          sys.path.insert(0, "scripts")
+          import gtts
+          os.makedirs("output/sprecher", exist_ok=True)
+          style = os.environ["STYLE"].replace("\\n", "\n")
+          for i, line in enumerate(json.loads(os.environ["LINES"])):
+              if i:
+                  time.sleep(gtts.GAP_S)
+              gtts.synth(line, os.environ["VOICE"], f"output/sprecher/{i:02d}.wav", style=style)
+              print(f"{i:02d}: {line}")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sprecher
+          path: output/sprecher/
