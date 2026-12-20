@@ -1,6 +1,6 @@
 name: "🎙 Sprechertext vertonen"
 
-# Vertont kurze Sprechertexte mit Gemini-TTS (ein WAV pro Zeile) und legt sie als Artefakt ab.
+# Vertont kurze Sprechertexte mit Gemini-TTS (ein WAV pro Zeile) und legt sie im Branch „sprecher“ ab.
 on:
   workflow_dispatch:
     inputs:
@@ -13,6 +13,9 @@ on:
       style:
         description: "Sprechanweisung"
         default: "Sprich als begeisterter, klarer Wissenschafts-Erzähler für ein kurzes Erklärvideo: lebendig, freundlich, zügig, mit natürlicher Betonung. Lies den folgenden Text vor:\n\n"
+
+permissions:
+  contents: write
 
 jobs:
   tts:
@@ -43,7 +46,11 @@ jobs:
               gtts.synth(line, os.environ["VOICE"], f"output/sprecher/{i:02d}.wav", style=style)
               print(f"{i:02d}: {line}")
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: sprecher
-          path: output/sprecher/
+      - name: In Branch „sprecher“ ablegen
+        run: |
+          cd output/sprecher
+          git init -q -b sprecher
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Sprecher: Lauf ${{ github.run_id }}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" sprecher
