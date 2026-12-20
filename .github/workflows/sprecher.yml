@@ -1,14 +1,19 @@
 name: "🎙 Sprechertext vertonen"
 
-# Vertont kurze Sprechertexte mit Gemini-TTS (ein WAV pro Zeile) und legt sie im Branch „sprecher“ ab.
+# Vertont kurze Sprechertexte mit Gemini-TTS oder der Beyond-the-If-Erzählerstimme (Chatterbox auf Modal) (ein WAV pro Zeile) und legt sie im Branch „sprecher“ ab.
 on:
   workflow_dispatch:
     inputs:
       lines:
         description: "Sprechertexte als JSON-Liste, z. B. [\"Satz 1\", \"Satz 2\"]"
         required: true
+      engine:
+        description: "gemini oder chatterbox (Beyond-the-If-Erzähler, Englisch)"
+        type: choice
+        options: [gemini, chatterbox]
+        default: gemini
       voice:
-        description: "Gemini-Stimme (z. B. Charon, Puck, Sulafat)"
+        description: "Gemini-Stimme (z. B. Charon, Puck, Sulafat) – nur bei gemini"
         default: "Charon"
       style:
         description: "Sprechanweisung"
@@ -26,25 +31,41 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests numpy scipy
+      - run: pip install requests numpy scipy modal
       - name: Vertonen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          ENGINE: ${{ inputs.engine }}
           LINES: ${{ inputs.lines }}
           VOICE: ${{ inputs.voice }}
           STYLE: ${{ inputs.style }}
         run: |
           python - <<'PY'
           import json, os, sys, time
-          sys.path.insert(0, "scripts")
-          import gtts
+          from pathlib import Path
+          sys.path[:0] = ["scripts", "anime"]
           os.makedirs("output/sprecher", exist_ok=True)
-          style = os.environ["STYLE"].replace("\\n", "\n")
-          for i, line in enumerate(json.loads(os.environ["LINES"])):
-              if i:
-                  time.sleep(gtts.GAP_S)
-              gtts.synth(line, os.environ["VOICE"], f"output/sprecher/{i:02d}.wav", style=style)
-              print(f"{i:02d}: {line}")
+          lines = json.loads(os.environ["LINES"])
+          if os.environ.get("ENGINE") == "chatterbox":
+              import modal
+              from modal_app import Voice, app
+              ref = Path("data/voices/anime/narrator.wav").read_bytes()
+              with app.run():
+                  v = Voice()
+                  for i, line in enumerate(lines):
+                      wav = v.speak.remote(line, ref, exaggeration=0.6, cfg_weight=0.45, seed=3 + i)
+                      Path(f"output/sprecher/{i:02d}.wav").write_bytes(wav)
+                      print(f"{i:02d}: {line}")
+          else:
+              import gtts
+              style = os.environ["STYLE"].replace("\\n", "\n")
+              for i, line in enumerate(lines):
+                  if i:
+                      time.sleep(gtts.GAP_S)
+                  gtts.synth(line, os.environ["VOICE"], f"output/sprecher/{i:02d}.wav", style=style)
+                  print(f"{i:02d}: {line}")
           PY
       - name: In Branch „sprecher“ ablegen
         run: |
