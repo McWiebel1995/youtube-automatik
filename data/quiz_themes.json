@@ -5,19 +5,15 @@
  },
  "Pacific Ocean": {
   "n": 1,
-  "score": 0.756
+  "score": 0.759
  },
  "space and planets": {
-  "n": 9,
-  "score": 0.507
- },
- "volcanoes and earthquakes": {
-  "n": 1,
-  "score": 0.503
+  "n": 10,
+  "score": 0.462
  },
  "the human body": {
-  "n": 7,
-  "score": 0.485
+  "n": 8,
+  "score": 0.43
  },
  "the five senses": {
   "n": 1,
@@ -25,7 +21,7 @@
  },
  "oceans and sea life": {
   "n": 10,
-  "score": 0.37
+  "score": 0.375
  },
  "ancient Rome and its engineering": {
   "n": 10,
@@ -33,19 +29,27 @@
  },
  "animals": {
   "n": 11,
-  "score": 0.342
+  "score": 0.343
+ },
+ "volcanoes and earthquakes": {
+  "n": 2,
+  "score": 0.266
  },
  "trees and plants": {
   "n": 2,
   "score": 0.262
  },
- "dinosaurs": {
-  "n": 7,
-  "score": 0.218
+ "the deep sea": {
+  "n": 2,
+  "score": 0.22
  },
  "black holes and stars": {
   "n": 2,
   "score": 0.208
+ },
+ "dinosaurs": {
+  "n": 8,
+  "score": 0.193
  },
  "insects": {
   "n": 2,
@@ -53,11 +57,15 @@
  },
  "Liver": {
   "n": 1,
-  "score": 0.14
+  "score": 0.142
  },
  "Sea otter": {
   "n": 1,
-  "score": 0.1
+  "score": 0.11
+ },
+ "the solar system": {
+  "n": 2,
+  "score": 0.072
  },
  "Whales": {
   "n": 1,
@@ -67,9 +75,17 @@
   "n": 1,
   "score": 0.06
  },
- "the deep sea": {
+ "the brain": {
   "n": 1,
-  "score": 0.033
+  "score": 0.047
+ },
+ "the Moon": {
+  "n": 2,
+  "score": 0.04
+ },
+ "birds": {
+  "n": 1,
+  "score": 0.035
  },
  "electricity and energy": {
   "n": 1,

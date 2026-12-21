@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-15T02:42:55+00:00",
- "start": "2026-10-16",
- "end": "2026-12-15",
+ "generated": "2026-12-21T16:13:47+00:00",
+ "start": "2026-10-22",
+ "end": "2026-12-21",
  "youtube": [
   {
    "key": "regen",
    "name": "Calm Haven Rain",
    "subs": 8,
-   "views_total": 5541,
+   "views_total": 5594,
    "made_for_kids": null,
    "videos": [
     {
-     "id": "kumAsNHAZvk",
-     "title": "Soft rain on the porch – slow down and breathe 🌧 #shorts",
-     "published": "2026-12-15T01:31:38Z",
+     "id": "SYSfwXPRCL4",
+     "title": "City rain at night – let your mind rest 🌧️ #shorts",
+     "published": "2026-12-21T03:20:14Z",
      "seconds": 41,
      "privacy": "private",
      "views": 0,
@@ -22,23 +22,294 @@
      "tags": [
       "ambience",
       "asmrsleep",
+      "cityrain",
       "cozyvibes",
       "rain",
-      "rainonroof",
       "rainsounds",
       "relaxingsounds",
       "shorts",
       "sleepsounds",
       "studyambience"
      ],
-     "has_desc": 202
+     "has_desc": 211
+    },
+    {
+     "id": "6zA9uVPU6Ko",
+     "title": "Rain Sounds for Sleep | Rainy Night in the City | 1 Hour with Thunder",
+     "published": "2026-12-21T03:17:52Z",
+     "seconds": 3601,
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "1 hour rain sounds",
+      "ASMR",
+      "city rain and thunder",
+      "city rain sounds",
+      "cozy city rain",
+      "distant thunder",
+      "gentle rain",
+      "gentle rain sounds",
+      "night rain ambience",
+      "rain"
+     ],
+     "has_desc": 674
+    },
+    {
+     "id": "XwYRCkdWBRw",
+     "title": "Soft rain on glass — let your mind rest 🌧️ #shorts",
+     "published": "2026-12-21T00:30:23Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "asmrsleep",
+      "cozyvibes",
+      "rain",
+      "rainonwindow",
+      "rainsounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "studyambience"
+     ],
+     "has_desc": 181
+    },
+    {
+     "id": "n6nqvT_InrU",
+     "title": "Rain on Window – 2 Hours of Rain Sounds for Sleeping",
+     "published": "2026-12-21T00:30:19Z",
+     "seconds": 7201,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "2 hours rain sounds",
+      "ASMR",
+      "cozy rain on window",
+      "gentle rain",
+      "gentle rain sounds",
+      "heavy rain on window",
+      "rain",
+      "rain ambience for sleep",
+      "rain for sleeping",
+      "rain on window"
+     ],
+     "has_desc": 682
+    },
+    {
+     "id": "YuUdK2zQ9DI",
+     "title": "Rain Sounds for Sleep | Rainy Night in the City | 3 Hours with Thunder",
+     "published": "2026-12-20T00:30:24Z",
+     "seconds": 10801,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "3 hours rain and thunder",
+      "ASMR",
+      "city rain sounds for sleep",
+      "distant thunder",
+      "distant thunder and rain sounds",
+      "gentle rain",
+      "gentle rain sounds for sleep",
+      "rain",
+      "rain and thunder sounds for sleeping",
+      "rain sounds"
+     ],
+     "has_desc": 682
+    },
+    {
+     "id": "JuTD39gsJVc",
+     "title": "City rain in the dark – let your mind rest 🌧 #shorts",
+     "published": "2026-12-20T00:30:08Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 5,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "asmrsleep",
+      "cityrain",
+      "cozyvibes",
+      "rain",
+      "rainsounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "studyambience"
+     ],
+     "has_desc": 212
+    },
+    {
+     "id": "zPY9ZS5uksM",
+     "title": "Midnight city rain – let the world fade out 🌧 #shorts",
+     "published": "2026-12-19T00:30:23Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "asmrsleep",
+      "cityrain",
+      "cozyvibes",
+      "rain",
+      "rainsounds",
+      "rainynight",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds"
+     ],
+     "has_desc": 198,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 1,
+     "averageViewPercentage": 4.86,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 2
+    },
+    {
+     "id": "NWeRMF8ncfE",
+     "title": "Fall Asleep Fast: Rainy Night in the City (1 Hour of Rain)",
+     "published": "2026-12-19T00:30:10Z",
+     "seconds": 3601,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "1 hour rain sounds",
+      "ASMR",
+      "city rain sounds for sleeping",
+      "distant thunder",
+      "fall asleep fast rain",
+      "gentle rain",
+      "gentle rain and distant thunder",
+      "gentle rain sounds",
+      "rain",
+      "rain on roof sounds for sleep"
+     ],
+     "has_desc": 681
+    },
+    {
+     "id": "24VJmxEkeVc",
+     "title": "Breathe in the peace of forest rain 🌿 #shorts",
+     "published": "2026-12-18T00:30:30Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "asmrsleep",
+      "cozyvibes",
+      "forestrain",
+      "rain",
+      "rainsounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "studyambience"
+     ],
+     "has_desc": 187,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 4,
+     "averageViewPercentage": 11.46,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 3
+    },
+    {
+     "id": "N6r1OAdtP5w",
+     "title": "Rain in the Forest – 3 Hours of Rain Sounds for Sleeping",
+     "published": "2026-12-18T00:30:14Z",
+     "seconds": 10801,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "3 hours rain sounds",
+      "ASMR",
+      "calm rain sounds for sleep",
+      "forest rain sounds",
+      "gentle forest rain",
+      "gentle rain",
+      "gentle rain sounds for sleeping",
+      "heavy forest rain sounds",
+      "nature rain sounds",
+      "rain"
+     ],
+     "has_desc": 664
+    },
+    {
+     "id": "4RCul102yKA",
+     "title": "Rain over the midnight city – let your mind rest 🌧 #shorts",
+     "published": "2026-12-17T00:30:31Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 5,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "asmrsleep",
+      "cityrain",
+      "cozyvibes",
+      "rain",
+      "rainsounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "studyambience"
+     ],
+     "has_desc": 202,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 4,
+     "averageViewPercentage": 12.12,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 5
+    },
+    {
+     "id": "H1OfpVkQTD4",
+     "title": "1 Hour of Gentle Rain – Rainy Night in the City with Thunder",
+     "published": "2026-12-17T00:30:05Z",
+     "seconds": 3601,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "1 hour rain sounds",
+      "ASMR",
+      "city rain ambience",
+      "city rain sounds for study",
+      "distant thunder",
+      "gentle city rain soundscape",
+      "gentle rain",
+      "gentle rain 1 hour",
+      "gentle rain sounds",
+      "rain"
+     ],
+     "has_desc": 726
     },
     {
      "id": "NqDZ73rRfoI",
      "title": "Rain Sounds for Sleep | Rain on the Porch | 2 Hours with Thunder",
-     "published": "2026-12-15T01:27:57Z",
+     "published": "2026-12-16T00:30:23Z",
      "seconds": 7201,
-     "privacy": "private",
+     "privacy": "public",
      "views": 0,
      "likes": 0,
      "comments": 0,
@@ -57,12 +328,41 @@
      "has_desc": 686
     },
     {
+     "id": "kumAsNHAZvk",
+     "title": "Soft rain on the porch – slow down and breathe 🌧 #shorts",
+     "published": "2026-12-16T00:30:13Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "asmrsleep",
+      "cozyvibes",
+      "rain",
+      "rainonroof",
+      "rainsounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "studyambience"
+     ],
+     "has_desc": 202,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 4
+    },
+    {
      "id": "L_IkNZgoVlo",
      "title": "Neon rain in the city – wash the day away 🌧 #shorts",
      "published": "2026-12-15T00:30:13Z",
      "seconds": 41,
      "privacy": "public",
-     "views": 0,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -77,7 +377,13 @@
       "shorts",
       "sleepsounds"
      ],
-     "has_desc": 188
+     "has_desc": 188,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 6,
+     "averageViewPercentage": 15.61,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 4
     },
     {
      "id": "lK6fyLfSGU4",
@@ -123,7 +429,13 @@
       "rain",
       "rain ambience 2 hours"
      ],
-     "has_desc": 730
+     "has_desc": 730,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 6,
+     "averageViewPercentage": 0.09,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
     },
     {
      "id": "EcWoeKg2O5o",
@@ -131,7 +443,7 @@
      "published": "2026-12-14T00:30:13Z",
      "seconds": 41,
      "privacy": "public",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -146,7 +458,13 @@
       "sleepsounds",
       "studyambience"
      ],
-     "has_desc": 187
+     "has_desc": 187,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 4,
+     "averageViewPercentage": 10,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 3
     },
     {
      "id": "fJAnSsH7JPc",
@@ -252,7 +570,7 @@
      "published": "2026-12-11T00:30:31Z",
      "seconds": 3601,
      "privacy": "public",
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -267,7 +585,13 @@
       "rain ambience for sleep",
       "rain on a porch"
      ],
-     "has_desc": 648
+     "has_desc": 648,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
     },
     {
      "id": "IfBPZ-PGNyM",
@@ -296,7 +620,7 @@
      "averageViewPercentage": 218.7,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 42
+     "a_views": 41
     },
     {
      "id": "OijscNNhxhc",
@@ -344,8 +668,8 @@
      ],
      "has_desc": 175,
      "estimatedMinutesWatched": 0,
-     "averageViewDuration": 18,
-     "averageViewPercentage": 45.04,
+     "averageViewDuration": 24,
+     "averageViewPercentage": 59.39,
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 12
@@ -373,11 +697,11 @@
      ],
      "has_desc": 179,
      "estimatedMinutesWatched": 0,
-     "averageViewDuration": 0,
-     "averageViewPercentage": 0,
+     "averageViewDuration": 1,
+     "averageViewPercentage": 3.4099999999999997,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 2
+     "a_views": 3
     },
     {
      "id": "UdpPcQ9sWY8",
@@ -408,7 +732,7 @@
      "published": "2026-12-08T00:30:22Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 5,
+     "views": 23,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -424,12 +748,12 @@
       "rain sounds"
      ],
      "has_desc": 667,
-     "estimatedMinutesWatched": 104,
-     "averageViewDuration": 6244,
-     "averageViewPercentage": 57.82000000000001,
+     "estimatedMinutesWatched": 991,
+     "averageViewDuration": 3306,
+     "averageViewPercentage": 30.61,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 3
+     "a_views": 20
     },
     {
      "id": "eGxjkebHXqM",
@@ -535,7 +859,7 @@
      "published": "2026-12-06T00:30:19Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 4,
+     "views": 5,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -551,12 +875,12 @@
       "rain"
      ],
      "has_desc": 670,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 0,
-     "averageViewPercentage": 0,
+     "estimatedMinutesWatched": 76,
+     "averageViewDuration": 1533,
+     "averageViewPercentage": 21.3,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 3
+     "a_views": 5
     },
     {
      "id": "VXfGgdRjVsA",
@@ -593,7 +917,7 @@
      "published": "2026-12-05T00:30:06Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -697,7 +1021,7 @@
      "published": "2026-12-03T00:30:30Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 5,
+     "views": 6,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -713,12 +1037,12 @@
       "rain on window 3 hours"
      ],
      "has_desc": 641,
-     "estimatedMinutesWatched": 425,
-     "averageViewDuration": 5110,
-     "averageViewPercentage": 47.31,
+     "estimatedMinutesWatched": 605,
+     "averageViewDuration": 6058,
+     "averageViewPercentage": 56.09,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 5
+     "a_views": 6
     },
     {
      "id": "FjeB7k9ua4U",
@@ -824,11 +1148,11 @@
      ],
      "has_desc": 648,
      "estimatedMinutesWatched": 45,
-     "averageViewDuration": 2729,
-     "averageViewPercentage": 37.91,
+     "averageViewDuration": 1367,
+     "averageViewPercentage": 18.99,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 1
+     "a_views": 2
     },
     {
      "id": "bfzVOjOPJNQ",
@@ -905,7 +1229,7 @@
      "published": "2026-11-29T00:30:08Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 14,
+     "views": 15,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -921,9 +1245,9 @@
       "rain on the roof"
      ],
      "has_desc": 769,
-     "estimatedMinutesWatched": 940,
-     "averageViewDuration": 4263,
-     "averageViewPercentage": 59.20000000000001,
+     "estimatedMinutesWatched": 823,
+     "averageViewDuration": 3622,
+     "averageViewPercentage": 50.31,
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 15
@@ -1430,7 +1754,13 @@
       "rain on the roof",
       "rain on window"
      ],
-     "has_desc": 689
+     "has_desc": 689,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 0
     },
     {
      "id": "iTjMRo58yps",
@@ -3008,64 +3338,6 @@
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 18
-    },
-    {
-     "id": "IlHbMu-VBwQ",
-     "title": "Fall Asleep Fast: Rain on the Porch (1 Hour of Rain)",
-     "published": "2026-10-21T18:00:35Z",
-     "seconds": 3601,
-     "privacy": "public",
-     "views": 37,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "1 hour rain sounds",
-      "ASMR",
-      "ambient rain noise",
-      "calming rain sounds",
-      "distant thunder",
-      "focus rain sounds",
-      "gentle rain",
-      "gentle rain and distant thunder",
-      "natural sleep aids",
-      "porch rain soundscape"
-     ],
-     "has_desc": 668,
-     "estimatedMinutesWatched": 448,
-     "averageViewDuration": 768,
-     "averageViewPercentage": 21.33,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 37
-    },
-    {
-     "id": "tmjDWchyxDE",
-     "title": "Fall Asleep Fast: Rainy Night in the City (1 Hour of Rain)",
-     "published": "2026-10-20T18:00:30Z",
-     "seconds": 3601,
-     "privacy": "public",
-     "views": 9,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "1 hour of rain",
-      "1 hour rain sounds",
-      "ASMR",
-      "city rain ambience",
-      "city rain sounds for sleep",
-      "cozy rainy night",
-      "fall asleep fast rain",
-      "gentle rain",
-      "gentle rain on roof",
-      "gentle rain sounds"
-     ],
-     "has_desc": 655,
-     "estimatedMinutesWatched": 21,
-     "averageViewDuration": 157,
-     "averageViewPercentage": 4.38,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 9
     }
    ],
    "errors": [
@@ -3074,17 +3346,17 @@
    "traffic": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 4892,
+     "views": 4908,
      "estimatedMinutesWatched": 942
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 273,
-     "estimatedMinutesWatched": 5058
+     "views": 280,
+     "estimatedMinutesWatched": 5773
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 165,
+     "views": 170,
      "estimatedMinutesWatched": 9
     },
     {
@@ -3094,17 +3366,17 @@
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 73,
+     "views": 74,
      "estimatedMinutesWatched": 72
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 26,
-     "estimatedMinutesWatched": 266
+     "views": 25,
+     "estimatedMinutesWatched": 445
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 22,
+     "views": 23,
      "estimatedMinutesWatched": 17
     },
     {
@@ -3179,46 +3451,16 @@
    "content_type": [
     {
      "creatorContentType": "shorts",
-     "views": 5154,
-     "estimatedMinutesWatched": 1012
+     "views": 5172,
+     "estimatedMinutesWatched": 1013
     },
     {
      "creatorContentType": "videoOnDemand",
-     "views": 388,
-     "estimatedMinutesWatched": 5589
+     "views": 396,
+     "estimatedMinutesWatched": 6482
     }
    ],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 15,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 16,
@@ -3471,12 +3713,42 @@
     },
     {
      "day": "2026-12-11",
-     "views": 33,
+     "views": 31,
      "subscribersGained": 0
     },
     {
      "day": "2026-12-12",
      "views": 10,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 4,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 8,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 10,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 9,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 10,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 5,
      "subscribersGained": 0
     }
    ]
@@ -3485,15 +3757,303 @@
    "key": "kamin",
    "name": "Calm Haven Fireside",
    "subs": 7,
-   "views_total": 3279,
+   "views_total": 3340,
    "made_for_kids": null,
    "videos": [
     {
-     "id": "_liB5x2KnpQ",
-     "title": "Snow outside the cabin – rest your eyes ❄️ #shorts",
-     "published": "2026-12-15T01:27:16Z",
+     "id": "gSI2M47Y1bw",
+     "title": "Autumn dusk by the fire – let your mind drift 🍂 #shorts",
+     "published": "2026-12-21T03:18:49Z",
      "seconds": 41,
      "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "autumnvibes",
+      "cozy",
+      "cozyvibes",
+      "cracklingfire",
+      "fireplace",
+      "hygge",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds"
+     ],
+     "has_desc": 211
+    },
+    {
+     "id": "-9ODYHmtZZA",
+     "title": "Cozy Fireplace | Autumn Evening by the Fire | 2 Hours with Wind",
+     "published": "2026-12-21T03:17:43Z",
+     "seconds": 7201,
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "2 hours fireplace sounds",
+      "a quietly ticking clock",
+      "ambience",
+      "autumn evening ambience",
+      "autumn evening by the fire",
+      "autumn fireplace ambience",
+      "cozy",
+      "cozy fireplace rain wind clock",
+      "cozy fireplace sound",
+      "crackling fire"
+     ],
+     "has_desc": 755
+    },
+    {
+     "id": "SDgXS2-EcX4",
+     "title": "3 Hours of Crackling Fire Sounds – Country House Fireplace",
+     "published": "2026-12-21T00:30:29Z",
+     "seconds": 10801,
+     "privacy": "public",
+     "views": 3,
+     "likes": 1,
+     "comments": 0,
+     "tags": [
+      "3 hours fireplace sounds",
+      "a quietly ticking clock",
+      "ambience",
+      "burning fireplace sounds",
+      "country house fireplace",
+      "cozy",
+      "cozy fireplace ambience",
+      "crackling fire",
+      "crackling fire sounds",
+      "crackling fireplace"
+     ],
+     "has_desc": 694
+    },
+    {
+     "id": "_m8bSSWfPRw",
+     "title": "Country house fire – let your mind rest 🕯️ #shorts",
+     "published": "2026-12-21T00:30:24Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "cozy",
+      "cozyhome",
+      "cozyvibes",
+      "cracklingfire",
+      "fireplace",
+      "hygge",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds"
+     ],
+     "has_desc": 200
+    },
+    {
+     "id": "3U8TiQRMV9s",
+     "title": "Snow on the cabin window – close your eyes ❄️ #shorts",
+     "published": "2026-12-20T00:30:18Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "cabinvibes",
+      "cozy",
+      "cozyvibes",
+      "cracklingfire",
+      "fireplace",
+      "hygge",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds"
+     ],
+     "has_desc": 199
+    },
+    {
+     "id": "7kClttHAXJQ",
+     "title": "Relaxing Fireplace Ambience: Snowy Cabin Fireplace (1 Hour)",
+     "published": "2026-12-20T00:30:03Z",
+     "seconds": 3601,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "cozy",
+      "cozy cabin fireplace",
+      "cozy fireplace sleep",
+      "crackling fire",
+      "crackling fire 1 hour",
+      "crackling fireplace",
+      "crackling fireplace sounds",
+      "fire sounds",
+      "fireplace"
+     ],
+     "has_desc": 697
+    },
+    {
+     "id": "Yv-XShBNAc0",
+     "title": "1 Hour of Crackling Fire Sounds – Country House Fireplace",
+     "published": "2026-12-19T00:30:20Z",
+     "seconds": 3601,
+     "privacy": "public",
+     "views": 34,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "1 hour crackling fire sounds",
+      "1 hour fireplace",
+      "ambience",
+      "burning fire sounds",
+      "country house fireplace",
+      "cozy",
+      "cozy fireplace ambience",
+      "crackling fire",
+      "crackling fire for sleep",
+      "crackling fire sounds"
+     ],
+     "has_desc": 673,
+     "estimatedMinutesWatched": 273,
+     "averageViewDuration": 532,
+     "averageViewPercentage": 14.78,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 30
+    },
+    {
+     "id": "x5U3y-13mYQ",
+     "title": "Country house hearth – slow down and listen 🕯️ #shorts",
+     "published": "2026-12-19T00:30:11Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "cozy",
+      "cozyhome",
+      "cozyvibes",
+      "cracklingfire",
+      "fireplace",
+      "hygge",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds"
+     ],
+     "has_desc": 199
+    },
+    {
+     "id": "QBMc9d3zRls",
+     "title": "Autumn dusk by the hearth – close your eyes 🍂 #shorts",
+     "published": "2026-12-18T00:30:34Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "autumnvibes",
+      "cozy",
+      "cozyvibes",
+      "cracklingfire",
+      "fireplace",
+      "hygge",
+      "rainandfire",
+      "relaxingsounds",
+      "shorts"
+     ],
+     "has_desc": 209
+    },
+    {
+     "id": "GbjWAcoKOgU",
+     "title": "Cozy Fireplace | Autumn Evening by the Fire | 2 Hours with Rain",
+     "published": "2026-12-18T00:30:06Z",
+     "seconds": 7201,
+     "privacy": "public",
+     "views": 6,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "2 hours fireplace",
+      "a quietly ticking clock",
+      "ambience",
+      "autumn evening by the fire",
+      "autumn fireplace ambience",
+      "cozy",
+      "cozy fireplace",
+      "cozy fireplace with rain",
+      "crackling fire",
+      "crackling fire for sleeping"
+     ],
+     "has_desc": 733,
+     "estimatedMinutesWatched": 112,
+     "averageViewDuration": 1346,
+     "averageViewPercentage": 18.69,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 6
+    },
+    {
+     "id": "koKDcxj1ybM",
+     "title": "Lakeside campfire – close your eyes 🌙 #shorts",
+     "published": "2026-12-17T00:30:19Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "ambience",
+      "campfire",
+      "cozy",
+      "cozyvibes",
+      "cracklingfire",
+      "fireplace",
+      "hygge",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds"
+     ],
+     "has_desc": 192
+    },
+    {
+     "id": "2Sf_B8qo5HQ",
+     "title": "Campfire by the Lake – 3 Hours of Crackling Fireplace",
+     "published": "2026-12-17T00:30:12Z",
+     "seconds": 10801,
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "3 hours campfire sounds",
+      "3 hours fireplace sounds",
+      "ambience",
+      "campfire by the lake",
+      "campfire for sleeping",
+      "campfire sound effect for studying",
+      "cozy",
+      "cozy fireplace sounds",
+      "crackling fire",
+      "crackling fire and wind sounds"
+     ],
+     "has_desc": 696
+    },
+    {
+     "id": "_liB5x2KnpQ",
+     "title": "Snow outside the cabin – rest your eyes ❄️ #shorts",
+     "published": "2026-12-16T00:30:08Z",
+     "seconds": 41,
+     "privacy": "public",
      "views": 0,
      "likes": 0,
      "comments": 0,
@@ -3514,9 +4074,9 @@
     {
      "id": "IQapqQWCR98",
      "title": "1 Hour of Crackling Fire Sounds – Snowy Cabin Fireplace",
-     "published": "2026-12-15T01:26:10Z",
+     "published": "2026-12-16T00:30:07Z",
      "seconds": 3601,
-     "privacy": "private",
+     "privacy": "public",
      "views": 0,
      "likes": 0,
      "comments": 0,
@@ -3540,7 +4100,7 @@
      "published": "2026-12-15T00:30:18Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 0,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -3555,7 +4115,13 @@
       "crackling fire",
       "crackling fire for reading"
      ],
-     "has_desc": 687
+     "has_desc": 687,
+     "estimatedMinutesWatched": 30,
+     "averageViewDuration": 914,
+     "averageViewPercentage": 12.7,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 2
     },
     {
      "id": "DyatiB6HmW4",
@@ -3799,7 +4365,7 @@
      "published": "2026-12-10T00:30:23Z",
      "seconds": 3601,
      "privacy": "public",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -3814,7 +4380,13 @@
       "crackling fireplace",
       "crackling fireplace sounds"
      ],
-     "has_desc": 671
+     "has_desc": 671,
+     "estimatedMinutesWatched": 60,
+     "averageViewDuration": 1208,
+     "averageViewPercentage": 33.57,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 3
     },
     {
      "id": "KXZmREz704U",
@@ -3822,7 +4394,7 @@
      "published": "2026-12-09T00:30:18Z",
      "seconds": 3601,
      "privacy": "public",
-     "views": 0,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -3837,7 +4409,13 @@
       "cozy fireplace for sleep",
       "crackling fire"
      ],
-     "has_desc": 701
+     "has_desc": 701,
+     "estimatedMinutesWatched": 60,
+     "averageViewDuration": 3600,
+     "averageViewPercentage": 99.98,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
     },
     {
      "id": "_tUECsaPv8o",
@@ -3868,7 +4446,7 @@
      "published": "2026-12-08T00:30:26Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -3885,11 +4463,11 @@
      ],
      "has_desc": 804,
      "estimatedMinutesWatched": 0,
-     "averageViewDuration": 11,
-     "averageViewPercentage": 0.1,
+     "averageViewDuration": 8,
+     "averageViewPercentage": 0.08,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 1
+     "a_views": 3
     },
     {
      "id": "VvHD5XSqbVI",
@@ -4065,7 +4643,7 @@
      "published": "2026-12-05T00:30:25Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 5,
+     "views": 13,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -4081,12 +4659,12 @@
       "crackling fireplace sounds"
      ],
      "has_desc": 678,
-     "estimatedMinutesWatched": 8,
-     "averageViewDuration": 124,
-     "averageViewPercentage": 1.72,
+     "estimatedMinutesWatched": 10,
+     "averageViewDuration": 75,
+     "averageViewPercentage": 1.04,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 5
+     "a_views": 9
     },
     {
      "id": "fPg9UFjAY_0",
@@ -4227,7 +4805,7 @@
      "published": "2026-12-02T00:30:35Z",
      "seconds": 3601,
      "privacy": "public",
-     "views": 7,
+     "views": 9,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -4243,12 +4821,12 @@
       "crackling fireplace sounds"
      ],
      "has_desc": 745,
-     "estimatedMinutesWatched": 170,
-     "averageViewDuration": 2561,
-     "averageViewPercentage": 71.13,
+     "estimatedMinutesWatched": 186,
+     "averageViewDuration": 1397,
+     "averageViewPercentage": 38.81,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 5
+     "a_views": 9
     },
     {
      "id": "-dCKww4C22k",
@@ -4427,7 +5005,7 @@
      "averageViewPercentage": 0.03,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 2
+     "a_views": 3
     },
     {
      "id": "Kqq4iA-jbOw",
@@ -6065,7 +6643,7 @@
      "published": "2026-10-28T00:30:31Z",
      "seconds": 3601,
      "privacy": "public",
-     "views": 9,
+     "views": 11,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -6081,12 +6659,12 @@
       "fire sounds"
      ],
      "has_desc": 674,
-     "estimatedMinutesWatched": 63,
-     "averageViewDuration": 478,
-     "averageViewPercentage": 13.3,
+     "estimatedMinutesWatched": 64,
+     "averageViewDuration": 384,
+     "averageViewPercentage": 10.68,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 9
+     "a_views": 11
     },
     {
      "id": "3SjkMxSo1RQ",
@@ -6342,64 +6920,6 @@
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 2
-    },
-    {
-     "id": "VXsvJHI2r2U",
-     "title": "1 Hour of Crackling Fire Sounds – Country House Fireplace",
-     "published": "2026-10-21T18:00:00Z",
-     "seconds": 3601,
-     "privacy": "public",
-     "views": 1,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "ambience",
-      "ambient fire sounds",
-      "country house fireplace",
-      "cozy",
-      "crackling fire",
-      "crackling fireplace",
-      "crackling fireplace ambience",
-      "crackling log fire for sleep",
-      "fire sounds",
-      "fire sounds for studying"
-     ],
-     "has_desc": 676,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 0,
-     "averageViewPercentage": 0,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 1
-    },
-    {
-     "id": "2RPltgcZrNc",
-     "title": "Country House Fireplace – 2 Hours of Crackling Fireplace",
-     "published": "2026-10-20T18:00:36Z",
-     "seconds": 7201,
-     "privacy": "public",
-     "views": 4,
-     "likes": 1,
-     "comments": 0,
-     "tags": [
-      "ambience",
-      "country house fireplace",
-      "country house fireplace 2 hours",
-      "cozy",
-      "cozy fireplace noise",
-      "crackling fire",
-      "crackling fireplace",
-      "crackling fireplace for studying",
-      "fire sounds",
-      "fire sounds for reading"
-     ],
-     "has_desc": 616,
-     "estimatedMinutesWatched": 1,
-     "averageViewDuration": 36,
-     "averageViewPercentage": 0.51,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 4
     }
    ],
    "errors": [
@@ -6413,13 +6933,13 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 132,
+     "views": 133,
      "estimatedMinutesWatched": 10
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 28,
-     "estimatedMinutesWatched": 314
+     "views": 70,
+     "estimatedMinutesWatched": 739
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -6428,22 +6948,22 @@
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 7,
+     "views": 10,
      "estimatedMinutesWatched": 0
+    },
+    {
+     "insightTrafficSourceType": "EXT_URL",
+     "views": 7,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 6,
+     "estimatedMinutesWatched": 128
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
      "views": 4,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 3,
-     "estimatedMinutesWatched": 1
-    },
-    {
-     "insightTrafficSourceType": "EXT_URL",
-     "views": 3,
      "estimatedMinutesWatched": 0
     },
     {
@@ -6503,46 +7023,16 @@
    "content_type": [
     {
      "creatorContentType": "shorts",
-     "views": 3222,
+     "views": 3219,
      "estimatedMinutesWatched": 398
     },
     {
      "creatorContentType": "videoOnDemand",
-     "views": 56,
-     "estimatedMinutesWatched": 317
+     "views": 109,
+     "estimatedMinutesWatched": 871
     }
    ],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 2,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 0,
@@ -6802,6 +7292,36 @@
      "day": "2026-12-12",
      "views": 121,
      "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-13",
+     "views": 2,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 3,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 1,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 6,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 9,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 34,
+     "subscribersGained": 0
     }
    ]
   },
@@ -6809,15 +7329,338 @@
    "key": "wasserfall",
    "name": "Calm Haven Waters",
    "subs": 6,
-   "views_total": 2587,
+   "views_total": 2744,
    "made_for_kids": null,
    "videos": [
     {
-     "id": "z2_vlYICyiQ",
-     "title": "Dawn mist over the falls – drift to sleep 🌫️ #shorts",
-     "published": "2026-12-15T01:29:05Z",
+     "id": "rryoP5MCoi0",
+     "title": "Mountain waterfall – close your eyes and breathe 🌿 #shorts",
+     "published": "2026-12-21T03:19:47Z",
      "seconds": 41,
      "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "birdsong",
+      "calm",
+      "focusmusic",
+      "meditation",
+      "naturesounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "waterfall",
+      "waterfallsounds"
+     ],
+     "has_desc": 200
+    },
+    {
+     "id": "mcKON0LcLKw",
+     "title": "1 Hour of Mountain Waterfall – Nature Sounds with Birdsong",
+     "published": "2026-12-21T03:16:35Z",
+     "seconds": 3601,
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "1 hour nature sounds",
+      "1 hour waterfall sounds",
+      "birdsong",
+      "meditation",
+      "mountain stream sounds",
+      "mountain waterfall",
+      "mountain waterfall sounds",
+      "nature sounds",
+      "nature sounds for sleep",
+      "nature sounds with birds"
+     ],
+     "has_desc": 624
+    },
+    {
+     "id": "LMmjCiuIn7A",
+     "title": "3 Hours of Rainforest Waterfall – Nature Sounds",
+     "published": "2026-12-21T00:30:20Z",
+     "seconds": 10801,
+     "privacy": "public",
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "3 hours waterfall sounds",
+      "calming waterfall sounds",
+      "forest stream sounds",
+      "jungle waterfall sounds",
+      "meditation",
+      "nature sounds",
+      "nature sounds for deep sleep",
+      "rainforest sounds for sleeping",
+      "rainforest waterfall",
+      "rainforest waterfall sounds"
+     ],
+     "has_desc": 711
+    },
+    {
+     "id": "OfsgxMpZaSc",
+     "title": "Rainforest waterfall – take a deep breath 🌿 #shorts",
+     "published": "2026-12-21T00:30:17Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "calm",
+      "focusmusic",
+      "forestsounds",
+      "meditation",
+      "naturesounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "waterfall",
+      "waterfallsounds"
+     ],
+     "has_desc": 195
+    },
+    {
+     "id": "L2jcFNWjAlU",
+     "title": "Jungle waterfall mist – close your eyes and drift 🌿 #shorts",
+     "published": "2026-12-20T00:30:21Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "birdsong",
+      "calm",
+      "focusmusic",
+      "meditation",
+      "naturesounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "waterfall",
+      "waterfallsounds"
+     ],
+     "has_desc": 205
+    },
+    {
+     "id": "Zu1N7Tv9G-M",
+     "title": "3 Hours of Rainforest Waterfall – Nature Sounds with Birdsong",
+     "published": "2026-12-20T00:30:18Z",
+     "seconds": 10801,
+     "privacy": "public",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "3 hours waterfall sounds",
+      "babbling stream",
+      "birdsong",
+      "forest stream nature sounds",
+      "meditation",
+      "nature sounds",
+      "nature sounds for deep sleep",
+      "nature sounds with birdsong",
+      "rainforest sounds",
+      "rainforest sounds for sleeping"
+     ],
+     "has_desc": 720
+    },
+    {
+     "id": "ab3tQ86nxlQ",
+     "title": "Rainforest cascade mist – close your eyes and rest 🌿 #shorts",
+     "published": "2026-12-19T00:30:13Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "calm",
+      "focusmusic",
+      "forestsounds",
+      "meditation",
+      "naturesounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "waterfall",
+      "waterfallsounds"
+     ],
+     "has_desc": 212
+    },
+    {
+     "id": "VYvkx2d8Gsw",
+     "title": "Relaxing Waterfall: Rainforest Waterfall (1 Hour of White Noise)",
+     "published": "2026-12-19T00:30:02Z",
+     "seconds": 3601,
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "1 hour waterfall sound",
+      "heavy waterfall sounds",
+      "jungle waterfall sound",
+      "meditation",
+      "nature sounds",
+      "nature sounds for sleeping 1 hour",
+      "rainforest waterfall",
+      "rainforest waterfall sounds",
+      "relaxing",
+      "relaxing waterfall noise"
+     ],
+     "has_desc": 686
+    },
+    {
+     "id": "LVRjmJnh2UI",
+     "title": "Soft woodland stream – rest your eyes and breathe 🍃 #shorts",
+     "published": "2026-12-18T00:30:38Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 5,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "calm",
+      "focusmusic",
+      "meditation",
+      "naturesounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "streamsounds",
+      "waterfall",
+      "waterfallsounds"
+     ],
+     "has_desc": 221,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 22,
+     "averageViewPercentage": 53.73,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 5
+    },
+    {
+     "id": "AlIyq3Hrqk8",
+     "title": "Waterfall Sounds for Sleep | Gentle Forest Stream | 2 Hours with Birdsong",
+     "published": "2026-12-18T00:30:19Z",
+     "seconds": 7201,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "2 hours waterfall sounds",
+      "babbling stream",
+      "babbling stream sounds for focus",
+      "birdsong",
+      "forest sounds for studying",
+      "forest stream nature sounds",
+      "gentle forest stream",
+      "gentle waterfall for sleeping",
+      "meditation",
+      "nature sounds"
+     ],
+     "has_desc": 676
+    },
+    {
+     "id": "M0Er1tjm2G4",
+     "title": "Whispering forest stream – close your eyes and rest 🌲 #shorts",
+     "published": "2026-12-17T00:30:25Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "calm",
+      "focusmusic",
+      "meditation",
+      "naturesounds",
+      "relaxingsounds",
+      "shorts",
+      "sleepsounds",
+      "streamsounds",
+      "waterfall",
+      "waterfallsounds"
+     ],
+     "has_desc": 197,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
+    },
+    {
+     "id": "pv4Je3FxkME",
+     "title": "Gentle Forest Stream – 1 Hour of Waterfall Sounds",
+     "published": "2026-12-17T00:30:07Z",
+     "seconds": 3601,
+     "privacy": "public",
+     "views": 18,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "1 hour nature sounds",
+      "1 hour waterfall sounds",
+      "calming water sounds",
+      "forest stream for sleep",
+      "forest stream sounds",
+      "gentle forest stream",
+      "meditation",
+      "nature sounds",
+      "nature sounds for focus",
+      "peaceful stream sounds"
+     ],
+     "has_desc": 610,
+     "estimatedMinutesWatched": 248,
+     "averageViewDuration": 1412,
+     "averageViewPercentage": 39.23,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 12
+    },
+    {
+     "id": "Y0yf0ZHsdhE",
+     "title": "Misty Morning Waterfall – 2 Hours of Waterfall Sounds",
+     "published": "2026-12-16T00:30:25Z",
+     "seconds": 7201,
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "2 hours waterfall sounds",
+      "birdsong",
+      "forest waterfall sounds",
+      "gentle waterfall sounds",
+      "meditation",
+      "misty morning waterfall",
+      "nature sounds",
+      "nature sounds for sleep",
+      "relaxing",
+      "relaxing waterfall sounds"
+     ],
+     "has_desc": 670,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
+    },
+    {
+     "id": "z2_vlYICyiQ",
+     "title": "Dawn mist over the falls – drift to sleep 🌫️ #shorts",
+     "published": "2026-12-16T00:30:04Z",
+     "seconds": 41,
+     "privacy": "public",
      "views": 0,
      "likes": 0,
      "comments": 0,
@@ -6836,36 +7679,13 @@
      "has_desc": 203
     },
     {
-     "id": "Y0yf0ZHsdhE",
-     "title": "Misty Morning Waterfall – 2 Hours of Waterfall Sounds",
-     "published": "2026-12-15T01:27:57Z",
-     "seconds": 7201,
-     "privacy": "private",
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "2 hours waterfall sounds",
-      "birdsong",
-      "forest waterfall sounds",
-      "gentle waterfall sounds",
-      "meditation",
-      "misty morning waterfall",
-      "nature sounds",
-      "nature sounds for sleep",
-      "relaxing",
-      "relaxing waterfall sounds"
-     ],
-     "has_desc": 670
-    },
-    {
      "id": "kgud5T4bbF4",
      "title": "Mountain Waterfall – 2 Hours of Waterfall Sounds",
      "published": "2026-12-15T00:30:38Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 1,
-     "likes": 1,
+     "views": 39,
+     "likes": 2,
      "comments": 0,
      "tags": [
       "2 hours waterfall sounds",
@@ -6879,7 +7699,13 @@
       "relaxing",
       "relaxing waterfall sounds"
      ],
-     "has_desc": 654
+     "has_desc": 654,
+     "estimatedMinutesWatched": 344,
+     "averageViewDuration": 933,
+     "averageViewPercentage": 12.960000000000003,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 36
     },
     {
      "id": "hGwDRJSN_hw",
@@ -6887,7 +7713,7 @@
      "published": "2026-12-15T00:30:11Z",
      "seconds": 41,
      "privacy": "public",
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -6902,7 +7728,13 @@
       "waterfall",
       "waterfallsounds"
      ],
-     "has_desc": 199
+     "has_desc": 199,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
     },
     {
      "id": "Gxc3Ry3R4us",
@@ -6910,7 +7742,7 @@
      "published": "2026-12-14T00:30:14Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -6925,7 +7757,13 @@
       "relaxing",
       "relaxing waterfall sounds"
      ],
-     "has_desc": 716
+     "has_desc": 716,
+     "estimatedMinutesWatched": 112,
+     "averageViewDuration": 6771,
+     "averageViewPercentage": 62.7,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
     },
     {
      "id": "7ZJoSfGXpIk",
@@ -6948,7 +7786,13 @@
       "waterfall",
       "waterfallsounds"
      ],
-     "has_desc": 213
+     "has_desc": 213,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
     },
     {
      "id": "9A2Fvv-Vj5c",
@@ -6979,7 +7823,7 @@
      "published": "2026-12-13T00:30:12Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 5,
+     "views": 11,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -6995,12 +7839,12 @@
       "meditation"
      ],
      "has_desc": 682,
-     "estimatedMinutesWatched": 120,
-     "averageViewDuration": 3601,
-     "averageViewPercentage": 50.019999999999996,
+     "estimatedMinutesWatched": 611,
+     "averageViewDuration": 4585,
+     "averageViewPercentage": 63.68000000000001,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 2
+     "a_views": 9
     },
     {
      "id": "xMOWJM7yT88",
@@ -7031,7 +7875,7 @@
      "published": "2026-12-12T00:30:12Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7048,11 +7892,11 @@
      ],
      "has_desc": 704,
      "estimatedMinutesWatched": 64,
-     "averageViewDuration": 1298,
-     "averageViewPercentage": 18.04,
+     "averageViewDuration": 1919,
+     "averageViewPercentage": 26.649999999999995,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 4
+     "a_views": 3
     },
     {
      "id": "bVz3wEkDCIs",
@@ -7118,7 +7962,7 @@
      "published": "2026-12-10T00:30:29Z",
      "seconds": 41,
      "privacy": "public",
-     "views": 16,
+     "views": 17,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7139,7 +7983,7 @@
      "averageViewPercentage": 18.66,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 16
+     "a_views": 17
     },
     {
      "id": "V-Q9ilmkGD8",
@@ -7147,7 +7991,7 @@
      "published": "2026-12-10T00:30:23Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7164,11 +8008,11 @@
      ],
      "has_desc": 666,
      "estimatedMinutesWatched": 180,
-     "averageViewDuration": 10800,
-     "averageViewPercentage": 99.99,
+     "averageViewDuration": 5409,
+     "averageViewPercentage": 50.080000000000005,
      "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 1
+     "shares": 1,
+     "a_views": 2
     },
     {
      "id": "kCjU5wLzELo",
@@ -7176,7 +8020,7 @@
      "published": "2026-12-09T00:30:31Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 2,
+     "views": 11,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7192,12 +8036,12 @@
       "gentle waterfall sounds"
      ],
      "has_desc": 649,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 11,
-     "averageViewPercentage": 0.15,
+     "estimatedMinutesWatched": 252,
+     "averageViewDuration": 2161,
+     "averageViewPercentage": 30.020000000000003,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 1
+     "a_views": 7
     },
     {
      "id": "wvaTLUt2pQ0",
@@ -7245,11 +8089,11 @@
      ],
      "has_desc": 743,
      "estimatedMinutesWatched": 3,
-     "averageViewDuration": 47,
-     "averageViewPercentage": 0.66,
+     "averageViewDuration": 41,
+     "averageViewPercentage": 0.57,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 4
+     "a_views": 5
     },
     {
      "id": "1zj8CTvckmo",
@@ -7280,7 +8124,7 @@
      "published": "2026-12-07T00:30:31Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7297,11 +8141,11 @@
      ],
      "has_desc": 709,
      "estimatedMinutesWatched": 180,
-     "averageViewDuration": 10800,
-     "averageViewPercentage": 99.99,
+     "averageViewDuration": 5402,
+     "averageViewPercentage": 50.019999999999996,
      "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 1
+     "shares": 1,
+     "a_views": 2
     },
     {
      "id": "oPwPpJ9kmRY",
@@ -7361,7 +8205,7 @@
      "published": "2026-12-06T00:30:06Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 3,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7406,12 +8250,12 @@
       "nature sounds for sleep"
      ],
      "has_desc": 721,
-     "estimatedMinutesWatched": 135,
-     "averageViewDuration": 2937,
-     "averageViewPercentage": 81.56,
+     "estimatedMinutesWatched": 136,
+     "averageViewDuration": 1967,
+     "averageViewPercentage": 54.63,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 4
+     "a_views": 5
     },
     {
      "id": "NPsTp8Sub48",
@@ -7442,7 +8286,7 @@
      "published": "2026-12-04T00:30:35Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 7,
+     "views": 6,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7598,11 +8442,11 @@
      ],
      "has_desc": 719,
      "estimatedMinutesWatched": 100,
-     "averageViewDuration": 1511,
-     "averageViewPercentage": 21,
+     "averageViewDuration": 1209,
+     "averageViewPercentage": 16.8,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 4
+     "a_views": 5
     },
     {
      "id": "LjCgkrNOBhY",
@@ -7610,7 +8454,7 @@
      "published": "2026-12-01T00:30:27Z",
      "seconds": 3601,
      "privacy": "public",
-     "views": 9,
+     "views": 10,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7627,11 +8471,11 @@
      ],
      "has_desc": 720,
      "estimatedMinutesWatched": 152,
-     "averageViewDuration": 1304,
-     "averageViewPercentage": 36.21,
+     "averageViewDuration": 1141,
+     "averageViewPercentage": 31.7,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 9
+     "a_views": 10
     },
     {
      "id": "mPNA0_ir86s",
@@ -7742,12 +8586,12 @@
       "relaxing"
      ],
      "has_desc": 727,
-     "estimatedMinutesWatched": 20,
-     "averageViewDuration": 417,
-     "averageViewPercentage": 5.8,
+     "estimatedMinutesWatched": 140,
+     "averageViewDuration": 2113,
+     "averageViewPercentage": 29.350000000000005,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 3
+     "a_views": 4
     },
     {
      "id": "soEjGH7SMiE",
@@ -7784,7 +8628,7 @@
      "published": "2026-11-28T00:30:12Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 3,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7842,7 +8686,7 @@
      "published": "2026-11-27T00:30:37Z",
      "seconds": 7201,
      "privacy": "public",
-     "views": 29,
+     "views": 39,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -7858,12 +8702,12 @@
       "rainforest waterfall sounds"
      ],
      "has_desc": 766,
-     "estimatedMinutesWatched": 2201,
-     "averageViewDuration": 4889,
-     "averageViewPercentage": 67.9,
+     "estimatedMinutesWatched": 2691,
+     "averageViewDuration": 4745,
+     "averageViewPercentage": 65.9,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 29
+     "a_views": 38
     },
     {
      "id": "lix9PAZgo_M",
@@ -7929,7 +8773,7 @@
      "published": "2026-11-26T00:30:27Z",
      "seconds": 3601,
      "privacy": "public",
-     "views": 195,
+     "views": 256,
      "likes": 3,
      "comments": 2,
      "tags": [
@@ -7945,12 +8789,12 @@
       "relaxing"
      ],
      "has_desc": 747,
-     "estimatedMinutesWatched": 5321,
-     "averageViewDuration": 1724,
-     "averageViewPercentage": 47.89,
+     "estimatedMinutesWatched": 5416,
+     "averageViewDuration": 1698,
+     "averageViewPercentage": 47.18,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 197
+     "a_views": 201
     },
     {
      "id": "kllAUJNZef8",
@@ -8618,7 +9462,7 @@
      "published": "2026-11-13T00:30:32Z",
      "seconds": 10801,
      "privacy": "public",
-     "views": 2,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -8634,12 +9478,12 @@
       "relaxing"
      ],
      "has_desc": 638,
-     "estimatedMinutesWatched": 95,
-     "averageViewDuration": 5723,
-     "averageViewPercentage": 52.99,
+     "estimatedMinutesWatched": 172,
+     "averageViewDuration": 3452,
+     "averageViewPercentage": 31.97,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 2
+     "a_views": 4
     },
     {
      "id": "C4PfKyA7Wcw",
@@ -9846,64 +10690,6 @@
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 9
-    },
-    {
-     "id": "jqG7rUW3JUQ",
-     "title": "Gentle Forest Stream – 1 Hour of Waterfall Sounds",
-     "published": "2026-10-21T18:00:12Z",
-     "seconds": 3601,
-     "privacy": "public",
-     "views": 18,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "1 hour waterfall soundscape",
-      "ambient forest stream audio",
-      "birds and water relaxation sounds",
-      "birdsong",
-      "forest stream meditation sounds",
-      "gentle forest stream",
-      "gentle forest stream waterfall sounds",
-      "meditation",
-      "nature sounds",
-      "nature sounds for studying"
-     ],
-     "has_desc": 647,
-     "estimatedMinutesWatched": 88,
-     "averageViewDuration": 379,
-     "averageViewPercentage": 10.53,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 18
-    },
-    {
-     "id": "jIvW73xEKjU",
-     "title": "Mountain Waterfall – 3 Hours of Waterfall Sounds",
-     "published": "2026-10-20T18:00:34Z",
-     "seconds": 10801,
-     "privacy": "public",
-     "views": 36,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "3 hours waterfall sounds",
-      "ambient water sounds for work",
-      "babbling brook for studying",
-      "babbling stream",
-      "birds and water soundscape",
-      "birdsong",
-      "forest stream sounds for focus",
-      "meditation",
-      "mountain waterfall",
-      "mountain waterfall sounds"
-     ],
-     "has_desc": 686,
-     "estimatedMinutesWatched": 961,
-     "averageViewDuration": 2058,
-     "averageViewPercentage": 19.06,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 36
     }
    ],
    "errors": [
@@ -9912,38 +10698,38 @@
    "traffic": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1762,
-     "estimatedMinutesWatched": 297
+     "views": 1767,
+     "estimatedMinutesWatched": 299
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 464,
-     "estimatedMinutesWatched": 15977
+     "views": 498,
+     "estimatedMinutesWatched": 17787
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 131,
-     "estimatedMinutesWatched": 46
+     "views": 159,
+     "estimatedMinutesWatched": 320
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 114,
+     "views": 118,
      "estimatedMinutesWatched": 9
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
      "views": 69,
-     "estimatedMinutesWatched": 2720
+     "estimatedMinutesWatched": 2775
     },
     {
      "insightTrafficSourceType": "PLAYLIST",
-     "views": 18,
+     "views": 20,
      "estimatedMinutesWatched": 650
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 16,
-     "estimatedMinutesWatched": 81
+     "views": 19,
+     "estimatedMinutesWatched": 92
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
@@ -9959,8 +10745,8 @@
    "countries": [
     {
      "country": "US",
-     "views": 271,
-     "estimatedMinutesWatched": 5830
+     "views": 285,
+     "estimatedMinutesWatched": 6063
     },
     {
      "country": "ID",
@@ -10015,46 +10801,16 @@
    "content_type": [
     {
      "creatorContentType": "shorts",
-     "views": 1885,
-     "estimatedMinutesWatched": 307
+     "views": 1894,
+     "estimatedMinutesWatched": 309
     },
     {
      "creatorContentType": "videoOnDemand",
-     "views": 704,
-     "estimatedMinutesWatched": 19978
+     "views": 763,
+     "estimatedMinutesWatched": 21634
     }
    ],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 19,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 7,
@@ -10307,12 +11063,42 @@
     },
     {
      "day": "2026-12-11",
-     "views": 16,
+     "views": 15,
      "subscribersGained": 0
     },
     {
      "day": "2026-12-12",
-     "views": 9,
+     "views": 6,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 6,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 18,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 17,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 12,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 29,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 17,
      "subscribersGained": 0
     }
    ]
@@ -10320,17 +11106,202 @@
   {
    "key": "schlaf",
    "name": "Mondmelodie",
-   "subs": 3,
-   "views_total": 2695,
+   "subs": 5,
+   "views_total": 3137,
    "made_for_kids": null,
    "videos": [
+    {
+     "id": "8pUfADMufuU",
+     "title": "15 Minuten Einschlafmusik im Mondschein – sanfte Spieluhr für Babys",
+     "published": "2026-12-21T04:25:52Z",
+     "seconds": 841,
+     "privacy": "public",
+     "views": 5,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "15 minuten einschlafmusik baby",
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "babymusik zum einschlafen",
+      "babyschlaf musik"
+     ],
+     "has_desc": 723
+    },
+    {
+     "id": "_Q6voWbR8Ac",
+     "title": "Babys Einschlafmusik im Mondschein | 15 Min. Spieluhr | für süße Träume",
+     "published": "2026-12-20T04:25:18Z",
+     "seconds": 841,
+     "privacy": "public",
+     "views": 17,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "baby einschlafmusik 15 minuten",
+      "babymusik zum einschlafen",
+      "babys einschlafmusik"
+     ],
+     "has_desc": 702
+    },
+    {
+     "id": "1sC8NukT8xc",
+     "title": "Babys Einschlafmusik für süße Träume | 15 Min. Spieluhr + sanftes Rauschen | zum Durchschlafen",
+     "published": "2026-12-19T04:23:58Z",
+     "seconds": 841,
+     "privacy": "public",
+     "views": 10,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "baby einschlafen musik sanft",
+      "baby einschlafmusik 15 minuten",
+      "baby musik schlafen"
+     ],
+     "has_desc": 711
+    },
+    {
+     "id": "W_w_YO65690",
+     "title": "Babys Einschlafmusik für ruhige Nächte | 15 Min. Spieluhr",
+     "published": "2026-12-18T04:28:25Z",
+     "seconds": 841,
+     "privacy": "public",
+     "views": 6,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "15 minuten einschlafmusik baby",
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "baby einschlafen spieluhr",
+      "baby entspannungsmusik"
+     ],
+     "has_desc": 686,
+     "estimatedMinutesWatched": 14,
+     "averageViewDuration": 284,
+     "averageViewPercentage": 33.88,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 3
+    },
+    {
+     "id": "vCjTOJcclG4",
+     "title": "Spieluhr zum Einschlafen – für süße Träume (15 Minuten) | zum Durchschlafen",
+     "published": "2026-12-17T04:27:14Z",
+     "seconds": 841,
+     "privacy": "public",
+     "views": 13,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "baby einschlafmusik spieluhr",
+      "baby musik zum einschlafen",
+      "baby schlafmusik 15 min"
+     ],
+     "has_desc": 713,
+     "estimatedMinutesWatched": 45,
+     "averageViewDuration": 157,
+     "averageViewPercentage": 18.68,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 13
+    },
+    {
+     "id": "CG69afPnzlw",
+     "title": "Spieluhr zum Einschlafen – mit Wolken & Sternen (15 Minuten)",
+     "published": "2026-12-16T00:24:12Z",
+     "seconds": 841,
+     "privacy": "public",
+     "views": 25,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "baby einschlafmusik",
+      "baby einschlafmusik 15 minuten",
+      "babymusik zum einschlafen"
+     ],
+     "has_desc": 703,
+     "estimatedMinutesWatched": 72,
+     "averageViewDuration": 241,
+     "averageViewPercentage": 28.660000000000004,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 18
+    },
+    {
+     "id": "VGCAnNAIERs",
+     "title": "Spieluhr zum Einschlafen – mit Wolken & Sternen (15 Minuten) + sanftes Rauschen | Baby schläft schne",
+     "published": "2026-12-15T04:24:43Z",
+     "seconds": 841,
+     "privacy": "public",
+     "views": 24,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "baby einschlafhilfe musik",
+      "baby schlaflied spieluhr",
+      "baby schlafmusik 15 minuten"
+     ],
+     "has_desc": 749,
+     "estimatedMinutesWatched": 60,
+     "averageViewDuration": 154,
+     "averageViewPercentage": 18.42,
+     "subscribersGained": 1,
+     "shares": 0,
+     "a_views": 24
+    },
     {
      "id": "GdveRZd7FD8",
      "title": "Babys Einschlafmusik mit Wolken & Sternen | 15 Min. Spieluhr + sanftes Rauschen | zum Durchschlafen",
      "published": "2026-12-14T04:24:24Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 31,
+     "views": 36,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10345,7 +11316,13 @@
       "baby schlafmusik spieluhr",
       "babymusik zum einschlafen"
      ],
-     "has_desc": 736
+     "has_desc": 736,
+     "estimatedMinutesWatched": 31,
+     "averageViewDuration": 56,
+     "averageViewPercentage": 6.709999999999999,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 34
     },
     {
      "id": "4JNmD6RnnYE",
@@ -10353,7 +11330,7 @@
      "published": "2026-12-13T04:25:10Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 11,
+     "views": 22,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10369,12 +11346,12 @@
       "einschlafhilfe baby"
      ],
      "has_desc": 733,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 26,
-     "averageViewPercentage": 3.17,
+     "estimatedMinutesWatched": 33,
+     "averageViewDuration": 110,
+     "averageViewPercentage": 13.140000000000002,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 6
+     "a_views": 18
     },
     {
      "id": "rZ3xUFzfwVI",
@@ -10382,7 +11359,7 @@
      "published": "2026-12-12T04:23:56Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 6,
+     "views": 18,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10398,12 +11375,12 @@
       "babys einschlafen spieluhr"
      ],
      "has_desc": 700,
-     "estimatedMinutesWatched": 14,
-     "averageViewDuration": 284,
-     "averageViewPercentage": 33.84,
+     "estimatedMinutesWatched": 39,
+     "averageViewDuration": 176,
+     "averageViewPercentage": 20.99,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 4
+     "a_views": 16
     },
     {
      "id": "eN9OIJam4Zw",
@@ -10411,7 +11388,7 @@
      "published": "2026-12-11T04:25:25Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 5,
+     "views": 59,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10427,12 +11404,12 @@
       "beruhigende musik für babys"
      ],
      "has_desc": 703,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 12,
-     "averageViewPercentage": 1.53,
+     "estimatedMinutesWatched": 170,
+     "averageViewDuration": 291,
+     "averageViewPercentage": 34.7,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 3
+     "a_views": 35
     },
     {
      "id": "R0OGKScSuK8",
@@ -10440,7 +11417,7 @@
      "published": "2026-12-10T04:25:10Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 20,
+     "views": 55,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10456,12 +11433,12 @@
       "beruhigende musik für babys"
      ],
      "has_desc": 700,
-     "estimatedMinutesWatched": 17,
-     "averageViewDuration": 205,
-     "averageViewPercentage": 24.4,
-     "subscribersGained": 0,
+     "estimatedMinutesWatched": 185,
+     "averageViewDuration": 262,
+     "averageViewPercentage": 31.19,
+     "subscribersGained": 1,
      "shares": 0,
-     "a_views": 5
+     "a_views": 43
     },
     {
      "id": "tdD8Kz3EhNg",
@@ -10469,7 +11446,7 @@
      "published": "2026-12-09T04:26:43Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 11,
+     "views": 23,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10485,12 +11462,12 @@
       "baby schlaflieder spieluhr"
      ],
      "has_desc": 704,
-     "estimatedMinutesWatched": 9,
-     "averageViewDuration": 135,
-     "averageViewPercentage": 16.14,
+     "estimatedMinutesWatched": 84,
+     "averageViewDuration": 279,
+     "averageViewPercentage": 33.28,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 4
+     "a_views": 20
     },
     {
      "id": "epOMFNAx37c",
@@ -10498,7 +11475,7 @@
      "published": "2026-12-08T04:24:05Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 13,
+     "views": 27,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10514,12 +11491,12 @@
       "baby musik zum einschlafen"
      ],
      "has_desc": 728,
-     "estimatedMinutesWatched": 1,
-     "averageViewDuration": 8,
-     "averageViewPercentage": 0.9899999999999999,
+     "estimatedMinutesWatched": 51,
+     "averageViewDuration": 124,
+     "averageViewPercentage": 14.800000000000002,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 13
+     "a_views": 22
     },
     {
      "id": "1Hzlz0WjGPo",
@@ -10527,7 +11504,7 @@
      "published": "2026-12-07T04:29:03Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 21,
+     "views": 26,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10543,12 +11520,12 @@
       "baby schlaflieder"
      ],
      "has_desc": 702,
-     "estimatedMinutesWatched": 12,
-     "averageViewDuration": 46,
-     "averageViewPercentage": 5.51,
+     "estimatedMinutesWatched": 42,
+     "averageViewDuration": 106,
+     "averageViewPercentage": 12.65,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 16
+     "a_views": 24
     },
     {
      "id": "tpR3AGn_g7k",
@@ -10556,7 +11533,7 @@
      "published": "2026-12-06T04:25:04Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 31,
+     "views": 47,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10572,12 +11549,12 @@
       "babyschlaf musik spieluhr"
      ],
      "has_desc": 729,
-     "estimatedMinutesWatched": 16,
-     "averageViewDuration": 37,
-     "averageViewPercentage": 4.45,
+     "estimatedMinutesWatched": 110,
+     "averageViewDuration": 162,
+     "averageViewPercentage": 19.3,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 28
+     "a_views": 43
     },
     {
      "id": "d8DfJq8D-98",
@@ -10585,7 +11562,7 @@
      "published": "2026-12-05T04:24:30Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 28,
+     "views": 43,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10601,12 +11578,12 @@
       "beruhigende babymusik"
      ],
      "has_desc": 695,
-     "estimatedMinutesWatched": 23,
-     "averageViewDuration": 60,
-     "averageViewPercentage": 7.15,
+     "estimatedMinutesWatched": 59,
+     "averageViewDuration": 93,
+     "averageViewPercentage": 11.18,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 25
+     "a_views": 41
     },
     {
      "id": "Hr-SVYMiGgk",
@@ -10614,7 +11591,7 @@
      "published": "2026-12-04T04:23:45Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 27,
+     "views": 39,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10630,12 +11607,12 @@
       "baby einschlafmusik"
      ],
      "has_desc": 651,
-     "estimatedMinutesWatched": 28,
-     "averageViewDuration": 76,
-     "averageViewPercentage": 9.16,
+     "estimatedMinutesWatched": 86,
+     "averageViewDuration": 152,
+     "averageViewPercentage": 18.12,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 22
+     "a_views": 35
     },
     {
      "id": "yn6WPB3pVyA",
@@ -10643,7 +11620,7 @@
      "published": "2026-12-03T03:51:08Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 19,
+     "views": 32,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10659,12 +11636,12 @@
       "baby einschlafmusik 15 minuten"
      ],
      "has_desc": 676,
-     "estimatedMinutesWatched": 88,
-     "averageViewDuration": 380,
-     "averageViewPercentage": 45.29,
+     "estimatedMinutesWatched": 117,
+     "averageViewDuration": 251,
+     "averageViewPercentage": 29.94,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 14
+     "a_views": 28
     },
     {
      "id": "JqD_VheAJLk",
@@ -10672,7 +11649,7 @@
      "published": "2026-12-02T04:24:57Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 29,
+     "views": 38,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10688,12 +11665,12 @@
       "beruhigende musik für babys"
      ],
      "has_desc": 689,
-     "estimatedMinutesWatched": 33,
-     "averageViewDuration": 71,
-     "averageViewPercentage": 8.54,
+     "estimatedMinutesWatched": 61,
+     "averageViewDuration": 112,
+     "averageViewPercentage": 13.33,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 28
+     "a_views": 33
     },
     {
      "id": "1b91h98U3oo",
@@ -10701,7 +11678,7 @@
      "published": "2026-12-01T04:31:55Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 13,
+     "views": 41,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10717,12 +11694,12 @@
       "baby schlafen musik spieluhr"
      ],
      "has_desc": 749,
-     "estimatedMinutesWatched": 30,
-     "averageViewDuration": 151,
-     "averageViewPercentage": 18.06,
+     "estimatedMinutesWatched": 110,
+     "averageViewDuration": 236,
+     "averageViewPercentage": 28.1,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 12
+     "a_views": 29
     },
     {
      "id": "QXm0iRjYJkE",
@@ -10730,7 +11707,7 @@
      "published": "2026-11-30T04:23:34Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 15,
+     "views": 20,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10746,12 +11723,12 @@
       "baby schlafmusik 15 min"
      ],
      "has_desc": 735,
-     "estimatedMinutesWatched": 69,
-     "averageViewDuration": 345,
-     "averageViewPercentage": 41.08,
+     "estimatedMinutesWatched": 103,
+     "averageViewDuration": 327,
+     "averageViewPercentage": 39,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 12
+     "a_views": 19
     },
     {
      "id": "gIl4CYt1-hc",
@@ -10759,7 +11736,7 @@
      "published": "2026-11-29T04:31:58Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 23,
+     "views": 26,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10775,12 +11752,12 @@
       "babyschlaflieder"
      ],
      "has_desc": 724,
-     "estimatedMinutesWatched": 64,
-     "averageViewDuration": 173,
-     "averageViewPercentage": 20.59,
+     "estimatedMinutesWatched": 79,
+     "averageViewDuration": 189,
+     "averageViewPercentage": 22.5,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 23
+     "a_views": 26
     },
     {
      "id": "pPiVgf7d8jw",
@@ -10788,7 +11765,7 @@
      "published": "2026-11-28T04:25:13Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 17,
+     "views": 23,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10804,12 +11781,12 @@
       "baby spieluhr musik"
      ],
      "has_desc": 721,
-     "estimatedMinutesWatched": 28,
-     "averageViewDuration": 105,
-     "averageViewPercentage": 12.55,
+     "estimatedMinutesWatched": 70,
+     "averageViewDuration": 161,
+     "averageViewPercentage": 19.2,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 16
+     "a_views": 23
     },
     {
      "id": "M-3y1ye8-i0",
@@ -10817,7 +11794,7 @@
      "published": "2026-11-27T04:23:51Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 21,
+     "views": 32,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10834,11 +11811,11 @@
      ],
      "has_desc": 680,
      "estimatedMinutesWatched": 56,
-     "averageViewDuration": 162,
-     "averageViewPercentage": 19.35,
+     "averageViewDuration": 128,
+     "averageViewPercentage": 15.24,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 19
+     "a_views": 24
     },
     {
      "id": "0oQGFogGgZ8",
@@ -10875,7 +11852,7 @@
      "published": "2026-11-25T04:24:01Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 17,
+     "views": 20,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -10904,7 +11881,7 @@
      "published": "2026-11-24T04:23:43Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 42,
+     "views": 45,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -10920,12 +11897,12 @@
       "babymusik zum einschlafen"
      ],
      "has_desc": 705,
-     "estimatedMinutesWatched": 162,
-     "averageViewDuration": 267,
-     "averageViewPercentage": 31.85,
+     "estimatedMinutesWatched": 183,
+     "averageViewDuration": 280,
+     "averageViewPercentage": 33.41,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 39
+     "a_views": 42
     },
     {
      "id": "vOZGNDrhR9Y",
@@ -10979,11 +11956,11 @@
      ],
      "has_desc": 706,
      "estimatedMinutesWatched": 213,
-     "averageViewDuration": 160,
-     "averageViewPercentage": 19.09,
+     "averageViewDuration": 156,
+     "averageViewPercentage": 18.59,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 78
+     "a_views": 82
     },
     {
      "id": "LHCVVa6HMOI",
@@ -11037,11 +12014,11 @@
      ],
      "has_desc": 723,
      "estimatedMinutesWatched": 80,
-     "averageViewDuration": 95,
-     "averageViewPercentage": 11.3,
+     "averageViewDuration": 92,
+     "averageViewPercentage": 11.05,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 45
+     "a_views": 46
     },
     {
      "id": "C_1o-CbkX7k",
@@ -11066,11 +12043,11 @@
      ],
      "has_desc": 646,
      "estimatedMinutesWatched": 138,
-     "averageViewDuration": 225,
-     "averageViewPercentage": 26.810000000000002,
+     "averageViewDuration": 217,
+     "averageViewPercentage": 25.840000000000003,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 32
+     "a_views": 33
     },
     {
      "id": "ZqpQVxXq34c",
@@ -11095,11 +12072,11 @@
      ],
      "has_desc": 708,
      "estimatedMinutesWatched": 66,
-     "averageViewDuration": 72,
-     "averageViewPercentage": 8.66,
+     "averageViewDuration": 69,
+     "averageViewPercentage": 8.31,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 47
+     "a_views": 49
     },
     {
      "id": "WDU4xw9fgHg",
@@ -11211,11 +12188,11 @@
      ],
      "has_desc": 730,
      "estimatedMinutesWatched": 144,
-     "averageViewDuration": 160,
-     "averageViewPercentage": 19.13,
+     "averageViewDuration": 152,
+     "averageViewPercentage": 18.13,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 56
+     "a_views": 59
     },
     {
      "id": "nIl26L3ywQQ",
@@ -11223,7 +12200,7 @@
      "published": "2026-11-13T04:31:00Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 173,
+     "views": 175,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -11239,12 +12216,12 @@
       "baby schlafmusik spieluhr"
      ],
      "has_desc": 700,
-     "estimatedMinutesWatched": 327,
-     "averageViewDuration": 110,
-     "averageViewPercentage": 13.140000000000002,
+     "estimatedMinutesWatched": 342,
+     "averageViewDuration": 114,
+     "averageViewPercentage": 13.63,
      "subscribersGained": 0,
      "shares": 1,
-     "a_views": 173
+     "a_views": 175
     },
     {
      "id": "EbvgPFsczpQ",
@@ -11270,10 +12247,10 @@
      "has_desc": 670,
      "estimatedMinutesWatched": 149,
      "averageViewDuration": 76,
-     "averageViewPercentage": 9.12,
+     "averageViewPercentage": 9.05,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 117
+     "a_views": 118
     },
     {
      "id": "vyIWkFeai_o",
@@ -11310,7 +12287,7 @@
      "published": "2026-11-10T04:24:16Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 14,
+     "views": 15,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -11326,12 +12303,12 @@
       "baby schlafen musik"
      ],
      "has_desc": 722,
-     "estimatedMinutesWatched": 90,
-     "averageViewDuration": 416,
-     "averageViewPercentage": 49.52,
+     "estimatedMinutesWatched": 91,
+     "averageViewDuration": 365,
+     "averageViewPercentage": 43.43,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 13
+     "a_views": 15
     },
     {
      "id": "OaI13yuWa34",
@@ -11355,12 +12332,12 @@
       "baby zum einschlafen bringen musik"
      ],
      "has_desc": 737,
-     "estimatedMinutesWatched": 116,
-     "averageViewDuration": 142,
-     "averageViewPercentage": 16.98,
+     "estimatedMinutesWatched": 117,
+     "averageViewDuration": 135,
+     "averageViewPercentage": 16.09,
      "subscribersGained": 0,
      "shares": 1,
-     "a_views": 49
+     "a_views": 52
     },
     {
      "id": "cZcVYUTzXfM",
@@ -11368,7 +12345,7 @@
      "published": "2026-11-08T04:23:27Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 53,
+     "views": 55,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -11384,12 +12361,12 @@
       "baby schlafmusik rauschen"
      ],
      "has_desc": 730,
-     "estimatedMinutesWatched": 386,
-     "averageViewDuration": 442,
-     "averageViewPercentage": 52.59,
+     "estimatedMinutesWatched": 400,
+     "averageViewDuration": 436,
+     "averageViewPercentage": 51.88,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 53
+     "a_views": 55
     },
     {
      "id": "Wl8GhfOyDmo",
@@ -11426,7 +12403,7 @@
      "published": "2026-11-06T04:25:51Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 87,
+     "views": 88,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -11472,11 +12449,11 @@
      ],
      "has_desc": 698,
      "estimatedMinutesWatched": 238,
-     "averageViewDuration": 176,
-     "averageViewPercentage": 21.02,
+     "averageViewDuration": 174,
+     "averageViewPercentage": 20.78,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 81
+     "a_views": 82
     },
     {
      "id": "zu3YL-Q-A3M",
@@ -11501,11 +12478,11 @@
      ],
      "has_desc": 667,
      "estimatedMinutesWatched": 106,
-     "averageViewDuration": 62,
-     "averageViewPercentage": 7.380000000000001,
+     "averageViewDuration": 61,
+     "averageViewPercentage": 7.32,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 104
+     "a_views": 105
     },
     {
      "id": "bqrlrYgP11I",
@@ -11513,7 +12490,7 @@
      "published": "2026-11-03T04:25:14Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 109,
+     "views": 110,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -11529,12 +12506,12 @@
       "baby spieluhr musik"
      ],
      "has_desc": 749,
-     "estimatedMinutesWatched": 104,
-     "averageViewDuration": 57,
-     "averageViewPercentage": 6.83,
+     "estimatedMinutesWatched": 106,
+     "averageViewDuration": 58,
+     "averageViewPercentage": 6.909999999999999,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 109
+     "a_views": 110
     },
     {
      "id": "JLnz4ZfMz3o",
@@ -11646,11 +12623,11 @@
      ],
      "has_desc": 673,
      "estimatedMinutesWatched": 120,
-     "averageViewDuration": 76,
-     "averageViewPercentage": 9.06,
+     "averageViewDuration": 75,
+     "averageViewPercentage": 8.97,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 95
+     "a_views": 96
     },
     {
      "id": "p2jkZu5n6lc",
@@ -11769,6 +12746,35 @@
      "a_views": 31
     },
     {
+     "id": "gGLxMlORqS4",
+     "title": "Psst … 🌙 Einschlafmusik für Babys #shorts",
+     "published": "2026-10-28T04:25:04Z",
+     "seconds": 46,
+     "privacy": "public",
+     "views": 5,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Baby Schlafmusik",
+      "Baby schlafen",
+      "Babymusik",
+      "Einschlafmusik",
+      "Lullaby",
+      "Schlaflied",
+      "Spieluhr",
+      "abendmusik für kinder",
+      "baby beruhigungsmusik",
+      "baby einschläfern musik"
+     ],
+     "has_desc": 272,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 7,
+     "averageViewPercentage": 16.42,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 5
+    },
+    {
      "id": "C-C3EFoQ-w0",
      "title": "Spieluhr zum Einschlafen – im Mondschein (15 Minuten) + sanftes Rauschen",
      "published": "2026-10-27T04:39:54Z",
@@ -11826,7 +12832,7 @@
      "published": "2026-10-26T04:24:50Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 119,
+     "views": 121,
      "likes": 2,
      "comments": 0,
      "tags": [
@@ -11842,12 +12848,12 @@
       "baby musik zum einschlafen"
      ],
      "has_desc": 648,
-     "estimatedMinutesWatched": 319,
-     "averageViewDuration": 168,
-     "averageViewPercentage": 20.01,
+     "estimatedMinutesWatched": 335,
+     "averageViewDuration": 170,
+     "averageViewPercentage": 20.29,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 117
+     "a_views": 121
     },
     {
      "id": "-VkWuFs-w8M",
@@ -11942,7 +12948,7 @@
      "published": "2026-10-24T05:42:39Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 201,
+     "views": 207,
      "likes": 3,
      "comments": 0,
      "tags": [
@@ -11958,12 +12964,12 @@
       "Einschlafmusik Baby"
      ],
      "has_desc": 653,
-     "estimatedMinutesWatched": 974,
-     "averageViewDuration": 310,
-     "averageViewPercentage": 36.95,
+     "estimatedMinutesWatched": 989,
+     "averageViewDuration": 294,
+     "averageViewPercentage": 35.03,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 192
+     "a_views": 206
     },
     {
      "id": "YfYKxhiE6AY",
@@ -12000,7 +13006,7 @@
      "published": "2026-10-23T05:20:20Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 224,
+     "views": 231,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -12016,12 +13022,12 @@
       "einschlafhilfe baby ruhige musik"
      ],
      "has_desc": 670,
-     "estimatedMinutesWatched": 212,
-     "averageViewDuration": 58,
-     "averageViewPercentage": 6.98,
+     "estimatedMinutesWatched": 270,
+     "averageViewDuration": 71,
+     "averageViewPercentage": 8.45,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 219
+     "a_views": 231
     },
     {
      "id": "Ajwsx3sekNQ",
@@ -12058,7 +13064,7 @@
      "published": "2026-10-22T07:41:29Z",
      "seconds": 841,
      "privacy": "public",
-     "views": 15,
+     "views": 17,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -12075,11 +13081,11 @@
      ],
      "has_desc": 663,
      "estimatedMinutesWatched": 62,
-     "averageViewDuration": 249,
-     "averageViewPercentage": 29.719999999999995,
+     "averageViewDuration": 221,
+     "averageViewPercentage": 26.3,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 15
+     "a_views": 17
     },
     {
      "id": "CeY2b-UiVm4",
@@ -12109,122 +13115,6 @@
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 0
-    },
-    {
-     "id": "kjWF7H-Vmog",
-     "title": "Psst … 🌙 Spieluhr zum Einschlafen #shorts",
-     "published": "2026-10-21T07:22:59Z",
-     "seconds": 46,
-     "privacy": "public",
-     "views": 2,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "Baby Schlafmusik",
-      "Baby schlafen",
-      "Babymusik",
-      "Einschlafmusik",
-      "Lullaby",
-      "Schlaflied",
-      "Spieluhr",
-      "abendlied baby",
-      "baby beruhigungsmusik",
-      "baby einschlafmusik"
-     ],
-     "has_desc": 294,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 6,
-     "averageViewPercentage": 14.510000000000002,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 2
-    },
-    {
-     "id": "P9l18hhro44",
-     "title": "Gute Nacht ✨ Sanfte Spieluhr #shorts #schlaflied",
-     "published": "2026-10-21T07:22:56Z",
-     "seconds": 46,
-     "privacy": "public",
-     "views": 3,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "Baby Schlafmusik",
-      "Baby schlafen",
-      "Babymusik",
-      "Einschlafmusik",
-      "Lullaby",
-      "Schlaflied",
-      "Spieluhr",
-      "abendlied für babys",
-      "baby beruhigungsmusik",
-      "baby einschläfern musik"
-     ],
-     "has_desc": 303,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 6,
-     "averageViewPercentage": 13.55,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 3
-    },
-    {
-     "id": "qJF4WvpfeNE",
-     "title": "15 Minuten Einschlafmusik für ruhige Nächte – sanfte Spieluhr für Babys",
-     "published": "2026-10-21T07:22:45Z",
-     "seconds": 841,
-     "privacy": "public",
-     "views": 50,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "Baby Schlafmusik",
-      "Baby schlafen",
-      "Babymusik",
-      "Einschlafmusik",
-      "Lullaby",
-      "Schlaflied",
-      "Spieluhr",
-      "abendmusik für babys",
-      "baby beruhigungsmusik",
-      "baby einschlafmusik 15 minuten"
-     ],
-     "has_desc": 662,
-     "estimatedMinutesWatched": 150,
-     "averageViewDuration": 187,
-     "averageViewPercentage": 22.35,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 49
-    },
-    {
-     "id": "0JQNaqWeFt4",
-     "title": "15 Minuten Einschlafmusik für ruhige Nächte – sanfte Spieluhr für Babys",
-     "published": "2026-10-21T07:22:40Z",
-     "seconds": 841,
-     "privacy": "public",
-     "views": 23,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "Baby Schlafmusik",
-      "Baby schlafen",
-      "Babymusik",
-      "Einschlafmusik",
-      "Lullaby",
-      "Schlaflied",
-      "Spieluhr",
-      "baby beruhigen zum schlafen",
-      "baby einschlafmusik spieluhr",
-      "babymusik zum einschlafen"
-     ],
-     "has_desc": 673,
-     "estimatedMinutesWatched": 68,
-     "averageViewDuration": 179,
-     "averageViewPercentage": 21.32,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 23
     }
    ],
    "errors": [
@@ -12233,60 +13123,65 @@
    "traffic": [
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 2066,
-     "estimatedMinutesWatched": 5872
+     "views": 2377,
+     "estimatedMinutesWatched": 7002
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 220,
-     "estimatedMinutesWatched": 368
+     "views": 239,
+     "estimatedMinutesWatched": 481
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 81,
-     "estimatedMinutesWatched": 29
+     "views": 112,
+     "estimatedMinutesWatched": 42
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 78,
-     "estimatedMinutesWatched": 235
+     "views": 84,
+     "estimatedMinutesWatched": 270
     },
     {
      "insightTrafficSourceType": "EXT_URL",
-     "views": 78,
-     "estimatedMinutesWatched": 80
+     "views": 77,
+     "estimatedMinutesWatched": 78
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 43,
-     "estimatedMinutesWatched": 92
+     "views": 48,
+     "estimatedMinutesWatched": 120
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 35,
-     "estimatedMinutesWatched": 35
+     "views": 39,
+     "estimatedMinutesWatched": 37
     },
     {
      "insightTrafficSourceType": "PLAYLIST",
-     "views": 27,
+     "views": 29,
      "estimatedMinutesWatched": 124
     }
    ],
    "countries": [
     {
      "country": "TR",
-     "views": 159,
-     "estimatedMinutesWatched": 1256
-    },
-    {
-     "country": "US",
-     "views": 69,
-     "estimatedMinutesWatched": 115
+     "views": 200,
+     "estimatedMinutesWatched": 1327
     },
     {
      "country": "DE",
-     "views": 62,
-     "estimatedMinutesWatched": 82
+     "views": 82,
+     "estimatedMinutesWatched": 107
+    },
+    {
+     "country": "US",
+     "views": 81,
+     "estimatedMinutesWatched": 161
+    },
+    {
+     "country": "JP",
+     "views": 72,
+     "estimatedMinutesWatched": 33
     },
     {
      "country": "PH",
@@ -12299,11 +13194,6 @@
      "estimatedMinutesWatched": 20
     },
     {
-     "country": "JP",
-     "views": 25,
-     "estimatedMinutesWatched": 10
-    },
-    {
      "country": "VN",
      "views": 17,
      "estimatedMinutesWatched": 5
@@ -12312,6 +13202,11 @@
      "country": "BR",
      "views": 12,
      "estimatedMinutesWatched": 1
+    },
+    {
+     "country": "EC",
+     "views": 10,
+     "estimatedMinutesWatched": 140
     },
     {
      "country": "KR",
@@ -12326,57 +13221,31 @@
    ],
    "age": [
     {
+     "ageGroup": "age13-17",
+     "viewerPercentage": 11.9
+    },
+    {
      "ageGroup": "age25-34",
-     "viewerPercentage": 72.6
+     "viewerPercentage": 64
     },
     {
      "ageGroup": "age35-44",
-     "viewerPercentage": 27.4
+     "viewerPercentage": 24.1
     }
    ],
    "content_type": [
     {
      "creatorContentType": "videoOnDemand",
-     "views": 2601,
-     "estimatedMinutesWatched": 6836
+     "views": 2977,
+     "estimatedMinutesWatched": 8155
     },
     {
      "creatorContentType": "shorts",
-     "views": 27,
+     "views": 28,
      "estimatedMinutesWatched": 1
     }
    ],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 7,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 6,
@@ -12629,12 +13498,42 @@
     },
     {
      "day": "2026-12-11",
-     "views": 39,
+     "views": 38,
      "subscribersGained": 1
     },
     {
      "day": "2026-12-12",
-     "views": 41,
+     "views": 38,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 69,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 88,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-15",
+     "views": 56,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 53,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-17",
+     "views": 46,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 76,
      "subscribersGained": 0
     }
    ]
@@ -12643,16 +13542,41 @@
    "key": "lernen",
    "name": "dear.zodiac",
    "subs": 2,
-   "views_total": 2313,
+   "views_total": 2386,
    "made_for_kids": false,
    "videos": [
+    {
+     "id": "Cxahz4E0dU8",
+     "title": "The Part Of You Time Cannot Dim ✨ #zodiac #shorts",
+     "published": "2026-12-15T13:35:34Z",
+     "seconds": 43,
+     "privacy": "public",
+     "views": 29,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "astrology",
+      "horoscope",
+      "shorts",
+      "signs",
+      "zodiac",
+      "zodiac signs"
+     ],
+     "has_desc": 391,
+     "estimatedMinutesWatched": 7,
+     "averageViewDuration": 99,
+     "averageViewPercentage": 231.36999999999998,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 29
+    },
     {
      "id": "HKRyYrry9k0",
      "title": "What You No Longer Have To Prove ✨ #zodiac #shorts",
      "published": "2026-12-14T07:16:42Z",
      "seconds": 43,
      "privacy": "public",
-     "views": 34,
+     "views": 50,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -12663,7 +13587,13 @@
       "zodiac",
       "zodiac signs"
      ],
-     "has_desc": 368
+     "has_desc": 368,
+     "estimatedMinutesWatched": 8,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 64.56,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 50
     },
     {
      "id": "bdOmfxLsw7g",
@@ -12671,7 +13601,7 @@
      "published": "2026-12-13T07:06:40Z",
      "seconds": 43,
      "privacy": "public",
-     "views": 82,
+     "views": 86,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -12683,12 +13613,12 @@
       "zodiac signs"
      ],
      "has_desc": 303,
-     "estimatedMinutesWatched": 1,
+     "estimatedMinutesWatched": 6,
      "averageViewDuration": 11,
-     "averageViewPercentage": 27.500000000000004,
+     "averageViewPercentage": 27.36,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 8
+     "a_views": 86
     },
     {
      "id": "824Tm2VKMaA",
@@ -12696,7 +13626,7 @@
      "published": "2026-12-12T09:00:15Z",
      "seconds": 43,
      "privacy": "public",
-     "views": 109,
+     "views": 106,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -12708,12 +13638,12 @@
       "zodiac signs"
      ],
      "has_desc": 392,
-     "estimatedMinutesWatched": 6,
-     "averageViewDuration": 17,
-     "averageViewPercentage": 40.56,
+     "estimatedMinutesWatched": 9,
+     "averageViewDuration": 21,
+     "averageViewPercentage": 49.71,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 85
+     "a_views": 106
     },
     {
      "id": "LbLFxjJrc18",
@@ -12738,7 +13668,7 @@
      "averageViewPercentage": 36.43,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 47
+     "a_views": 44
     },
     {
      "id": "Fc7Y_Is0DcQ",
@@ -13071,7 +14001,7 @@
      "published": "2026-11-27T01:12:38Z",
      "seconds": 43,
      "privacy": "public",
-     "views": 95,
+     "views": 97,
      "likes": 2,
      "comments": 0,
      "tags": [
@@ -13084,11 +14014,11 @@
      ],
      "has_desc": 377,
      "estimatedMinutesWatched": 8,
-     "averageViewDuration": 17,
-     "averageViewPercentage": 41.37,
+     "averageViewDuration": 16,
+     "averageViewPercentage": 39.31,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 95
+     "a_views": 97
     },
     {
      "id": "DPI1EKq1Xas",
@@ -13096,7 +14026,7 @@
      "published": "2026-11-26T01:14:56Z",
      "seconds": 43,
      "privacy": "public",
-     "views": 50,
+     "views": 51,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -13572,26 +14502,31 @@
    "traffic": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 2102,
-     "estimatedMinutesWatched": 243
+     "views": 2271,
+     "estimatedMinutesWatched": 266
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 51,
+     "views": 49,
      "estimatedMinutesWatched": 3
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 36,
-     "estimatedMinutesWatched": 2
+     "views": 42,
+     "estimatedMinutesWatched": 3
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 16,
+     "views": 17,
      "estimatedMinutesWatched": 1
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 2,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "insightTrafficSourceType": "SOUND_PAGE",
      "views": 2,
      "estimatedMinutesWatched": 0
     },
@@ -13604,11 +14539,6 @@
      "insightTrafficSourceType": "EXT_URL",
      "views": 1,
      "estimatedMinutesWatched": 0
-    },
-    {
-     "insightTrafficSourceType": "SOUND_PAGE",
-     "views": 1,
-     "estimatedMinutesWatched": 0
     }
    ],
    "countries": [
@@ -13619,8 +14549,8 @@
     },
     {
      "country": "IN",
-     "views": 328,
-     "estimatedMinutesWatched": 26
+     "views": 363,
+     "estimatedMinutesWatched": 29
     },
     {
      "country": "MU",
@@ -13637,41 +14567,11 @@
    "content_type": [
     {
      "creatorContentType": "shorts",
-     "views": 2212,
-     "estimatedMinutesWatched": 252
+     "views": 2385,
+     "estimatedMinutesWatched": 275
     }
    ],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 2,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 0,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 0,
@@ -13924,12 +14824,42 @@
     },
     {
      "day": "2026-12-11",
-     "views": 42,
+     "views": 40,
      "subscribersGained": 0
     },
     {
      "day": "2026-12-12",
-     "views": 108,
+     "views": 100,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 101,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 44,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 40,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 2,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 0,
      "subscribersGained": 0
     }
    ]
@@ -13938,16 +14868,207 @@
    "key": "geschichten",
    "name": "Gute-Nacht-Kiste",
    "subs": 3,
-   "views_total": 1600,
+   "views_total": 1932,
    "made_for_kids": null,
    "videos": [
+    {
+     "id": "vZRF2115IjA",
+     "title": "Glühwürmchen Fio und das weiche Mutlicht auf der Abendwolke – Einschlafgeschichte zum Zuhören",
+     "published": "2026-12-21T05:21:36Z",
+     "seconds": 726,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafgeschichte",
+      "Geschichten für Kinder",
+      "Gute Nacht Geschichte",
+      "Hörgeschichte",
+      "Kindergeschichte",
+      "Vorlesen",
+      "einschlafgeschichte mit musik",
+      "einschlafgeschichte zum zuhören",
+      "einschlafgeschichten für kleinkinder",
+      "einschlafgeschichten kinder"
+     ],
+     "has_desc": 891
+    },
+    {
+     "id": "YgwvVxGhcd0",
+     "title": "Elefantenkind Samu und das weiche Abendlicht im Garten 🌙 Gute-Nacht-Geschichte für Kinder",
+     "published": "2026-12-20T05:22:29Z",
+     "seconds": 743,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafen Kinder Hörspiel",
+      "Einschlafgeschichte",
+      "Einschlafgeschichte für Kinder",
+      "Einschlafgeschichten für Kleinkinder",
+      "Geschichten für Kinder",
+      "Gute Nacht Geschichte",
+      "Gute Nacht Geschichte ab 2 Jahren",
+      "Gute Nacht Geschichte ab 3 Jahren",
+      "Gute Nacht Geschichte für Kinder",
+      "Gute Nacht Geschichten zum Einschlafen"
+     ],
+     "has_desc": 801
+    },
+    {
+     "id": "yl8GpgG_rwo",
+     "title": "Elefantenkind Piko und das sanfte Bergglühen – Einschlafgeschichte zum Zuhören",
+     "published": "2026-12-19T05:22:06Z",
+     "seconds": 739,
+     "privacy": "public",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafgeschichte",
+      "Einschlafgeschichte 10 Minuten",
+      "Einschlafgeschichte Kinder",
+      "Einschlafgeschichte zum Zuhören",
+      "Einschlafgeschichten für Kinder",
+      "Geschichten für Kinder",
+      "Geschichten zum Einschlafen Kinder",
+      "Gute Nacht Geschichte",
+      "Gute Nacht Geschichte Kinder 2 Jahre",
+      "Gute Nacht Geschichte Kinder 3 Jahre"
+     ],
+     "has_desc": 836,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 1,
+     "averageViewPercentage": 0.19,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 1
+    },
+    {
+     "id": "_7tc1Gq3qCE",
+     "title": "Igel Luki und das sanfte Warten auf der Abendwolke – Einschlafgeschichte zum Zuhören",
+     "published": "2026-12-18T05:24:50Z",
+     "seconds": 711,
+     "privacy": "public",
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafgeschichte",
+      "Geschichten für Kinder",
+      "Gute Nacht Geschichte",
+      "Hörgeschichte",
+      "Kindergeschichte",
+      "Vorlesen",
+      "einschlafgeschichte 2 jahre",
+      "einschlafgeschichte 3 jahre",
+      "einschlafgeschichte 4 jahre",
+      "einschlafgeschichte 5 jahre"
+     ],
+     "has_desc": 759,
+     "estimatedMinutesWatched": 31,
+     "averageViewDuration": 636,
+     "averageViewPercentage": 89.55,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 3
+    },
+    {
+     "id": "NYu9msFdWho",
+     "title": "Dachs Tami und das sanfte Trostlied im Abendwald – Einschlafgeschichte zum Zuhören",
+     "published": "2026-12-17T05:22:44Z",
+     "seconds": 699,
+     "privacy": "public",
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafgeschichte",
+      "Geschichten für Kinder",
+      "Gute Nacht Geschichte",
+      "Hörgeschichte",
+      "Kindergeschichte",
+      "Vorlesen",
+      "einschlafgeschichte für kleinkinder",
+      "einschlafgeschichte kinder",
+      "einschlafgeschichte tiere",
+      "einschlafgeschichten zum zuhören"
+     ],
+     "has_desc": 816,
+     "estimatedMinutesWatched": 6,
+     "averageViewDuration": 129,
+     "averageViewPercentage": 18.48,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 3
+    },
+    {
+     "id": "8NnwusQYzks",
+     "title": "Dachs Bruno und das goldene Glitzern am Sternenhimmel – Einschlafgeschichte zum Zuhören",
+     "published": "2026-12-16T01:17:00Z",
+     "seconds": 730,
+     "privacy": "public",
+     "views": 9,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafgeschichte",
+      "Geschichten für Kinder",
+      "Gute Nacht Geschichte",
+      "Hörgeschichte",
+      "Kindergeschichte",
+      "Vorlesen",
+      "beruhigende einschlafgeschichte",
+      "dachs geschichte kinder",
+      "einschlafgeschichte für kinder",
+      "einschlafgeschichten mit musik"
+     ],
+     "has_desc": 792,
+     "estimatedMinutesWatched": 40,
+     "averageViewDuration": 464,
+     "averageViewPercentage": 63.629999999999995,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 6
+    },
+    {
+     "id": "GjrSyxI5JIc",
+     "title": "Häschen Nori und das leise Dankeschön im Mooswald – Einschlafgeschichte zum Zuhören",
+     "published": "2026-12-15T05:25:00Z",
+     "seconds": 778,
+     "privacy": "public",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafgeschichte",
+      "Einschlafgeschichte Kleinkind",
+      "Einschlafgeschichte für Kinder",
+      "Einschlafgeschichte zum Zuhören",
+      "Geschichten für Kinder",
+      "Gute Nacht Geschichte",
+      "Gute Nacht Geschichte Hase",
+      "Gute Nacht Geschichte ab 2 Jahre",
+      "Gute Nacht Geschichte ab 3 Jahre",
+      "Gute Nacht Geschichte für Kinder"
+     ],
+     "has_desc": 879,
+     "estimatedMinutesWatched": 14,
+     "averageViewDuration": 214,
+     "averageViewPercentage": 27.52,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 4
+    },
     {
      "id": "FKK0MgIHO60",
      "title": "Entlein Flips und das leise Abendgeheimnis der Insel – Einschlafgeschichte zum Zuhören",
      "published": "2026-12-14T05:21:29Z",
      "seconds": 779,
      "privacy": "public",
-     "views": 1,
+     "views": 65,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -13962,7 +15083,13 @@
       "Gute Nacht Geschichte für Kinder",
       "Gute Nacht Geschichte zum Zuhören"
      ],
-     "has_desc": 798
+     "has_desc": 798,
+     "estimatedMinutesWatched": 326,
+     "averageViewDuration": 560,
+     "averageViewPercentage": 71.94,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 37
     },
     {
      "id": "D_QsmQrG9Jg",
@@ -13970,7 +15097,7 @@
      "published": "2026-12-13T05:18:45Z",
      "seconds": 697,
      "privacy": "public",
-     "views": 10,
+     "views": 11,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -13986,12 +15113,12 @@
       "geschichte zum einschlafen kinder ruhig"
      ],
      "has_desc": 848,
-     "estimatedMinutesWatched": 1,
-     "averageViewDuration": 87,
-     "averageViewPercentage": 12.58,
+     "estimatedMinutesWatched": 43,
+     "averageViewDuration": 263,
+     "averageViewPercentage": 37.77,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 1
+     "a_views": 10
     },
     {
      "id": "kIBOQlFN1l0",
@@ -13999,7 +15126,7 @@
      "published": "2026-12-12T05:22:41Z",
      "seconds": 727,
      "privacy": "public",
-     "views": 4,
+     "views": 6,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14028,7 +15155,7 @@
      "published": "2026-12-11T05:22:37Z",
      "seconds": 822,
      "privacy": "public",
-     "views": 13,
+     "views": 19,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14044,12 +15171,12 @@
       "geschichten für kinder ab 2"
      ],
      "has_desc": 858,
-     "estimatedMinutesWatched": 31,
-     "averageViewDuration": 172,
-     "averageViewPercentage": 20.98,
+     "estimatedMinutesWatched": 33,
+     "averageViewDuration": 141,
+     "averageViewPercentage": 17.17,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 12
+     "a_views": 15
     },
     {
      "id": "BN7BIjB46Z0",
@@ -14057,7 +15184,7 @@
      "published": "2026-12-10T05:21:30Z",
      "seconds": 687,
      "privacy": "public",
-     "views": 9,
+     "views": 11,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14073,12 +15200,12 @@
       "geschichten zum einschlafen kinder"
      ],
      "has_desc": 839,
-     "estimatedMinutesWatched": 35,
-     "averageViewDuration": 264,
-     "averageViewPercentage": 38.5,
+     "estimatedMinutesWatched": 37,
+     "averageViewDuration": 203,
+     "averageViewPercentage": 29.64,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 8
+     "a_views": 11
     },
     {
      "id": "sYMugxUi1W0",
@@ -14086,7 +15213,7 @@
      "published": "2026-12-09T05:24:01Z",
      "seconds": 711,
      "privacy": "public",
-     "views": 17,
+     "views": 72,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14102,12 +15229,12 @@
       "geschichten zum einschlafen kinder"
      ],
      "has_desc": 903,
-     "estimatedMinutesWatched": 67,
-     "averageViewDuration": 254,
-     "averageViewPercentage": 35.74,
+     "estimatedMinutesWatched": 280,
+     "averageViewDuration": 344,
+     "averageViewPercentage": 48.39,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 16
+     "a_views": 50
     },
     {
      "id": "uCII2DWBsOY",
@@ -14144,7 +15271,7 @@
      "published": "2026-12-07T05:42:34Z",
      "seconds": 777,
      "privacy": "public",
-     "views": 12,
+     "views": 38,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14160,12 +15287,12 @@
       "geschichte zum anhören kinder"
      ],
      "has_desc": 830,
-     "estimatedMinutesWatched": 58,
-     "averageViewDuration": 434,
-     "averageViewPercentage": 55.98,
+     "estimatedMinutesWatched": 203,
+     "averageViewDuration": 421,
+     "averageViewPercentage": 54.22,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 9
+     "a_views": 30
     },
     {
      "id": "JTDmGgNXcDY",
@@ -14219,11 +15346,11 @@
      ],
      "has_desc": 856,
      "estimatedMinutesWatched": 19,
-     "averageViewDuration": 167,
-     "averageViewPercentage": 20.97,
+     "averageViewDuration": 146,
+     "averageViewPercentage": 18.36,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 7
+     "a_views": 8
     },
     {
      "id": "J2L56jAdQ7M",
@@ -14248,11 +15375,11 @@
      ],
      "has_desc": 876,
      "estimatedMinutesWatched": 10,
-     "averageViewDuration": 120,
-     "averageViewPercentage": 21.46,
+     "averageViewDuration": 100,
+     "averageViewPercentage": 17.9,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 5
+     "a_views": 6
     },
     {
      "id": "toJD1XjC-Lk",
@@ -14289,7 +15416,7 @@
      "published": "2026-12-02T05:24:13Z",
      "seconds": 692,
      "privacy": "public",
-     "views": 9,
+     "views": 10,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14305,12 +15432,12 @@
       "geschichten zum einschlafen kinder 4 jahre"
      ],
      "has_desc": 763,
-     "estimatedMinutesWatched": 25,
-     "averageViewDuration": 168,
-     "averageViewPercentage": 24.32,
+     "estimatedMinutesWatched": 36,
+     "averageViewDuration": 220,
+     "averageViewPercentage": 31.879999999999995,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 9
+     "a_views": 10
     },
     {
      "id": "dImmp112D1A",
@@ -14318,7 +15445,7 @@
      "published": "2026-12-01T05:28:59Z",
      "seconds": 842,
      "privacy": "public",
-     "views": 18,
+     "views": 35,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14334,12 +15461,12 @@
       "einschlafgeschichten für kinder"
      ],
      "has_desc": 813,
-     "estimatedMinutesWatched": 112,
-     "averageViewDuration": 613,
-     "averageViewPercentage": 72.81,
+     "estimatedMinutesWatched": 260,
+     "averageViewDuration": 476,
+     "averageViewPercentage": 56.64,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 11
+     "a_views": 32
     },
     {
      "id": "cXCADkiWCs4",
@@ -14347,7 +15474,7 @@
      "published": "2026-11-30T05:21:56Z",
      "seconds": 699,
      "privacy": "public",
-     "views": 24,
+     "views": 27,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14363,12 +15490,12 @@
       "einschlafgeschichte kinder meer"
      ],
      "has_desc": 815,
-     "estimatedMinutesWatched": 164,
-     "averageViewDuration": 491,
-     "averageViewPercentage": 70.32,
+     "estimatedMinutesWatched": 202,
+     "averageViewDuration": 465,
+     "averageViewPercentage": 66.64,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 21
+     "a_views": 27
     },
     {
      "id": "HyUmQHmxyZ8",
@@ -14376,7 +15503,7 @@
      "published": "2026-11-29T05:57:38Z",
      "seconds": 780,
      "privacy": "public",
-     "views": 21,
+     "views": 36,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14392,12 +15519,12 @@
       "gute nacht geschichte 3 jahre"
      ],
      "has_desc": 806,
-     "estimatedMinutesWatched": 89,
-     "averageViewDuration": 255,
-     "averageViewPercentage": 32.7,
+     "estimatedMinutesWatched": 107,
+     "averageViewDuration": 222,
+     "averageViewPercentage": 28.470000000000002,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 21
+     "a_views": 29
     },
     {
      "id": "m3qZtMPrVng",
@@ -14434,7 +15561,7 @@
      "published": "2026-11-27T05:27:26Z",
      "seconds": 782,
      "privacy": "public",
-     "views": 160,
+     "views": 187,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -14450,12 +15577,12 @@
       "gute nacht geschichte 10 minuten"
      ],
      "has_desc": 815,
-     "estimatedMinutesWatched": 1089,
-     "averageViewDuration": 446,
-     "averageViewPercentage": 57.10000000000001,
+     "estimatedMinutesWatched": 1328,
+     "averageViewDuration": 462,
+     "averageViewPercentage": 59.12,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 155
+     "a_views": 181
     },
     {
      "id": "j-0GYByVXRA",
@@ -14463,7 +15590,7 @@
      "published": "2026-11-26T05:22:42Z",
      "seconds": 691,
      "privacy": "public",
-     "views": 18,
+     "views": 20,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14479,12 +15606,12 @@
       "geschichte zum einschlafen 10 minuten"
      ],
      "has_desc": 787,
-     "estimatedMinutesWatched": 60,
-     "averageViewDuration": 215,
-     "averageViewPercentage": 31.120000000000005,
+     "estimatedMinutesWatched": 73,
+     "averageViewDuration": 232,
+     "averageViewPercentage": 33.61,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 17
+     "a_views": 19
     },
     {
      "id": "8Oj_S_nW5pM",
@@ -14492,7 +15619,7 @@
      "published": "2026-11-25T05:30:23Z",
      "seconds": 726,
      "privacy": "public",
-     "views": 12,
+     "views": 34,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14508,12 +15635,12 @@
       "Gute Nacht Geschichte zum Einschlafen"
      ],
      "has_desc": 775,
-     "estimatedMinutesWatched": 60,
-     "averageViewDuration": 330,
-     "averageViewPercentage": 45.46,
+     "estimatedMinutesWatched": 125,
+     "averageViewDuration": 326,
+     "averageViewPercentage": 44.95,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 12
+     "a_views": 24
     },
     {
      "id": "msuSjp60G14",
@@ -14579,7 +15706,7 @@
      "published": "2026-11-22T05:22:06Z",
      "seconds": 752,
      "privacy": "public",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14608,7 +15735,7 @@
      "published": "2026-11-21T05:19:04Z",
      "seconds": 666,
      "privacy": "public",
-     "views": 22,
+     "views": 31,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14624,12 +15751,12 @@
       "gute nacht geschichte ab 3 jahren"
      ],
      "has_desc": 827,
-     "estimatedMinutesWatched": 107,
-     "averageViewDuration": 331,
-     "averageViewPercentage": 49.75,
+     "estimatedMinutesWatched": 132,
+     "averageViewDuration": 301,
+     "averageViewPercentage": 45.2,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 22
+     "a_views": 29
     },
     {
      "id": "iwV8iVWq4eE",
@@ -14637,7 +15764,7 @@
      "published": "2026-11-20T05:25:07Z",
      "seconds": 687,
      "privacy": "public",
-     "views": 22,
+     "views": 23,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14653,12 +15780,12 @@
       "einschlafgeschichten für kinder"
      ],
      "has_desc": 817,
-     "estimatedMinutesWatched": 92,
-     "averageViewDuration": 260,
-     "averageViewPercentage": 37.85,
+     "estimatedMinutesWatched": 94,
+     "averageViewDuration": 252,
+     "averageViewPercentage": 36.72,
      "subscribersGained": 0,
      "shares": 1,
-     "a_views": 22
+     "a_views": 23
     },
     {
      "id": "I7Ioc1eYOQU",
@@ -14723,7 +15850,7 @@
      "published": "2026-11-17T05:26:15Z",
      "seconds": 781,
      "privacy": "public",
-     "views": 37,
+     "views": 50,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14739,12 +15866,12 @@
       "einschlafgeschichten für kinder"
      ],
      "has_desc": 859,
-     "estimatedMinutesWatched": 229,
-     "averageViewDuration": 416,
-     "averageViewPercentage": 53.32,
+     "estimatedMinutesWatched": 323,
+     "averageViewDuration": 412,
+     "averageViewPercentage": 52.81,
      "subscribersGained": 0,
      "shares": 1,
-     "a_views": 34
+     "a_views": 48
     },
     {
      "id": "rTdLGomXd4g",
@@ -14752,7 +15879,7 @@
      "published": "2026-11-16T05:37:45Z",
      "seconds": 712,
      "privacy": "public",
-     "views": 35,
+     "views": 37,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14768,12 +15895,12 @@
       "Gute Nacht Geschichten 4 Jahre"
      ],
      "has_desc": 767,
-     "estimatedMinutesWatched": 190,
-     "averageViewDuration": 357,
-     "averageViewPercentage": 50.14999999999999,
+     "estimatedMinutesWatched": 222,
+     "averageViewDuration": 380,
+     "averageViewPercentage": 53.49,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 34
+     "a_views": 37
     },
     {
      "id": "6HstRXCJSro",
@@ -14781,7 +15908,7 @@
      "published": "2026-11-15T05:33:33Z",
      "seconds": 699,
      "privacy": "public",
-     "views": 114,
+     "views": 128,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14797,12 +15924,12 @@
       "gute nacht geschichte 3 jahre"
      ],
      "has_desc": 781,
-     "estimatedMinutesWatched": 663,
-     "averageViewDuration": 451,
-     "averageViewPercentage": 64.66,
+     "estimatedMinutesWatched": 929,
+     "averageViewDuration": 445,
+     "averageViewPercentage": 63.78,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 89
+     "a_views": 128
     },
     {
      "id": "nAAvbhC1jgM",
@@ -14810,7 +15937,7 @@
      "published": "2026-11-14T05:24:16Z",
      "seconds": 687,
      "privacy": "public",
-     "views": 48,
+     "views": 53,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -14826,12 +15953,12 @@
       "Gutenachtgeschichte mit Spieluhr"
      ],
      "has_desc": 792,
-     "estimatedMinutesWatched": 80,
-     "averageViewDuration": 113,
-     "averageViewPercentage": 16.55,
+     "estimatedMinutesWatched": 129,
+     "averageViewDuration": 157,
+     "averageViewPercentage": 22.86,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 43
+     "a_views": 50
     },
     {
      "id": "uO90Kqtl7fg",
@@ -15215,7 +16342,7 @@
      "published": "2026-10-31T05:41:16Z",
      "seconds": 774,
      "privacy": "public",
-     "views": 21,
+     "views": 22,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -15232,11 +16359,11 @@
      ],
      "has_desc": 884,
      "estimatedMinutesWatched": 80,
-     "averageViewDuration": 229,
-     "averageViewPercentage": 29.600000000000005,
+     "averageViewDuration": 219,
+     "averageViewPercentage": 28.32,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 21
+     "a_views": 22
     },
     {
      "id": "BkOB50tsf04",
@@ -15289,12 +16416,12 @@
       "einschlafgeschichte 5 jahre"
      ],
      "has_desc": 809,
-     "estimatedMinutesWatched": 153,
-     "averageViewDuration": 263,
-     "averageViewPercentage": 38.38,
+     "estimatedMinutesWatched": 165,
+     "averageViewDuration": 275,
+     "averageViewPercentage": 40.09,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 36
+     "a_views": 37
     },
     {
      "id": "L1nfEClW6BU",
@@ -15302,7 +16429,7 @@
      "published": "2026-10-29T06:01:15Z",
      "seconds": 700,
      "privacy": "public",
-     "views": 85,
+     "views": 94,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -15318,12 +16445,12 @@
       "Gute Nacht Geschichte beruhigend"
      ],
      "has_desc": 846,
-     "estimatedMinutesWatched": 578,
-     "averageViewDuration": 469,
-     "averageViewPercentage": 67.02,
+     "estimatedMinutesWatched": 705,
+     "averageViewDuration": 465,
+     "averageViewPercentage": 66.46,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 75
+     "a_views": 92
     },
     {
      "id": "0hVKGWJ0Pk4",
@@ -15376,6 +16503,35 @@
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 13
+    },
+    {
+     "id": "6tXGBzJSobg",
+     "title": "Frosch Ferdinand und der leise Inselwind 🌙 Mini-Gute-Nacht-Geschichte #shorts",
+     "published": "2026-10-28T19:22:27Z",
+     "seconds": 41,
+     "privacy": "public",
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "Einschlafgeschichte",
+      "Geschichten für Kinder",
+      "Gute Nacht Geschichte",
+      "Hörgeschichte",
+      "Kindergeschichte",
+      "Vorlesen",
+      "einschlafhilfe kleinkinder",
+      "einschlafritual kinder",
+      "frosch ferdinand geschichte",
+      "gute nacht geschichte kurz"
+     ],
+     "has_desc": 366,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 12,
+     "averageViewPercentage": 29.43,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 3
     },
     {
      "id": "H-_m3suW9Bg",
@@ -15574,11 +16730,11 @@
      ],
      "has_desc": 835,
      "estimatedMinutesWatched": 153,
-     "averageViewDuration": 209,
-     "averageViewPercentage": 23.73,
+     "averageViewDuration": 204,
+     "averageViewPercentage": 23.21,
      "subscribersGained": 1,
      "shares": 1,
-     "a_views": 44
+     "a_views": 46
     },
     {
      "id": "iacTMA3L7pI",
@@ -15724,87 +16880,6 @@
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 2
-    },
-    {
-     "id": "a-pbbx1HzR8",
-     "title": "Der kleine Koala und die silberne Spur im Schnee 🌙 Mini-Gute-Nacht-Geschichte #shorts",
-     "published": "2026-10-21T17:05:18Z",
-     "seconds": 29,
-     "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "Einschlafgeschichte",
-      "Geschichten für Kinder",
-      "Gute Nacht Geschichte",
-      "Hörgeschichte",
-      "Kindergeschichte",
-      "Vorlesen",
-      "einschlafgeschichte kurz",
-      "einschlafhilfe kinder",
-      "geschichten für kleinkinder 2 jahre",
-      "gute nacht geschichte abends"
-     ],
-     "has_desc": 359
-    },
-    {
-     "id": "vXjHNwQTfn0",
-     "title": "Der kleine Koala und die silberne Spur im Schnee 🌙 Gute-Nacht-Geschichte für Kinder",
-     "published": "2026-10-21T17:04:54Z",
-     "seconds": 535,
-     "privacy": "public",
-     "views": 4,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "Einschlafgeschichte",
-      "Geschichten für Kinder",
-      "Gute Nacht Geschichte",
-      "Hörgeschichte",
-      "Kindergeschichte",
-      "Vorlesen",
-      "audio geschichte kinder",
-      "einschlafgeschichte kinder",
-      "einschlafhilfe kleinkind",
-      "gute nacht geschichte koala"
-     ],
-     "has_desc": 778,
-     "estimatedMinutesWatched": 11,
-     "averageViewDuration": 174,
-     "averageViewPercentage": 32.63,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 4
-    },
-    {
-     "id": "FKwHgUw4wlY",
-     "title": "Der Fuchs, der die Stille suchte – Einschlafgeschichte zum Zuhören",
-     "published": "2026-10-20T16:20:40Z",
-     "seconds": 104,
-     "privacy": "public",
-     "views": 10,
-     "likes": 0,
-     "comments": 0,
-     "tags": [
-      "Einschlafgeschichte",
-      "Geschichten für Kinder",
-      "Gute Nacht Geschichte",
-      "Hörgeschichte",
-      "Kindergeschichte",
-      "Vorlesen",
-      "einschlafgeschichte kinder",
-      "einschlafgeschichten 2 jahre",
-      "einschlafgeschichten 3 jahre",
-      "einschlafgeschichten 4 jahre"
-     ],
-     "has_desc": 640,
-     "estimatedMinutesWatched": 4,
-     "averageViewDuration": 29,
-     "averageViewPercentage": 28.139999999999997,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 10
     }
    ],
    "errors": [
@@ -15813,50 +16888,55 @@
    "traffic": [
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 1306,
-     "estimatedMinutesWatched": 8397
+     "views": 1570,
+     "estimatedMinutesWatched": 10233
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 120,
-     "estimatedMinutesWatched": 497
+     "views": 130,
+     "estimatedMinutesWatched": 571
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 51,
-     "estimatedMinutesWatched": 62
+     "views": 56,
+     "estimatedMinutesWatched": 75
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 30,
-     "estimatedMinutesWatched": 35
+     "views": 34,
+     "estimatedMinutesWatched": 46
     },
     {
      "insightTrafficSourceType": "EXT_URL",
-     "views": 24,
-     "estimatedMinutesWatched": 81
+     "views": 29,
+     "estimatedMinutesWatched": 94
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 12,
-     "estimatedMinutesWatched": 38
+     "views": 14,
+     "estimatedMinutesWatched": 39
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 8,
-     "estimatedMinutesWatched": 8
+     "views": 10,
+     "estimatedMinutesWatched": 19
     },
     {
      "insightTrafficSourceType": "PLAYLIST",
      "views": 2,
      "estimatedMinutesWatched": 3
+    },
+    {
+     "insightTrafficSourceType": "HASHTAGS",
+     "views": 1,
+     "estimatedMinutesWatched": 1
     }
    ],
    "countries": [
     {
      "country": "DE",
-     "views": 1221,
-     "estimatedMinutesWatched": 7469
+     "views": 1463,
+     "estimatedMinutesWatched": 9101
     }
    ],
    "age": [
@@ -15868,8 +16948,8 @@
    "content_type": [
     {
      "creatorContentType": "videoOnDemand",
-     "views": 1541,
-     "estimatedMinutesWatched": 9122
+     "views": 1834,
+     "estimatedMinutesWatched": 11083
     },
     {
      "creatorContentType": "shorts",
@@ -15878,36 +16958,6 @@
     }
    ],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 1,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 0,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 2,
@@ -16167,25 +17217,494 @@
      "day": "2026-12-12",
      "views": 37,
      "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-13",
+     "views": 47,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 40,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 45,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 56,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 58,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 48,
+     "subscribersGained": 0
     }
    ]
   },
   {
    "key": "whatif",
    "name": "Beyond the If",
-   "subs": 207,
-   "views_total": 86683,
+   "subs": 208,
+   "views_total": 87433,
    "made_for_kids": false,
    "videos": [
+    {
+     "id": "AQ89M9-0qH8",
+     "title": "Giraffe Science Quiz! 🦒 #shorts",
+     "published": "2026-12-21T01:13:53Z",
+     "seconds": 88,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "animals",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 433
+    },
+    {
+     "id": "71458gktUPE",
+     "title": "Octopus Science Quiz! 🐙 #shorts",
+     "published": "2026-12-20T21:14:12Z",
+     "seconds": 81,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "humanbody",
+      "oceans and sea life",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 375
+    },
+    {
+     "id": "kpasZM2OuQs",
+     "title": "What If the Sun Became a Black Hole? #shorts",
+     "published": "2026-12-20T15:20:19Z",
+     "seconds": 37,
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "astronomy",
+      "blackhole",
+      "earth",
+      "shorts",
+      "solarsystem",
+      "space",
+      "whatif"
+     ],
+     "has_desc": 990
+    },
+    {
+     "id": "FWqbIWvcBsc",
+     "title": "Earthquake Science Quiz! 🌍 #shorts",
+     "published": "2026-12-19T21:09:44Z",
+     "seconds": 88,
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "earthscience",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "trivia",
+      "volcanoes and earthquakes",
+      "whatif"
+     ],
+     "has_desc": 421
+    },
+    {
+     "id": "uA3Sp928eBs",
+     "title": "What If Voyager 1 Crashed on an Alien Planet? #shorts",
+     "published": "2026-12-19T15:12:50Z",
+     "seconds": 38,
+     "privacy": "public",
+     "views": 17,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "aliens",
+      "astronomy",
+      "nasa",
+      "sciencefacts",
+      "shorts",
+      "space",
+      "technology",
+      "voyager1",
+      "whatif"
+     ],
+     "has_desc": 1174
+    },
+    {
+     "id": "4ZnncShS0Sk",
+     "title": "Lunar Science Quiz! 🌕 #shorts",
+     "published": "2026-12-19T06:08:33Z",
+     "seconds": 96,
+     "privacy": "public",
+     "views": 6,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "moon",
+      "physics",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "the Moon",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 415,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 42,
+     "averageViewPercentage": 44.41,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 5
+    },
+    {
+     "id": "hyFdgqjYlyY",
+     "title": "Why Earth Needs Mushrooms to Survive #shorts",
+     "published": "2026-12-18T14:49:23Z",
+     "seconds": 32,
+     "privacy": "public",
+     "views": 37,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "physics",
+      "science",
+      "shorts",
+      "space",
+      "whatif"
+     ],
+     "has_desc": 669,
+     "estimatedMinutesWatched": 8,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 82.47,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 37
+    },
+    {
+     "id": "Krqbkva7YQA",
+     "title": "What If Every Fungus on Earth Vanished Overnight?",
+     "published": "2026-12-18T14:49:22Z",
+     "seconds": 678,
+     "privacy": "public",
+     "views": 7,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "beyond the if",
+      "biology",
+      "ecology",
+      "extinction",
+      "fungal extinction scenario",
+      "fungi",
+      "importance of fungi",
+      "mushrooms",
+      "nature documentary",
+      "role of fungi in ecosystem"
+     ],
+     "has_desc": 1859,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 25,
+     "averageViewPercentage": 3.8,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 5
+    },
+    {
+     "id": "lOe_wBMMJ70",
+     "title": "What If All Fungi Vanished Overnight? #shorts",
+     "published": "2026-12-18T14:49:07Z",
+     "seconds": 35,
+     "privacy": "public",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "earth",
+      "science",
+      "shorts",
+      "space",
+      "whatif"
+     ],
+     "has_desc": 680,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 8,
+     "averageViewPercentage": 25.429999999999996,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 2
+    },
+    {
+     "id": "uCEpxTRT_fU",
+     "title": "Planet Mercury Science Quiz! ☿️ #shorts",
+     "published": "2026-12-18T01:16:25Z",
+     "seconds": 90,
+     "privacy": "public",
+     "views": 61,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "quiz",
+      "science quiz",
+      "shorts",
+      "solarsystem",
+      "space",
+      "the solar system",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 374,
+     "estimatedMinutesWatched": 24,
+     "averageViewDuration": 46,
+     "averageViewPercentage": 51.24999999999999,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 61
+    },
+    {
+     "id": "3P6L_zYlJHU",
+     "title": "Mariana Trench Science Quiz! 🌊 #shorts",
+     "published": "2026-12-17T21:12:58Z",
+     "seconds": 88,
+     "privacy": "public",
+     "views": 85,
+     "likes": 6,
+     "comments": 0,
+     "tags": [
+      "animals",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "the deep sea",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 378,
+     "estimatedMinutesWatched": 127,
+     "averageViewDuration": 213,
+     "averageViewPercentage": 242.76,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 85
+    },
+    {
+     "id": "-acdqAYcPFI",
+     "title": "What If an Asteroid Smashed into the Moon? 🌕 #shorts",
+     "published": "2026-12-17T15:16:11Z",
+     "seconds": 36,
+     "privacy": "public",
+     "views": 16,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "astronomy",
+      "moon",
+      "nasa",
+      "science",
+      "shorts",
+      "space",
+      "whatif"
+     ],
+     "has_desc": 1089,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 16,
+     "averageViewPercentage": 47.04,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 16
+    },
+    {
+     "id": "aSYS9nqpWno",
+     "title": "Owl Science Quiz! 🦉 #shorts",
+     "published": "2026-12-17T01:10:54Z",
+     "seconds": 88,
+     "privacy": "public",
+     "views": 26,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "birds",
+      "quiz",
+      "science",
+      "science quiz",
+      "shorts",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 364,
+     "estimatedMinutesWatched": 11,
+     "averageViewDuration": 65,
+     "averageViewPercentage": 74.08,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 26
+    },
+    {
+     "id": "VQb2FWjbERI",
+     "title": "Brain Lobes Science Quiz! 🧠 #shorts",
+     "published": "2026-12-16T21:16:12Z",
+     "seconds": 93,
+     "privacy": "public",
+     "views": 55,
+     "likes": 5,
+     "comments": 0,
+     "tags": [
+      "brain",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "the brain",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 459,
+     "estimatedMinutesWatched": 24,
+     "averageViewDuration": 43,
+     "averageViewPercentage": 46.33,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 55
+    },
+    {
+     "id": "JjCgeV8EWyc",
+     "title": "What If a Rogue Planet Blocked Out the Sun? #shorts",
+     "published": "2026-12-16T07:31:52Z",
+     "seconds": 39,
+     "privacy": "public",
+     "views": 43,
+     "likes": 1,
+     "comments": 0,
+     "tags": [
+      "astronomy",
+      "nasa",
+      "science",
+      "shorts",
+      "solarsystem",
+      "space",
+      "whatif"
+     ],
+     "has_desc": 1088,
+     "estimatedMinutesWatched": 4,
+     "averageViewDuration": 15,
+     "averageViewPercentage": 38.64,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 43
+    },
+    {
+     "id": "Ogf3KwOex8U",
+     "title": "Volcanic Eruption Science Quiz! 🌋 #shorts",
+     "published": "2026-12-16T01:09:18Z",
+     "seconds": 92,
+     "privacy": "public",
+     "views": 30,
+     "likes": 1,
+     "comments": 2,
+     "tags": [
+      "earthscience",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "trivia",
+      "volcanoes and earthquakes",
+      "whatif"
+     ],
+     "has_desc": 405,
+     "estimatedMinutesWatched": 11,
+     "averageViewDuration": 46,
+     "averageViewPercentage": 50.49,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 31
+    },
+    {
+     "id": "Xw2lNjdxpvU",
+     "title": "Tyrannosaurus Rex Science Quiz! 🦖 #shorts",
+     "published": "2026-12-15T16:52:38Z",
+     "seconds": 96,
+     "privacy": "public",
+     "views": 27,
+     "likes": 2,
+     "comments": 0,
+     "tags": [
+      "dinosaurs",
+      "quiz",
+      "science quiz",
+      "shorts",
+      "trivia",
+      "whatif"
+     ],
+     "has_desc": 420,
+     "estimatedMinutesWatched": 7,
+     "averageViewDuration": 33,
+     "averageViewPercentage": 34.89,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 27
+    },
+    {
+     "id": "bdQxaIqRoZI",
+     "title": "What If a Massive Solar Storm Hit Earth? ☀️ #shorts",
+     "published": "2026-12-15T12:19:58Z",
+     "seconds": 37,
+     "privacy": "public",
+     "views": 8,
+     "likes": 0,
+     "comments": 0,
+     "tags": [
+      "nasa",
+      "science",
+      "shorts",
+      "solarstorm",
+      "solarsystem",
+      "space",
+      "whatif"
+     ],
+     "has_desc": 1113,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 32,
+     "averageViewPercentage": 87.75,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 8
+    },
     {
      "id": "B3_fkxb9Jpg",
      "title": "Planet Venus Science Quiz! ♀️ #shorts",
      "published": "2026-12-15T01:08:38Z",
      "seconds": 90,
      "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
+     "views": 95,
+     "likes": 11,
+     "comments": 1,
      "tags": [
       "quiz",
       "science quiz",
@@ -16195,7 +17714,13 @@
       "trivia",
       "whatif"
      ],
-     "has_desc": 373
+     "has_desc": 373,
+     "estimatedMinutesWatched": 39,
+     "averageViewDuration": 44,
+     "averageViewPercentage": 49.98,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 94
     },
     {
      "id": "qib7P_OxBKI",
@@ -16203,8 +17728,8 @@
      "published": "2026-12-14T21:12:03Z",
      "seconds": 92,
      "privacy": "public",
-     "views": 18,
-     "likes": 2,
+     "views": 72,
+     "likes": 5,
      "comments": 0,
      "tags": [
       "moon",
@@ -16215,7 +17740,13 @@
       "trivia",
       "whatif"
      ],
-     "has_desc": 344
+     "has_desc": 344,
+     "estimatedMinutesWatched": 30,
+     "averageViewDuration": 52,
+     "averageViewPercentage": 57.52,
+     "subscribersGained": 1,
+     "shares": 1,
+     "a_views": 71
     },
     {
      "id": "dSFTiAtEVZ0",
@@ -16223,7 +17754,7 @@
      "published": "2026-12-14T05:42:56Z",
      "seconds": 42,
      "privacy": "public",
-     "views": 6,
+     "views": 7,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -16235,7 +17766,13 @@
       "space",
       "whatif"
      ],
-     "has_desc": 1017
+     "has_desc": 1017,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 22,
+     "averageViewPercentage": 53.88,
+     "subscribersGained": 0,
+     "shares": 0,
+     "a_views": 7
     },
     {
      "id": "TxUV_YT8BCY",
@@ -16243,8 +17780,8 @@
      "published": "2026-12-14T01:07:27Z",
      "seconds": 90,
      "privacy": "public",
-     "views": 40,
-     "likes": 0,
+     "views": 51,
+     "likes": 1,
      "comments": 0,
      "tags": [
       "quiz",
@@ -16255,7 +17792,13 @@
       "trivia",
       "whatif"
      ],
-     "has_desc": 400
+     "has_desc": 400,
+     "estimatedMinutesWatched": 20,
+     "averageViewDuration": 48,
+     "averageViewPercentage": 53.56000000000001,
+     "subscribersGained": 0,
+     "shares": 1,
+     "a_views": 51
     },
     {
      "id": "lcGISXM--q4",
@@ -16263,7 +17806,7 @@
      "published": "2026-12-13T21:07:29Z",
      "seconds": 88,
      "privacy": "public",
-     "views": 56,
+     "views": 62,
      "likes": 3,
      "comments": 0,
      "tags": [
@@ -16276,7 +17819,13 @@
       "trivia",
       "whatif"
      ],
-     "has_desc": 382
+     "has_desc": 382,
+     "estimatedMinutesWatched": 26,
+     "averageViewDuration": 41,
+     "averageViewPercentage": 46.83,
+     "subscribersGained": 0,
+     "shares": 1,
+     "a_views": 62
     },
     {
      "id": "2tU0lotIAHQ",
@@ -16284,8 +17833,8 @@
      "published": "2026-12-13T06:07:25Z",
      "seconds": 42,
      "privacy": "public",
-     "views": 94,
-     "likes": 0,
+     "views": 99,
+     "likes": 1,
      "comments": 0,
      "tags": [
       "andromeda",
@@ -16299,12 +17848,12 @@
       "whatif"
      ],
      "has_desc": 1130,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 15,
-     "averageViewPercentage": 36.52,
+     "estimatedMinutesWatched": 14,
+     "averageViewDuration": 24,
+     "averageViewPercentage": 59.08,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 11
+     "a_views": 99
     },
     {
      "id": "gSZyn0zfiQQ",
@@ -16313,7 +17862,7 @@
      "seconds": 90,
      "privacy": "public",
      "views": 65,
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "tags": [
       "ocean",
@@ -16325,12 +17874,12 @@
       "whatif"
      ],
      "has_desc": 400,
-     "estimatedMinutesWatched": 12,
-     "averageViewDuration": 40,
-     "averageViewPercentage": 45.41,
+     "estimatedMinutesWatched": 20,
+     "averageViewDuration": 44,
+     "averageViewPercentage": 49.38,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 40
+     "a_views": 65
     },
     {
      "id": "ocNJlkBL26k",
@@ -16338,7 +17887,7 @@
      "published": "2026-12-12T21:09:32Z",
      "seconds": 96,
      "privacy": "public",
-     "views": 219,
+     "views": 237,
      "likes": 7,
      "comments": 0,
      "tags": [
@@ -16352,12 +17901,12 @@
       "whatif"
      ],
      "has_desc": 403,
-     "estimatedMinutesWatched": 67,
-     "averageViewDuration": 36,
-     "averageViewPercentage": 38.45,
+     "estimatedMinutesWatched": 75,
+     "averageViewDuration": 38,
+     "averageViewPercentage": 39.67,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 183
+     "a_views": 237
     },
     {
      "id": "rqdedcL9bK0",
@@ -16399,12 +17948,12 @@
       "whatif"
      ],
      "has_desc": 452,
-     "estimatedMinutesWatched": 45,
-     "averageViewDuration": 47,
-     "averageViewPercentage": 49.1,
+     "estimatedMinutesWatched": 48,
+     "averageViewDuration": 51,
+     "averageViewPercentage": 52.66,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 111
+     "a_views": 113
     },
     {
      "id": "wY9D2oeBsik",
@@ -16425,12 +17974,12 @@
       "whatif"
      ],
      "has_desc": 386,
-     "estimatedMinutesWatched": 69,
+     "estimatedMinutesWatched": 70,
      "averageViewDuration": 41,
-     "averageViewPercentage": 51.13999999999999,
+     "averageViewPercentage": 51.51,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 187
+     "a_views": 190
     },
     {
      "id": "yzvURwSpQBA",
@@ -16454,10 +18003,10 @@
      "has_desc": 1058,
      "estimatedMinutesWatched": 100,
      "averageViewDuration": 40,
-     "averageViewPercentage": 97.89,
+     "averageViewPercentage": 98.48,
      "subscribersGained": 4,
      "shares": 0,
-     "a_views": 282
+     "a_views": 281
     },
     {
      "id": "JqjR1mzXG4Q",
@@ -16465,7 +18014,7 @@
      "published": "2026-12-11T01:08:58Z",
      "seconds": 83,
      "privacy": "public",
-     "views": 152,
+     "views": 159,
      "likes": 2,
      "comments": 0,
      "tags": [
@@ -16479,11 +18028,11 @@
      ],
      "has_desc": 406,
      "estimatedMinutesWatched": 47,
-     "averageViewDuration": 39,
-     "averageViewPercentage": 48.07,
+     "averageViewDuration": 36,
+     "averageViewPercentage": 44.47,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 147
+     "a_views": 156
     },
     {
      "id": "_95BdtG9tQ0",
@@ -16491,7 +18040,7 @@
      "published": "2026-12-10T21:11:01Z",
      "seconds": 96,
      "privacy": "public",
-     "views": 147,
+     "views": 148,
      "likes": 5,
      "comments": 0,
      "tags": [
@@ -16505,8 +18054,8 @@
      ],
      "has_desc": 456,
      "estimatedMinutesWatched": 73,
-     "averageViewDuration": 49,
-     "averageViewPercentage": 51.74999999999999,
+     "averageViewDuration": 50,
+     "averageViewPercentage": 52.31,
      "subscribersGained": 0,
      "shares": 1,
      "a_views": 147
@@ -16571,7 +18120,7 @@
      "published": "2026-12-09T21:16:14Z",
      "seconds": 100,
      "privacy": "public",
-     "views": 922,
+     "views": 924,
      "likes": 14,
      "comments": 2,
      "tags": [
@@ -16586,10 +18135,10 @@
      "has_desc": 403,
      "estimatedMinutesWatched": 302,
      "averageViewDuration": 44,
-     "averageViewPercentage": 44.49,
+     "averageViewPercentage": 44.59,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 922
+     "a_views": 924
     },
     {
      "id": "qwzVnE-Gzl0",
@@ -16678,7 +18227,7 @@
      "published": "2026-12-08T15:15:50Z",
      "seconds": 38,
      "privacy": "public",
-     "views": 8,
+     "views": 9,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -16691,12 +18240,12 @@
       "whatif"
      ],
      "has_desc": 1053,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 46,
-     "averageViewPercentage": 121.51,
+     "estimatedMinutesWatched": 3,
+     "averageViewDuration": 45,
+     "averageViewPercentage": 118.97999999999999,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 6
+     "a_views": 9
     },
     {
      "id": "sXEDfzm8zS4",
@@ -16880,7 +18429,7 @@
      "averageViewPercentage": 49.25,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 44
+     "a_views": 46
     },
     {
      "id": "DJbm2iv4NAk",
@@ -16903,10 +18452,10 @@
      "has_desc": 914,
      "estimatedMinutesWatched": 9,
      "averageViewDuration": 17,
-     "averageViewPercentage": 52.78,
+     "averageViewPercentage": 52.93,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 56
+     "a_views": 60
     },
     {
      "id": "nVy15usiEao",
@@ -16986,30 +18535,6 @@
      "subscribersGained": 0,
      "shares": 0,
      "a_views": 74
-    },
-    {
-     "id": "9_BpGk_v1PA",
-     "title": "What If Strange Matter Hit the Ocean? #shorts",
-     "published": "2026-12-04T14:29:32Z",
-     "seconds": 32,
-     "privacy": "public",
-     "views": 37,
-     "likes": 1,
-     "comments": 0,
-     "tags": [
-      "ocean",
-      "science",
-      "shorts",
-      "space",
-      "whatif"
-     ],
-     "has_desc": 482,
-     "estimatedMinutesWatched": 6,
-     "averageViewDuration": 19,
-     "averageViewPercentage": 60.4,
-     "subscribersGained": 0,
-     "shares": 0,
-     "a_views": 37
     },
     {
      "id": "J45JxYKY8-s",
@@ -17151,7 +18676,7 @@
      "published": "2026-12-02T13:21:40Z",
      "seconds": 33,
      "privacy": "public",
-     "views": 141,
+     "views": 142,
      "likes": 1,
      "comments": 2,
      "tags": [
@@ -17165,11 +18690,11 @@
      ],
      "has_desc": 887,
      "estimatedMinutesWatched": 11,
-     "averageViewDuration": 19,
-     "averageViewPercentage": 57.78,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 55.94,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 141
+     "a_views": 142
     },
     {
      "id": "kwsFmGrbPkY",
@@ -17461,7 +18986,7 @@
      "averageViewPercentage": 55.05,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 190
+     "a_views": 191
     },
     {
      "id": "EsE6lCyUnAA",
@@ -17707,7 +19232,7 @@
      "published": "2026-11-24T21:25:44Z",
      "seconds": 90,
      "privacy": "public",
-     "views": 66,
+     "views": 67,
      "likes": 3,
      "comments": 0,
      "tags": [
@@ -17719,12 +19244,12 @@
       "whatif"
      ],
      "has_desc": 255,
-     "estimatedMinutesWatched": 20,
-     "averageViewDuration": 44,
-     "averageViewPercentage": 49.03,
+     "estimatedMinutesWatched": 21,
+     "averageViewDuration": 45,
+     "averageViewPercentage": 50.72,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 66
+     "a_views": 67
     },
     {
      "id": "GVyFa_zUHjA",
@@ -17831,7 +19356,7 @@
      "averageViewPercentage": 63.74999999999999,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 442
+     "a_views": 443
     },
     {
      "id": "yjD3-sAolZ4",
@@ -17839,7 +19364,7 @@
      "published": "2026-11-23T09:19:08Z",
      "seconds": 86,
      "privacy": "public",
-     "views": 50,
+     "views": 51,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -17856,7 +19381,7 @@
      "averageViewPercentage": 21.42,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 50
+     "a_views": 51
     },
     {
      "id": "q9eaxHOefE8",
@@ -18047,7 +19572,7 @@
      "published": "2026-11-20T15:05:16Z",
      "seconds": 663,
      "privacy": "public",
-     "views": 18,
+     "views": 19,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -18068,7 +19593,7 @@
      "averageViewPercentage": 31.480000000000004,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 18
+     "a_views": 19
     },
     {
      "id": "Oidrc8GdA3M",
@@ -18126,7 +19651,7 @@
      "published": "2026-11-19T21:24:51Z",
      "seconds": 90,
      "privacy": "public",
-     "views": 56,
+     "views": 57,
      "likes": 1,
      "comments": 0,
      "tags": [
@@ -18143,7 +19668,7 @@
      "averageViewPercentage": 55.22,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 55
+     "a_views": 57
     },
     {
      "id": "e5DGnfoSwIk",
@@ -18260,7 +19785,7 @@
      "published": "2026-11-17T21:40:18Z",
      "seconds": 77,
      "privacy": "public",
-     "views": 167,
+     "views": 168,
      "likes": 9,
      "comments": 2,
      "tags": [
@@ -18706,8 +20231,8 @@
      "published": "2026-11-12T09:06:21Z",
      "seconds": 94,
      "privacy": "public",
-     "views": 992,
-     "likes": 42,
+     "views": 995,
+     "likes": 43,
      "comments": 2,
      "tags": [
       "animals",
@@ -18722,10 +20247,10 @@
      "has_desc": 333,
      "estimatedMinutesWatched": 398,
      "averageViewDuration": 39,
-     "averageViewPercentage": 41.79,
+     "averageViewPercentage": 41.6,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 992
+     "a_views": 995
     },
     {
      "id": "8ft24Sbuqn8",
@@ -18911,7 +20436,7 @@
      "averageViewPercentage": 58.660000000000004,
      "subscribersGained": 1,
      "shares": 0,
-     "a_views": 1019
+     "a_views": 1020
     },
     {
      "id": "_Bl7xfmsE3E",
@@ -19001,7 +20526,7 @@
      "published": "2026-11-08T15:37:41Z",
      "seconds": 33,
      "privacy": "public",
-     "views": 10,
+     "views": 16,
      "likes": 0,
      "comments": 0,
      "tags": [
@@ -19017,12 +20542,12 @@
       "space debris"
      ],
      "has_desc": 1048,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 29,
-     "averageViewPercentage": 89.94,
+     "estimatedMinutesWatched": 3,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 80.68,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 10
+     "a_views": 16
     },
     {
      "id": "Zdbn2t9ZAGg",
@@ -19639,7 +21164,7 @@
      "published": "2026-11-01T17:46:24Z",
      "seconds": 84,
      "privacy": "public",
-     "views": 257,
+     "views": 258,
      "likes": 16,
      "comments": 0,
      "tags": [
@@ -19668,8 +21193,8 @@
      "published": "2026-11-01T12:05:59Z",
      "seconds": 40,
      "privacy": "public",
-     "views": 422,
-     "likes": 6,
+     "views": 423,
+     "likes": 7,
      "comments": 2,
      "tags": [
       "baryon asymmetry explained",
@@ -19686,10 +21211,10 @@
      "has_desc": 1045,
      "estimatedMinutesWatched": 139,
      "averageViewDuration": 51,
-     "averageViewPercentage": 129.78,
+     "averageViewPercentage": 129.2,
      "subscribersGained": 0,
      "shares": 0,
-     "a_views": 422
+     "a_views": 423
     },
     {
      "id": "kJg4zsldM24",
@@ -19697,7 +21222,7 @@
      "published": "2026-11-01T01:35:48Z",
      "seconds": 88,
      "privacy": "public",
-     "views": 1176,
+     "views": 1177,
      "likes": 44,
      "comments": 5,
      "tags": [
@@ -19715,10 +21240,10 @@
      "has_desc": 379,
      "estimatedMinutesWatched": 498,
      "averageViewDuration": 40,
-     "averageViewPercentage": 45.78,
+     "averageViewPercentage": 45.79,
      "subscribersGained": 1,
      "shares": 1,
-     "a_views": 1176
+     "a_views": 1177
     },
     {
      "id": "T5FvqnSh9oM",
@@ -19871,8 +21396,8 @@
      "published": "2026-10-30T20:15:32Z",
      "seconds": 35,
      "privacy": "public",
-     "views": 1053,
-     "likes": 56,
+     "views": 1055,
+     "likes": 55,
      "comments": 6,
      "tags": [
       "brain",
@@ -19889,10 +21414,10 @@
      "has_desc": 682,
      "estimatedMinutesWatched": 440,
      "averageViewDuration": 42,
-     "averageViewPercentage": 120.66,
+     "averageViewPercentage": 120.48,
      "subscribersGained": 6,
      "shares": 0,
-     "a_views": 1053
+     "a_views": 1055
     },
     {
      "id": "dpTp4i8kqHU",
@@ -20479,23 +22004,23 @@
    "traffic": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 38521,
-     "estimatedMinutesWatched": 14637
+     "views": 39286,
+     "estimatedMinutesWatched": 14999
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 2041,
-     "estimatedMinutesWatched": 471
+     "views": 2164,
+     "estimatedMinutesWatched": 484
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 856,
-     "estimatedMinutesWatched": 414
+     "views": 879,
+     "estimatedMinutesWatched": 461
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 210,
-     "estimatedMinutesWatched": 98
+     "views": 213,
+     "estimatedMinutesWatched": 99
     },
     {
      "insightTrafficSourceType": "EXT_URL",
@@ -20504,23 +22029,23 @@
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 66,
+     "views": 68,
      "estimatedMinutesWatched": 27
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 32,
-     "estimatedMinutesWatched": 67
+     "views": 37,
+     "estimatedMinutesWatched": 69
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 23,
+     "views": 24,
      "estimatedMinutesWatched": 22
     },
     {
      "insightTrafficSourceType": "PLAYLIST",
-     "views": 17,
-     "estimatedMinutesWatched": 10
+     "views": 19,
+     "estimatedMinutesWatched": 11
     },
     {
      "insightTrafficSourceType": "NOTIFICATION",
@@ -20541,8 +22066,8 @@
    "countries": [
     {
      "country": "US",
-     "views": 29182,
-     "estimatedMinutesWatched": 11929
+     "views": 29689,
+     "estimatedMinutesWatched": 12136
     },
     {
      "country": "GB",
@@ -20630,64 +22155,34 @@
     },
     {
      "ageGroup": "age35-44",
-     "viewerPercentage": 9.3
+     "viewerPercentage": 9.2
     },
     {
      "ageGroup": "age45-54",
-     "viewerPercentage": 8.5
+     "viewerPercentage": 8.4
     },
     {
      "ageGroup": "age55-64",
-     "viewerPercentage": 13.9
+     "viewerPercentage": 13.8
     },
     {
      "ageGroup": "age65-",
-     "viewerPercentage": 57.5
+     "viewerPercentage": 57.9
     }
    ],
    "content_type": [
     {
      "creatorContentType": "shorts",
-     "views": 41777,
-     "estimatedMinutesWatched": 15674
+     "views": 42673,
+     "estimatedMinutesWatched": 16054
     },
     {
      "creatorContentType": "videoOnDemand",
-     "views": 82,
-     "estimatedMinutesWatched": 119
+     "views": 101,
+     "estimatedMinutesWatched": 160
     }
    ],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 1,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 6,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 3,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 1,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 6,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 3,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 3,
@@ -20940,13 +22435,43 @@
     },
     {
      "day": "2026-12-11",
-     "views": 665,
+     "views": 661,
      "subscribersGained": 4
     },
     {
      "day": "2026-12-12",
-     "views": 353,
+     "views": 349,
      "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-13",
+     "views": 217,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 180,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-15",
+     "views": 124,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 148,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 165,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 119,
+     "subscribersGained": 0
     }
    ]
   },
@@ -20965,36 +22490,6 @@
    "age": [],
    "content_type": [],
    "daily": [
-    {
-     "day": "2026-10-16",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-17",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-18",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-19",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-20",
-     "views": 0,
-     "subscribersGained": 0
-    },
-    {
-     "day": "2026-10-21",
-     "views": 0,
-     "subscribersGained": 0
-    },
     {
      "day": "2026-10-22",
      "views": 0,
@@ -21254,6 +22749,36 @@
      "day": "2026-12-12",
      "views": 0,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 0,
+     "subscribersGained": 0
     }
    ]
   }
@@ -21263,8 +22788,44 @@
    "key": "calmhaven",
    "username": "calmhavenig",
    "followers": 5,
-   "posts": 64,
+   "posts": 66,
    "media": [
+    {
+     "id": "17894151399620340",
+     "caption": "Close your eyes. Just the rain. 🌧️\nRain on the porch – 2 hours of calm for sleep, study or a quiet evening.\n\n💾 Save this for tonight\n▶️ Full 2-hour version on YouTube (link in bio)\n\n#rainsounds #raino",
+     "timestamp": "2026-12-15T12:58:48+0000",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "like_count": 3,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/reel/Dg-FP4exKJ4/",
+     "insights": {
+      "reach": 102,
+      "views": 104,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 4492
+     }
+    },
+    {
+     "id": "18082058504446635",
+     "caption": "Deep woodland rain to quiet a busy mind 🌲\n\nRain in the forest – a calm moment from today's full video.\n\n▶️ Full 2-hour version on the channel: Rain in the Forest – 2 Hours of Rain Sounds for Sleeping\n",
+     "timestamp": "2026-12-15T10:55:43+0000",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "like_count": 2,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/reel/Dg93Mm_RPp_/",
+     "insights": {
+      "reach": 9,
+      "views": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3505
+     }
+    },
     {
      "id": "18450174310178106",
      "caption": "Let the water carry your thoughts away. 🌊\nMountain waterfall – 2 hours of natural water sounds.\n\n💾 Save this for tonight\n▶️ Full 2-hour version on YouTube (link in bio)\n\n#naturesounds #waterfallsounds",
@@ -22421,8 +23982,44 @@
    "key": "mondmelodie",
    "username": "mondmelodieig",
    "followers": 2,
-   "posts": 59,
+   "posts": 61,
    "media": [
+    {
+     "id": "18132590989876358",
+     "caption": "Schlaf schön, mein Schatz 🌙\nWenn dein Baby abends nicht zur Ruhe kommt: Eine sanfte Spieluhr-Melodie hilft beim Runterkommen. Jeden Tag ein neues, selbst komponiertes Schlaflied.\n\n💤 Speichern für heut",
+     "timestamp": "2026-12-16T07:45:51+0000",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "like_count": 0,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/reel/DhAGQcCRbJd/",
+     "insights": {
+      "reach": 3,
+      "views": 3,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 965
+     }
+    },
+    {
+     "id": "18456218500133437",
+     "caption": "Augen zu, kleiner Stern ✨\nWenn dein Baby abends nicht zur Ruhe kommt: Eine sanfte Spieluhr-Melodie hilft beim Runterkommen. Jeden Tag ein neues, selbst komponiertes Schlaflied.\n\n💤 Speichern für heute ",
+     "timestamp": "2026-12-15T12:59:28+0000",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "like_count": 0,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/reel/Dg-FWqOg2f-/",
+     "insights": {
+      "reach": 9,
+      "views": 9,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 935
+     }
+    },
     {
      "id": "17963209962016846",
      "caption": "Ganz leise jetzt … 💫\nWenn dein Baby abends nicht zur Ruhe kommt: Eine sanfte Spieluhr-Melodie hilft beim Runterkommen. Jeden Tag ein neues, selbst komponiertes Schlaflied.\n\n💤 Speichern für heute Abend",
@@ -23490,8 +25087,25 @@
    "key": "astro",
    "username": "dear.zodiac22",
    "followers": 1,
-   "posts": 74,
+   "posts": 75,
    "media": [
+    {
+     "id": "18039494522896602",
+     "caption": "No matter how much the world shifts around you, your core essence remains completely untouchable by time. Let this be your gentle reminder of the starlight you carry within. Which sign speaks to your ",
+     "timestamp": "2026-12-15T13:35:01+0000",
+     "media_type": "CAROUSEL_ALBUM",
+     "media_product_type": "FEED",
+     "like_count": 0,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/p/Dg-Jdb_oJKJ/",
+     "insights": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18360993487223527",
      "caption": "You have fought so hard to prove you belong in spaces that were always meant for you. The stars are asking you to lay down the weight and just breathe. What is your heart ready to release? 🌙\n\n#astrolo",
@@ -24769,8 +26383,26 @@
    "key": "gutenacht",
    "username": "gutenachtgeschichteig",
    "followers": 3,
-   "posts": 56,
+   "posts": 57,
    "media": [
+    {
+     "id": "17918533842481507",
+     "caption": "Häschen Nori und das leise Dankeschön im Mooswald ✨\nEine Mini-Gute-Nacht-Geschichte für euer Abendritual. Kuscheln, zuhören, einschlafen. 🌙\n\n📖 Die ganze Geschichte (ca. 10 Minuten) hörst du auf unsere",
+     "timestamp": "2026-12-15T13:00:08+0000",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "like_count": 0,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/reel/Dg-FbXKQouL/",
+     "insights": {
+      "reach": 6,
+      "views": 7,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1448
+     }
+    },
     {
      "id": "18112167443253286",
      "caption": "Entlein Flips und das leise Abendgeheimnis der Insel ✨\nEine Mini-Gute-Nacht-Geschichte für euer Abendritual. Kuscheln, zuhören, einschlafen. 🌙\n\n📖 Die ganze Geschichte (ca. 10 Minuten) hörst du auf uns",
@@ -24781,12 +26413,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg61hWJBpay/",
      "insights": {
-      "reach": 0,
-      "views": 0,
+      "reach": 2,
+      "views": 2,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0
+      "ig_reels_avg_watch_time": 5284
      }
     },
     {
@@ -25786,8 +27418,44 @@
    "key": "whatif",
    "username": "facts_mcwiebel",
    "followers": 9,
-   "posts": 126,
+   "posts": 128,
    "media": [
+    {
+     "id": "17922719409531409",
+     "caption": "💬 Comment QUIZ and I'll DM you 3 bonus questions!\n\nTest yourself! On what ancient island continent did Tyrannosaurus rex live? | During which geological period did Tyrannosaurus rex live? | T. rex was",
+     "timestamp": "2026-12-15T16:53:27+0000",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "like_count": 4,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/reel/Dg-gFfpzFq7/",
+     "insights": {
+      "reach": 76,
+      "views": 88,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 9596
+     }
+    },
+    {
+     "id": "18163022029507894",
+     "caption": "As NASA ramps up studies on dangerous space weather storms, what if a monstrous solar superflare hit Earth tomorrow? Within minutes, a blinding blast of charged particles would slam into our atmospher",
+     "timestamp": "2026-12-15T12:21:03+0000",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "like_count": 1,
+     "comments_count": 0,
+     "permalink": "https://www.instagram.com/reel/Dg-A6b_JRCZ/",
+     "insights": {
+      "reach": 3,
+      "views": 3,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4605
+     }
+    },
     {
      "id": "18154739194578909",
      "caption": "💬 Comment QUIZ and I'll DM you 3 bonus questions!\n\nTest yourself! Which planet is closest in size and mass to Venus? | What are the thick clouds that cover Venus composed of? | What gas makes up over ",
@@ -25798,12 +27466,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg80D9zIxB0/",
      "insights": {
-      "reach": 34,
-      "views": 43,
+      "reach": 103,
+      "views": 121,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 11038
+      "ig_reels_avg_watch_time": 13197
      }
     },
     {
@@ -25812,16 +27480,16 @@
      "timestamp": "2026-12-14T21:12:33+0000",
      "media_type": "VIDEO",
      "media_product_type": "REELS",
-     "like_count": 0,
+     "like_count": 2,
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg8Y9DsB6qD/",
      "insights": {
-      "reach": 29,
-      "views": 30,
+      "reach": 99,
+      "views": 110,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 14045
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 11623
      }
     },
     {
@@ -25852,12 +27520,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg6PGf1Kbcm/",
      "insights": {
-      "reach": 1057,
-      "views": 1198,
+      "reach": 1064,
+      "views": 1206,
       "saved": 9,
       "shares": 2,
       "total_interactions": 44,
-      "ig_reels_avg_watch_time": 16372
+      "ig_reels_avg_watch_time": 16296
      }
     },
     {
@@ -25870,7 +27538,7 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg5zpwHB7at/",
      "insights": {
-      "reach": 188,
+      "reach": 189,
       "views": 208,
       "saved": 0,
       "shares": 0,
@@ -25888,12 +27556,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg4Mpl5tPvp/",
      "insights": {
-      "reach": 0,
-      "views": 0,
+      "reach": 1,
+      "views": 1,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0
+      "ig_reels_avg_watch_time": 2921
      }
     },
     {
@@ -25902,16 +27570,16 @@
      "timestamp": "2026-12-13T01:08:45+0000",
      "media_type": "VIDEO",
      "media_product_type": "REELS",
-     "like_count": 1,
+     "like_count": 2,
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg3qYuRRCDi/",
      "insights": {
-      "reach": 97,
-      "views": 117,
+      "reach": 98,
+      "views": 118,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 137661
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 135313
      }
     },
     {
@@ -25942,12 +27610,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg1yqfzx4YN/",
      "insights": {
-      "reach": 1,
-      "views": 1,
+      "reach": 2,
+      "views": 3,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 20006
+      "ig_reels_avg_watch_time": 11034
      }
     },
     {
@@ -25956,16 +27624,16 @@
      "timestamp": "2026-12-12T01:10:59+0000",
      "media_type": "VIDEO",
      "media_product_type": "REELS",
-     "like_count": 2,
+     "like_count": 3,
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dg1F1uOxIin/",
      "insights": {
-      "reach": 93,
-      "views": 109,
+      "reach": 94,
+      "views": 113,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 8517
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 8545
      }
     },
     {
@@ -25992,16 +27660,16 @@
      "timestamp": "2026-12-11T07:42:14+0000",
      "media_type": "VIDEO",
      "media_product_type": "REELS",
-     "like_count": 0,
+     "like_count": 1,
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgzN0RXqVIE/",
      "insights": {
-      "reach": 0,
-      "views": 0,
+      "reach": 1,
+      "views": 1,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 14426
      }
     },
     {
@@ -26032,12 +27700,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgyFuhkuAmN/",
      "insights": {
-      "reach": 99,
-      "views": 114,
+      "reach": 100,
+      "views": 115,
       "saved": 1,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 11978
+      "ig_reels_avg_watch_time": 11868
      }
     },
     {
@@ -26100,16 +27768,16 @@
      "timestamp": "2026-12-09T15:20:40+0000",
      "media_type": "VIDEO",
      "media_product_type": "REELS",
-     "like_count": 0,
+     "like_count": 1,
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/Dgu4vsKsMYa/",
      "insights": {
-      "reach": 0,
-      "views": 0,
+      "reach": 1,
+      "views": 1,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3880
      }
     },
     {
@@ -26122,12 +27790,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgtXbzjBzfV/",
      "insights": {
-      "reach": 58,
-      "views": 59,
+      "reach": 59,
+      "views": 60,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3533
+      "ig_reels_avg_watch_time": 3493
      }
     },
     {
@@ -26158,12 +27826,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgsTidnsaJ7/",
      "insights": {
-      "reach": 1,
-      "views": 1,
+      "reach": 2,
+      "views": 2,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1015
+      "ig_reels_avg_watch_time": 5611
      }
     },
     {
@@ -26212,12 +27880,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgpJmUbhPWA/",
      "insights": {
-      "reach": 161,
-      "views": 180,
+      "reach": 162,
+      "views": 181,
       "saved": 1,
       "shares": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 14208
+      "ig_reels_avg_watch_time": 14152
      }
     },
     {
@@ -26230,12 +27898,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgnzrBfTH1T/",
      "insights": {
-      "reach": 759,
-      "views": 860,
+      "reach": 760,
+      "views": 861,
       "saved": 4,
       "shares": 4,
       "total_interactions": 26,
-      "ig_reels_avg_watch_time": 16090
+      "ig_reels_avg_watch_time": 16071
      }
     },
     {
@@ -26248,12 +27916,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgnJ6L6oq1i/",
      "insights": {
-      "reach": 1,
-      "views": 1,
+      "reach": 2,
+      "views": 4,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 870
+      "ig_reels_avg_watch_time": 7966
      }
     },
     {
@@ -26302,12 +27970,12 @@
      "comments_count": 0,
      "permalink": "https://www.instagram.com/reel/DgkkneaTKg5/",
      "insights": {
-      "reach": 1,
-      "views": 1,
+      "reach": 2,
+      "views": 2,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2878
+      "ig_reels_avg_watch_time": 8106
      }
     },
     {
@@ -27194,39 +28862,23 @@
     },
     {
      "id": "18065013206804171",
-     "caption": "Scientists may have just discovered 115-million-year-old dinosaur blood inside a fossilized bone. But what if we could actually extract living cells from it? Realistically, DNA completely breaks down ",
+     "caption": "Scientists may have just discovered 115-million-year-old dinosaur blood inside a fossilized bone. But what if we could actually extract living cells from it? Realistically, DNA completely breaks down after about seven million years, making Jurassic Park-style cloning impossible. However, intact prehistoric proteins and red blood cells could reveal how giant dinosaurs fought off deadly viruses and survived extreme climates. Could ancient dinosaur immunity hold secrets for modern medicine? Tell us what you think below, and follow for more what-ifs!\n\nBased on today's news: Did scientists just find 115-million-year-old dinosaur blood? - Science | AAAS\nBackground:\n- Animal: https://en.wikipedia.org/wiki/Animal\n- List of common misconceptions about science, technology, and mathematics: https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science%2C_technology%2C_and_mathematics\n- Psittacosaurus: https://en.wikipedia.org/wiki/Psittacosaurus\n\nSome scenes are AI-generated illustrations.\n\n#whatif #dinosaurs #humanbody #sciencefacts #science",
      "timestamp": "2026-11-15T15:42:09+0000",
      "media_type": "VIDEO",
      "media_product_type": "REELS",
      "like_count": 0,
      "comments_count": 0,
-     "permalink": "https://www.instagram.com/reel/DfxIHYkjn0n/",
-     "insights": {
-      "reach": 2,
-      "views": 2,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 19585
-     }
+     "permalink": "https://www.instagram.com/reel/DfxIHYkjn0n/"
     },
     {
      "id": "18147704959587115",
-     "caption": "💬 Comment QUIZ and I'll DM you 3 bonus questions!\n\nTest yourself! What is the umbrella-shaped main body of a jellyfish called? | Which jellyfish species can revert back to a polyp stage? | Which box j",
+     "caption": "💬 Comment QUIZ and I'll DM you 3 bonus questions!\n\nTest yourself! What is the umbrella-shaped main body of a jellyfish called? | Which jellyfish species can revert back to a polyp stage? | Which box jellyfish species produces a sting that is NOT fatal to humans?\n\nAnswers explained in the video.\n\n#whatif #animals #quiz #sciencefacts #mindblown",
      "timestamp": "2026-11-15T07:41:09+0000",
      "media_type": "VIDEO",
      "media_product_type": "REELS",
      "like_count": 3,
      "comments_count": 0,
-     "permalink": "https://www.instagram.com/reel/DfwQ_b5EZmk/",
-     "insights": {
-      "reach": 201,
-      "views": 216,
-      "saved": 1,
-      "shares": 0,
-      "total_interactions": 5,
-      "ig_reels_avg_watch_time": 12255
-     }
+     "permalink": "https://www.instagram.com/reel/DfwQ_b5EZmk/"
     },
     {
      "id": "17888701680623978",
