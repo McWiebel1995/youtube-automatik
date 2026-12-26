@@ -1708,5 +1708,25 @@
   "status": "retry",
   "tries": 1,
   "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/whatif-sync-20261225-192405.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+ },
+ "XUquWO-OHZ4": {
+  "status": "retry",
+  "tries": 1,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261226-181507.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+ },
+ "2zUpvhP_gK4": {
+  "status": "retry",
+  "tries": 1,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261226-181511.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+ },
+ "9A45czkN2v0": {
+  "status": "retry",
+  "tries": 1,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261226-181514.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+ },
+ "_duQOc0oFIY": {
+  "status": "retry",
+  "tries": 1,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/whatif-sync-20261226-181518.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
  }
 }
