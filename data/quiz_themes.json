@@ -7,37 +7,33 @@
   "n": 1,
   "score": 0.759
  },
- "space and planets": {
-  "n": 10,
-  "score": 0.462
- },
- "the human body": {
-  "n": 8,
-  "score": 0.43
- },
  "the five senses": {
   "n": 1,
   "score": 0.398
  },
- "oceans and sea life": {
-  "n": 10,
-  "score": 0.375
+ "the human body": {
+  "n": 9,
+  "score": 0.392
  },
- "ancient Rome and its engineering": {
+ "space and planets": {
   "n": 10,
-  "score": 0.354
+  "score": 0.362
  },
  "animals": {
   "n": 11,
-  "score": 0.343
+  "score": 0.329
  },
- "volcanoes and earthquakes": {
-  "n": 2,
-  "score": 0.266
+ "ancient Rome and its engineering": {
+  "n": 11,
+  "score": 0.323
+ },
+ "oceans and sea life": {
+  "n": 12,
+  "score": 0.317
  },
  "trees and plants": {
   "n": 2,
-  "score": 0.262
+  "score": 0.263
  },
  "the deep sea": {
   "n": 2,
@@ -47,9 +43,9 @@
   "n": 2,
   "score": 0.208
  },
- "dinosaurs": {
-  "n": 8,
-  "score": 0.193
+ "volcanoes and earthquakes": {
+  "n": 3,
+  "score": 0.177
  },
  "insects": {
   "n": 2,
@@ -59,33 +55,37 @@
   "n": 1,
   "score": 0.142
  },
+ "dinosaurs": {
+  "n": 7,
+  "score": 0.126
+ },
  "Sea otter": {
   "n": 1,
   "score": 0.11
  },
  "the solar system": {
-  "n": 2,
-  "score": 0.072
+  "n": 3,
+  "score": 0.091
  },
  "Whales": {
   "n": 1,
   "score": 0.068
  },
+ "the brain": {
+  "n": 2,
+  "score": 0.063
+ },
  "Ice Cream Overrun": {
   "n": 1,
   "score": 0.06
  },
- "the brain": {
-  "n": 1,
-  "score": 0.047
- },
  "the Moon": {
-  "n": 2,
-  "score": 0.04
+  "n": 3,
+  "score": 0.051
  },
  "birds": {
   "n": 1,
-  "score": 0.035
+  "score": 0.037
  },
  "electricity and energy": {
   "n": 1,
