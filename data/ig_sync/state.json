@@ -1771,22 +1771,27 @@
  },
  "ROth-TlJ0JU": {
   "status": "retry",
-  "tries": 1,
-  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261229-205338.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+  "tries": 2,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261230-202056.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
  },
  "PfcSqNR8-iw": {
   "status": "retry",
-  "tries": 1,
-  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261229-205341.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+  "tries": 2,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261230-202100.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
  },
  "AZ8kJZ2PHp8": {
   "status": "retry",
-  "tries": 1,
-  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261229-205345.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+  "tries": 2,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/calmhaven-sync-20261230-202105.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
  },
  "_yk6AMpyI4M": {
   "status": "retry",
   "tries": 1,
   "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/whatif-sync-20261229-205349.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
+ },
+ "gmX9_Jw16uI": {
+  "status": "retry",
+  "tries": 1,
+  "error": "Command '['gh', 'release', 'upload', 'ig-media', '/home/runner/work/youtube-automatik/youtube-automatik/output/ig_sync/whatif-sync-20261230-202109.mp4', '--clobber', '--repo', 'McWiebel1995/youtube-automatik']' returned non-zero exit status 1."
  }
 }
